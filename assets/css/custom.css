@@ -1,0 +1,196 @@
+/* ========================================
+   ГЕЛИОС — Кастомный дизайн
+   Проект Николая Панчишина
+   ======================================== */
+
+/* --- Цвета разделов (из дизайн-концепции) --- */
+:root {
+  --section-drevnie: #D4A574;       /* охра/бронза — Древние цивилизации */
+  --section-dukhovnost: #9B59B6;    /* пурпур — Духовность */
+  --section-muzyka: #F1C40F;        /* золото — Музыка */
+  --section-politika: #2ECC71;      /* изумруд — Политика */
+  --section-nauka: #3498DB;         /* сапфир — Наука */
+  --section-obrazovanie: #E67E22;   /* оранж — Образование */
+  --section-chelovek: #E91E63;      /* розовый — Человек */
+  --section-yoga: #1ABC9C;          /* бирюза — Йога */
+}
+
+/* --- Тёмная тема: глубокий космос --- */
+[data-scheme="dark"] {
+  --body-background: #0a0e1a;
+  --card-background: #111827;
+  --card-background-selected: #1a2332;
+  --main-background: #0a0e1a;
+  --border-color: #1f2937;
+  --accent-color: #d4a574;
+  --accent-color-dark: #b8860b;
+  --link-color: #d4a574;
+  --link-hover-color: #f0d6a5;
+  --heading-color: #e5e7eb;
+  --body-text-color: #d1d5db;
+  --menu-text-color: #9ca3af;
+  --menu-text-hover-color: #d4a574;
+}
+
+/* --- Улучшенная типографика --- */
+body {
+  font-family: 'Lato', 'PT Serif', Georgia, serif;
+  line-height: 1.7;
+}
+
+/* --- Сайдбар --- */
+.sidebar {
+  background: var(--card-background);
+  border-right: 1px solid var(--border-color);
+}
+
+.sidebar .site-name a {
+  color: var(--accent-color);
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.sidebar .site-description {
+  color: var(--menu-text-color);
+  font-style: italic;
+  font-size: 0.85rem;
+  border-left: 2px solid var(--accent-color);
+  padding-left: 12px;
+  margin-top: 8px;
+}
+
+/* --- Меню: акцент при наведении --- */
+.menu li a:hover {
+  color: var(--accent-color);
+  border-bottom: 1px solid var(--accent-color);
+}
+
+/* --- Статьи на главной --- */
+.article-list article {
+  background: var(--card-background);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 16px;
+  transition: all 0.3s ease;
+}
+
+.article-list article:hover {
+  border-color: var(--accent-color);
+  box-shadow: 0 4px 20px rgba(212, 165, 116, 0.1);
+  transform: translateY(-2px);
+}
+
+.article-list .article-title a {
+  color: var(--heading-color);
+  font-weight: 600;
+}
+
+.article-list .article-title a:hover {
+  color: var(--accent-color);
+}
+
+/* --- Категории / теги: цветные метки --- */
+.article-category a {
+  background: rgba(212, 165, 116, 0.1);
+  color: var(--accent-color);
+  border: 1px solid rgba(212, 165, 116, 0.2);
+  border-radius: 4px;
+  padding: 2px 8px;
+  font-size: 0.8rem;
+  transition: all 0.2s;
+}
+
+.article-category a:hover {
+  background: rgba(212, 165, 116, 0.2);
+}
+
+/* --- Хлебные крошки --- */
+.breadcrumb {
+  color: var(--menu-text-color);
+  font-size: 0.85rem;
+}
+
+.breadcrumb a {
+  color: var(--accent-color);
+}
+
+/* --- Подвал --- */
+footer.site-footer {
+  border-top: 1px solid var(--border-color);
+  padding-top: 20px;
+  color: var(--menu-text-color);
+  font-size: 0.85rem;
+}
+
+/* --- Страница статьи --- */
+.article-header h1 {
+  color: var(--heading-color);
+  border-bottom: 1px solid var(--border-color);
+  padding-bottom: 16px;
+}
+
+.article-meta {
+  color: var(--menu-text-color);
+  font-size: 0.9rem;
+}
+
+/* --- Ссылки в тексте --- */
+.article-content a {
+  color: var(--accent-color);
+  text-decoration: underline;
+  text-decoration-color: rgba(212, 165, 116, 0.3);
+  text-underline-offset: 3px;
+}
+
+.article-content a:hover {
+  color: var(--accent-color-dark);
+  text-decoration-color: var(--accent-color);
+}
+
+/* --- Кнопка Dark Mode --- */
+#dark-mode-toggle {
+  color: var(--accent-color);
+}
+
+/* --- Стилизация главной: секции-карточки (если будут) --- */
+.section-card {
+  background: linear-gradient(135deg, var(--card-background), var(--card-background-selected));
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  padding: 24px;
+  transition: all 0.3s ease;
+}
+
+.section-card:hover {
+  border-color: var(--accent-color);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
+}
+
+/* --- Анимация при загрузке --- */
+.article-list article {
+  animation: fadeInUp 0.4s ease;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* --- Мобильная версия --- */
+@media (max-width: 768px) {
+  .article-list article {
+    padding: 16px;
+    margin-bottom: 12px;
+  }
+  
+  .sidebar .site-description {
+    font-size: 0.8rem;
+  }
+}

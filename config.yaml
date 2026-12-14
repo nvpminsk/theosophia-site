@@ -4,19 +4,24 @@ title: "ГЕЛИОС | Портал интегрального знания"
 theme: "stack"
 
 params:
+  # Цветовая схема: auto | light | dark
+  colorScheme:
+    default: "dark"
+    toggle: true
+  
   mainSections:
     - posts
   featuredImageField: image
   rssFullContent: true
 
+  # Внешний вид
+  sidebar:
+    subtitle: "Интегральное знание на стыке философии, науки и эзотерических традиций"
+
   footer:
     since: 2026
     customText: "Авторский проект Николая Панчишина"
 
-  sidebar:
-    subtitle: "Интегральное знание на стыке философии, науки и эзотерических традиций"
-
-  # Цветовые акценты разделов (для кастомизации)
   sectionColors:
     drevnie-tsivilizatsii: "#D4A574"    # охра/бронза
     dukhovnost-filosofiya-ezoterika: "#9B59B6"  # пурпур

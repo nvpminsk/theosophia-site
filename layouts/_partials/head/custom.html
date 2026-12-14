@@ -1,0 +1,42 @@
+﻿<style>
+:root {
+  --section-drevnie: #D4A574;
+  --section-dukhovnost: #9B59B6;
+  --section-muzyka: #F1C40F;
+  --section-politika: #2ECC71;
+  --section-nauka: #3498DB;
+  --section-obrazovanie: #E67E22;
+  --section-chelovek: #E91E63;
+  --section-yoga: #1ABC9C;
+}
+[data-scheme="dark"] {
+  --body-background: #0a0e1a;
+  --card-background: #111827;
+  --card-background-selected: #1a2332;
+  --main-background: #0a0e1a;
+  --border-color: #1f2937;
+  --accent-color: #d4a574;
+  --accent-color-dark: #b8860b;
+  --link-color: #d4a574;
+  --link-hover-color: #f0d6a5;
+  --heading-color: #e5e7eb;
+  --body-text-color: #d1d5db;
+}
+body { font-family: 'Lato','PT Serif',Georgia,serif; line-height: 1.7; }
+.sidebar .site-name a { color: var(--accent-color); font-weight: 700; }
+.sidebar .site-description { color: #9ca3af; font-style: italic; border-left: 2px solid var(--accent-color); padding-left: 12px; margin-top: 8px; }
+.article-list article { background: var(--card-background); border: 1px solid var(--border-color); border-radius: 8px; padding: 20px; margin-bottom: 16px; transition: all .3s ease; }
+.article-list article:hover { border-color: var(--accent-color); box-shadow: 0 4px 20px rgba(212,165,116,.1); transform: translateY(-2px); }
+.article-list .article-title a { color: var(--heading-color); font-weight: 600; }
+.article-list .article-title a:hover { color: var(--accent-color); }
+.article-category a { background: rgba(212,165,116,.1); color: var(--accent-color); border: 1px solid rgba(212,165,116,.2); border-radius: 4px; padding: 2px 8px; font-size: .8rem; }
+.article-category a:hover { background: rgba(212,165,116,.2); }
+.article-content a { color: var(--accent-color); text-decoration: underline; text-underline-offset: 3px; }
+.article-content a:hover { color: var(--accent-color-dark); }
+footer.site-footer { border-top: 1px solid var(--border-color); color: #9ca3af; }
+h1, h2, h3, h4 { color: var(--heading-color); }
+.article-header h1 { border-bottom: 1px solid var(--border-color); padding-bottom: 16px; }
+.article-meta { color: #9ca3af; font-size: .9rem; }
+.breadcrumb { color: #9ca3af; }
+.breadcrumb a { color: var(--accent-color); }
+</style>
