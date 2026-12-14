@@ -169,29 +169,29 @@ html,body{background:var(--bg);color:var(--text);font-family:'Inter',system-ui,s
 .hall-more:hover{opacity:.7}
 
 /* === Сдвоенный блок «Наука» === */
-.hall--wide{display:grid;grid-template-columns:1.3fr .9fr;column-gap:18px;align-items:start}
+.hall--wide{display:grid;grid-template-columns:1.15fr 1fr;column-gap:18px;align-items:start}
 .hall--wide .hall-head{grid-column:1/-1}
-.hall--wide .hall-desc{grid-column:1;margin-bottom:10px}
-.hall--wide .hall-subs{grid-column:1}
-.hall--wide .hall-featured{grid-column:1}
-.hall--wide .hall-more{grid-column:1}
+.hall--wide .hall-desc{grid-column:2;margin-bottom:10px}
+.hall--wide .hall-subs{grid-column:2}
+.hall--wide .hall-featured{grid-column:2}
+.hall--wide .hall-more{grid-column:2}
 
 .core-panel{
-  grid-column:2;grid-row:2 / span 4;
-  background:linear-gradient(160deg, var(--panel2), var(--panel));
-  border:1px solid var(--line);
-  border-left:2px solid #C9A227;
+  grid-column:1;grid-row:2 / span 4;
+  background:linear-gradient(160deg, rgba(201,162,39,.09), var(--panel));
+  border:1px solid rgba(201,162,39,.28);
+  border-left:3px solid #C9A227;
   border-radius:9px;
-  padding:13px 14px;
+  padding:16px 17px;
   display:flex;flex-direction:column;
   height:100%;
 }
-.core-star{color:#C9A227;font-size:.85rem;line-height:1;margin-bottom:5px}
-.core-title{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.05rem;font-weight:700;color:var(--text);margin-bottom:5px;line-height:1.2}
-.core-text{color:var(--muted);font-size:.7rem;line-height:1.45;margin-bottom:9px}
-.core-layers{display:flex;flex-wrap:wrap;gap:4px;margin-bottom:auto}
-.core-layers span{font-size:.6rem;color:var(--muted);border:1px solid var(--line);border-radius:4px;padding:2px 5px}
-.core-link{color:#C9A227;font-size:.7rem;text-decoration:none;font-weight:500;margin-top:10px;transition:opacity .2s}
+.core-star{color:#C9A227;font-size:1rem;line-height:1;margin-bottom:6px}
+.core-title{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.42rem;font-weight:700;color:var(--text);margin-bottom:7px;line-height:1.15}
+.core-text{color:var(--muted);font-size:.775rem;line-height:1.5;margin-bottom:12px}
+.core-layers{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:auto}
+.core-layers span{font-size:.65rem;color:var(--muted);border:1px solid var(--line);border-radius:4px;padding:3px 6px}
+.core-link{color:#C9A227;font-size:.76rem;text-decoration:none;font-weight:500;margin-top:12px;transition:opacity .2s}
 .core-link:hover{opacity:.7}
 
 .nav-bottom{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px;margin-bottom:18px}
@@ -210,7 +210,7 @@ html,body{background:var(--bg);color:var(--text);font-family:'Inter',system-ui,s
 .nav-grid{grid-template-columns:repeat(2,1fr)}
 .hall{grid-column:span 1 !important}
 .hall--wide{display:flex;flex-direction:column}
-.core-panel{order:5;margin-top:10px}
+.core-panel{order:1;margin-top:0;margin-bottom:12px}
 }
 /* Телефон: 1 колонка, Наука первой */
 @media(max-width:700px){
