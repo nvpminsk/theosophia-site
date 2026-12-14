@@ -1,0 +1,12 @@
+# Hugo — не пушить сгенерированные файлы
+public/
+resources/
+.hugo_build.lock
+
+# Obsidian служебные
+.trash/
+.obsidian/
+
+# Python
+__pycache__/
+*.pyc
