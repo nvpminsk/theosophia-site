@@ -16,28 +16,51 @@ params:
   sidebar:
     subtitle: "Интегральное знание на стыке философии, науки и эзотерических традиций"
 
+  # Цветовые акценты разделов (для кастомизации)
+  sectionColors:
+    drevnie-tsivilizatsii: "#D4A574"    # охра/бронза
+    dukhovnost-filosofiya-ezoterika: "#9B59B6"  # пурпур
+    muzyka-analiz: "#F1C40F"           # золото
+    politika-ekonomika-ideologiya: "#2ECC71"  # изумрудный
+    nauka: "#3498DB"                   # сапфировый
+    obrazovanie: "#E67E22"             # тёплый оранж
+    chelovek-psikhologiya: "#E91E63"   # розовый
+    yoga-zdorovie: "#1ABC9C"           # бирюзовый
+
 menu:
   main:
-    - identifier: "philosophy"
-      name: "Философия"
-      url: "/categories/philosophy/"
+    - identifier: "drevnie-tsivilizatsii"
+      name: "Древние цивилизации"
+      url: "/posts/drevnie-tsivilizatsii/"
       weight: 10
-    - identifier: "science"
-      name: "Наука"
-      url: "/categories/science/"
+    - identifier: "dukhovnost"
+      name: "Духовность, философия, эзотерика"
+      url: "/posts/dukhovnost-filosofiya-ezoterika/"
       weight: 20
-    - identifier: "politics"
-      name: "Идеология"
-      url: "/categories/politics/"
+    - identifier: "politika"
+      name: "Политика, экономика, идеология"
+      url: "/posts/politika-ekonomika-ideologiya/"
       weight: 30
-    - identifier: "history"
-      name: "История"
-      url: "/categories/history/"
+    - identifier: "nauka"
+      name: "Наука"
+      url: "/posts/nauka/"
       weight: 40
-    - identifier: "creativity"
-      name: "Творчество"
-      url: "/categories/creativity/"
+    - identifier: "muzyka"
+      name: "Музыка"
+      url: "/posts/muzyka-analiz/"
       weight: 50
+    - identifier: "obrazovanie"
+      name: "Образование"
+      url: "/posts/obrazovanie/"
+      weight: 60
+    - identifier: "chelovek"
+      name: "Человек. Психология"
+      url: "/posts/chelovek-psikhologiya/"
+      weight: 70
+    - identifier: "yoga"
+      name: "Йога, здоровье"
+      url: "/posts/yoga-zdorovie/"
+      weight: 80
     - identifier: "archive"
       name: "Архив"
       url: "https://archive.theosophia.ru"
