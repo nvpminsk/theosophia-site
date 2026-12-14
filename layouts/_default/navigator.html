@@ -55,13 +55,28 @@
     {{ $sec := $.Site.GetPage (printf "/posts/%s" .slug) }}
     {{ $count := 0 }}
     {{ if $sec }}{{ $count = len $sec.RegularPages }}{{ end }}
-    <article class="hall" data-slug="{{ .slug }}" style="--accent:{{ .color }};grid-column:span {{ .span }};">
+    <article class="hall{{ if eq .span 2 }} hall--wide{{ end }}" data-slug="{{ .slug }}" style="--accent:{{ .color }};grid-column:span {{ .span }};">
       <header class="hall-head">
         <span class="hall-emoji">{{ .emoji }}</span>
         <h2 class="hall-title"><a href="/theosophia-site/posts/{{ .slug }}/">{{ .title }}</a></h2>
         {{ if eq $count 0 }}<span class="hall-badge">Наполняется</span>{{ else }}<span class="hall-count">{{ $count }}</span>{{ end }}
       </header>
       <p class="hall-desc">{{ .desc }}</p>
+
+      {{ if eq .span 2 }}
+      <aside class="core-panel">
+        <span class="core-star">★</span>
+        <h3 class="core-title">Физика Кармы</h3>
+        <p class="core-text">Центральная концепция портала: описание кармических закономерностей языком современной физики, биологии и лингвистики.</p>
+        <div class="core-layers">
+          <span>Художественный</span>
+          <span>Научно-популярный</span>
+          <span>Эзотерический</span>
+          <span>Строгий научный</span>
+        </div>
+        <a href="/theosophia-site/posts/nauka/" class="core-link">Перейти в ядро →</a>
+      </aside>
+      {{ end }}
 
       <div class="hall-subs">
         {{ range .subs }}<span class="sub-chip">{{ . }}</span>{{ end }}
@@ -153,6 +168,32 @@ html,body{background:var(--bg);color:var(--text);font-family:'Inter',system-ui,s
 .hall-more{color:var(--accent);font-size:.74rem;text-decoration:none;font-weight:500;letter-spacing:.3px;transition:opacity .2s;margin-top:2px}
 .hall-more:hover{opacity:.7}
 
+/* === Сдвоенный блок «Наука» === */
+.hall--wide{display:grid;grid-template-columns:1.3fr .9fr;column-gap:18px;align-items:start}
+.hall--wide .hall-head{grid-column:1/-1}
+.hall--wide .hall-desc{grid-column:1;margin-bottom:10px}
+.hall--wide .hall-subs{grid-column:1}
+.hall--wide .hall-featured{grid-column:1}
+.hall--wide .hall-more{grid-column:1}
+
+.core-panel{
+  grid-column:2;grid-row:2 / span 4;
+  background:linear-gradient(160deg, var(--panel2), var(--panel));
+  border:1px solid var(--line);
+  border-left:2px solid #C9A227;
+  border-radius:9px;
+  padding:13px 14px;
+  display:flex;flex-direction:column;
+  height:100%;
+}
+.core-star{color:#C9A227;font-size:.85rem;line-height:1;margin-bottom:5px}
+.core-title{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.05rem;font-weight:700;color:var(--text);margin-bottom:5px;line-height:1.2}
+.core-text{color:var(--muted);font-size:.7rem;line-height:1.45;margin-bottom:9px}
+.core-layers{display:flex;flex-wrap:wrap;gap:4px;margin-bottom:auto}
+.core-layers span{font-size:.6rem;color:var(--muted);border:1px solid var(--line);border-radius:4px;padding:2px 5px}
+.core-link{color:#C9A227;font-size:.7rem;text-decoration:none;font-weight:500;margin-top:10px;transition:opacity .2s}
+.core-link:hover{opacity:.7}
+
 .nav-bottom{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px;margin-bottom:18px}
 .bottom-title{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.2rem;font-weight:600;color:var(--accent-base);margin-bottom:10px}
 .latest-list{display:grid;grid-template-columns:repeat(2,1fr);gap:6px 20px}
@@ -168,6 +209,8 @@ html,body{background:var(--bg);color:var(--text);font-family:'Inter',system-ui,s
 @media(max-width:1080px){
 .nav-grid{grid-template-columns:repeat(2,1fr)}
 .hall{grid-column:span 1 !important}
+.hall--wide{display:flex;flex-direction:column}
+.core-panel{order:5;margin-top:10px}
 }
 /* Телефон: 1 колонка, Наука первой */
 @media(max-width:700px){
