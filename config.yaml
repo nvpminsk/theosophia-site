@@ -23,49 +23,53 @@ params:
     customText: "Авторский проект Николая Панчишина"
 
   sectionColors:
-    drevnie-tsivilizatsii: "#D4A574"    # охра/бронза
-    dukhovnost-filosofiya-ezoterika: "#9B59B6"  # пурпур
-    muzyka-analiz: "#F1C40F"           # золото
-    politika-ekonomika-ideologiya: "#2ECC71"  # изумрудный
-    nauka: "#3498DB"                   # сапфировый
-    obrazovanie: "#E67E22"             # тёплый оранж
-    chelovek-psikhologiya: "#E91E63"   # розовый
-    yoga-zdorovie: "#1ABC9C"           # бирюзовый
+    filosofiya: "#8B5CF6"
+    nauka: "#2563EB"
+    drevnie-tsivilizatsii: "#B45309"
+    politika-ideologiya: "#059669"
+    ekonomika-mir: "#0D9488"
+    obrazovanie: "#EA580C"
+    muzyka-analiz: "#CA8A04"
+    chelovek-psikhologiya: "#DB2777"
 
 menu:
   main:
-    - identifier: "drevnie-tsivilizatsii"
-      name: "Древние цивилизации"
-      url: "/posts/drevnie-tsivilizatsii/"
+    - identifier: "filosofiya"
+      name: "Философия"
+      url: "/posts/filosofiya/"
       weight: 10
-    - identifier: "dukhovnost"
-      name: "Духовность, философия, эзотерика"
-      url: "/posts/dukhovnost-filosofiya-ezoterika/"
-      weight: 20
-    - identifier: "politika"
-      name: "Политика, экономика, идеология"
-      url: "/posts/politika-ekonomika-ideologiya/"
-      weight: 30
     - identifier: "nauka"
       name: "Наука"
       url: "/posts/nauka/"
+      weight: 20
+    - identifier: "drevnie"
+      name: "Древние цивилизации"
+      url: "/posts/drevnie-tsivilizatsii/"
+      weight: 30
+    - identifier: "politika"
+      name: "Политика и идеология"
+      url: "/posts/politika-ideologiya/"
       weight: 40
-    - identifier: "muzyka"
-      name: "Музыка"
-      url: "/posts/muzyka-analiz/"
+    - identifier: "ekonomika"
+      name: "Экономика и мир"
+      url: "/posts/ekonomika-mir/"
       weight: 50
     - identifier: "obrazovanie"
       name: "Образование"
       url: "/posts/obrazovanie/"
       weight: 60
+    - identifier: "muzyka"
+      name: "Музыка"
+      url: "/posts/muzyka-analiz/"
+      weight: 70
     - identifier: "chelovek"
       name: "Человек. Психология"
       url: "/posts/chelovek-psikhologiya/"
-      weight: 70
-    - identifier: "yoga"
-      name: "Йога, здоровье"
-      url: "/posts/yoga-zdorovie/"
       weight: 80
+    - identifier: "oglavlenie"
+      name: "Оглавление"
+      url: "/navigator/"
+      weight: 90
     - identifier: "archive"
       name: "Архив"
       url: "https://archive.theosophia.ru"

@@ -9,4 +9,4 @@ resources/
 
 # Python
 __pycache__/
-*.pyc
+*.pyc_old_posts_backup/
