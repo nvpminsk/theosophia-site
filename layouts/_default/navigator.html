@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Оглавление | ГЕЛИОС</title>
+<meta name="description" content="Карта знаний портала ГЕЛИОС: разделы, подразделы и ключевые материалы">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+<div class="nav-page">
+  <header class="nav-header">
+    <div class="nav-top">
+      <a href="/theosophia-site/" class="back-link">← Обложка</a>
+      <div class="nav-tools">
+        <input type="search" class="nav-search" placeholder="Поиск по материалам...">
+        <button class="theme-toggle" id="themeToggle" title="Сменить тему">☀️</button>
+      </div>
+    </div>
+    <h1 class="nav-title">Оглавление</h1>
+    <p class="nav-sub">Карта знаний: восемь залов портала</p>
+  </header>
+
+  <main class="nav-grid">
+    {{ $sections := slice
+      (dict "slug" "dukhovnost-filosofiya-ezoterika" "title" "Духовность, философия, эзотерика" "desc" "Синтез восточных и западных традиций: от Кашмирского шиваизма до христианского гнозиса" "color" "#9B59B6" "emoji" "📖" "span" 1
+        "subs" (slice "Восток" "Христианский гнозис" "Теософия и алхимия" "Западная философия" "Сравнительный анализ" "Древние мифы"))
+      (dict "slug" "nauka" "title" "Наука" "desc" "Интегральный взгляд на открытия и парадигмы. Ядро — Физика Кармы" "color" "#3498DB" "emoji" "🔬" "span" 2
+        "subs" (slice "Физика Кармы ★" "Физика" "Биология" "Химия" "Геология и климат" "Математика" "Лингвистика" "Технологии" "Конференции"))
+      (dict "slug" "politika-ekonomika-ideologiya" "title" "Политика, экономика, идеология" "desc" "Авторский анализ социальных процессов и механизмов власти" "color" "#2ECC71" "emoji" "⚖️" "span" 1
+        "subs" (slice "Регионы мира" "Концептуальные работы" "Авторы и блогеры" "ERSD-политика" "Художественный формат"))
+      (dict "slug" "obrazovanie" "title" "Образование" "desc" "Методы, подходы и размышления о том, как учиться и учить" "color" "#E67E22" "emoji" "🎓" "span" 1
+        "subs" (slice "ИИ в образовании" "Развитие человека" "Клуб КЛИО"))
+      (dict "slug" "drevnie-tsivilizatsii" "title" "Древние цивилизации" "desc" "Скрытые механизмы развития человечества — от Атлантиды до наших дней" "color" "#D4A574" "emoji" "🏛" "span" 1
+        "subs" (slice "Философия истории" "Истоки" "Наследники Атлантиды" "Сакральные центры" "Механизмы и технологии"))
+      (dict "slug" "muzyka-analiz" "title" "Музыка" "desc" "Анализ и осмысление музыки: как она устроена и что говорит о сознании" "color" "#F1C40F" "emoji" "🎵" "span" 1
+        "subs" (slice "Философия музыки" "Западная классика" "Восточная сакральная" "Практика"))
+      (dict "slug" "chelovek-psikhologiya" "title" "Человек. Психология" "desc" "Природа личности, механизмы сознания и пути развития" "color" "#E91E63" "emoji" "🧠" "span" 1
+        "subs" (slice "Самопознание" "Мужчина и женщина" "Нейробиология" "Подсознание и цифровая гигиена"))
+      (dict "slug" "yoga-zdorovie" "title" "Йога, здоровье" "desc" "Практики гармонизации тела, ума и духа" "color" "#1ABC9C" "emoji" "🧘" "span" 1
+        "subs" (slice "Практики йоги" "Тайцзицюань и цигун" "Иммунитет и долголетие" "Питание и дыхание"))
+    }}
+
+    {{ range $sections }}
+    {{ $sec := $.Site.GetPage (printf "/posts/%s" .slug) }}
+    {{ $count := 0 }}
+    {{ if $sec }}{{ $count = len $sec.RegularPages }}{{ end }}
+    <article class="hall" style="--accent:{{ .color }};grid-column:span {{ .span }};">
+      <header class="hall-head">
+        <span class="hall-emoji">{{ .emoji }}</span>
+        <h2 class="hall-title"><a href="/theosophia-site/posts/{{ .slug }}/">{{ .title }}</a></h2>
+        {{ if eq $count 0 }}<span class="hall-badge">Наполняется</span>{{ else }}<span class="hall-count">{{ $count }}</span>{{ end }}
+      </header>
+      <p class="hall-desc">{{ .desc }}</p>
+
+      <div class="hall-subs">
+        {{ range .subs }}<span class="sub-chip">{{ . }}</span>{{ end }}
+      </div>
+
+      <div class="hall-featured">
+        {{ if gt $count 0 }}
+          {{ range first 3 $sec.RegularPages }}
+          <a href="{{ .RelPermalink }}" class="feat-link">📄 {{ .Title | truncate 60 }}</a>
+          {{ end }}
+        {{ else }}
+          <span class="feat-placeholder">Статья 1</span>
+          <span class="feat-placeholder">Статья 2</span>
+          <span class="feat-placeholder">Статья 3</span>
+        {{ end }}
+      </div>
+
+      <a href="/theosophia-site/posts/{{ .slug }}/" class="hall-more">Весь раздел →</a>
+    </article>
+    {{ end }}
+  </main>
+
+  <section class="nav-bottom">
+    <h2 class="bottom-title">Последние материалы</h2>
+    <div class="latest-list">
+      {{ range first 6 (where .Site.RegularPages "Section" "posts") }}
+      <a href="{{ .RelPermalink }}" class="latest-item">
+        <span class="latest-title">{{ .Title | truncate 70 }}</span>
+        <span class="latest-date">{{ .Date.Format "02.01.2006" }}</span>
+      </a>
+      {{ else }}
+      <p class="latest-empty">Материалы появятся после публикации</p>
+      {{ end }}
+    </div>
+  </section>
+
+  <footer class="nav-footer">
+    <span>© 2026 ГЕЛИОС — Авторский проект Николая Панчишина</span>
+  </footer>
+</div>
+
+<style>
+:root{
+  --bg:#111524; --panel:#161B2E; --panel2:#1B2138;
+  --text:#E5E7EB; --muted:#8B93A7; --line:rgba(255,255,255,.07);
+}
+html[data-theme="light"]{
+  --bg:#F5F2EB; --panel:#FBF9F4; --panel2:#F2EEE4;
+  --text:#2B2620; --muted:#6B6357; --line:rgba(80,60,20,.12);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{background:var(--bg);color:var(--text);font-family:'Inter',system-ui,sans-serif;-webkit-font-smoothing:antialiased;transition:background .3s,color .3s}
+.nav-page{max-width:1240px;margin:0 auto;padding:28px 22px 40px}
+
+.nav-header{margin-bottom:28px}
+.nav-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:26px;gap:14px;flex-wrap:wrap}
+.back-link{color:var(--muted);text-decoration:none;font-size:.85rem;letter-spacing:.5px;transition:color .2s}
+.back-link:hover{color:#D4A574}
+.nav-tools{display:flex;align-items:center;gap:10px}
+.nav-search{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:9px 14px;color:var(--text);font-size:.85rem;width:230px;font-family:inherit;outline:none;transition:border-color .2s}
+.nav-search::placeholder{color:var(--muted)}
+.nav-search:focus{border-color:#D4A574}
+.theme-toggle{background:var(--panel);border:1px solid var(--line);border-radius:8px;width:38px;height:38px;cursor:pointer;font-size:1rem;line-height:1;transition:border-color .2s}
+.theme-toggle:hover{border-color:#D4A574}
+
+.nav-title{font-family:'Cormorant Garamond',Georgia,serif;font-size:2.6rem;font-weight:700;letter-spacing:.06em;color:#D4A574;margin-bottom:4px}
+.nav-sub{color:var(--muted);font-size:.9rem;letter-spacing:.5px}
+
+.nav-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:36px}
+.hall{background:var(--panel);border:1px solid var(--line);border-top:2px solid var(--accent);border-radius:12px;padding:20px 18px;display:flex;flex-direction:column;transition:border-color .25s,transform .25s,box-shadow .25s}
+.hall:hover{transform:translateY(-3px);box-shadow:0 8px 30px rgba(0,0,0,.25)}
+.hall-head{display:flex;align-items:center;gap:9px;margin-bottom:8px;flex-wrap:wrap}
+.hall-emoji{font-size:1.35rem;line-height:1}
+.hall-title{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.28rem;font-weight:600;line-height:1.2;flex:1;min-width:0}
+.hall-title a{color:var(--text);text-decoration:none;transition:color .2s}
+.hall-title a:hover{color:var(--accent)}
+.hall-badge{font-size:.6rem;text-transform:uppercase;letter-spacing:.9px;color:var(--muted);border:1px solid var(--line);border-radius:20px;padding:2px 7px;white-space:nowrap}
+.hall-count{font-size:.68rem;color:var(--accent);border:1px solid var(--accent);border-radius:20px;padding:1px 7px;opacity:.8}
+.hall-desc{color:var(--muted);font-size:.79rem;line-height:1.5;margin-bottom:14px}
+.hall-subs{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}
+.sub-chip{font-size:.72rem;color:var(--text);background:var(--panel2);border:1px solid var(--line);border-radius:6px;padding:4px 9px;opacity:.9;transition:border-color .2s,color .2s;cursor:default}
+.sub-chip:hover{border-color:var(--accent);color:var(--accent)}
+.hall-featured{display:flex;flex-direction:column;gap:5px;margin-bottom:14px;margin-top:auto}
+.feat-link{color:var(--muted);font-size:.76rem;text-decoration:none;line-height:1.35;transition:color .2s}
+.feat-link:hover{color:var(--accent)}
+.feat-placeholder{color:var(--muted);font-size:.72rem;font-style:italic;opacity:.45;border-bottom:1px dashed var(--line);padding:3px 0}
+.hall-more{color:var(--accent);font-size:.78rem;text-decoration:none;font-weight:500;letter-spacing:.3px;transition:opacity .2s;margin-top:2px}
+.hall-more:hover{opacity:.75}
+
+.nav-bottom{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:20px 22px;margin-bottom:24px}
+.bottom-title{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.3rem;font-weight:600;color:#D4A574;margin-bottom:14px}
+.latest-list{display:grid;grid-template-columns:repeat(2,1fr);gap:8px 22px}
+.latest-item{display:flex;justify-content:space-between;gap:12px;text-decoration:none;padding:6px 0;border-bottom:1px solid var(--line);transition:color .2s}
+.latest-title{color:var(--text);font-size:.82rem;line-height:1.3}
+.latest-item:hover .latest-title{color:#D4A574}
+.latest-date{color:var(--muted);font-size:.72rem;white-space:nowrap}
+.latest-empty{color:var(--muted);font-size:.82rem;font-style:italic}
+
+.nav-footer{text-align:center;color:var(--muted);font-size:.72rem;padding-top:14px;border-top:1px solid var(--line)}
+
+@media(max-width:1024px){
+.nav-grid{grid-template-columns:repeat(2,1fr)}
+.hall[style*="span 2"]{grid-column:span 2}
+}
+@media(max-width:680px){
+.nav-page{padding:20px 14px 30px}
+.nav-grid{grid-template-columns:1fr;gap:12px}
+.hall[style*="span 2"]{grid-column:span 1}
+.nav-title{font-size:2rem}
+.nav-search{width:150px}
+.latest-list{grid-template-columns:1fr}
+.nav-top{gap:10px}
+}
+</style>
+
+<script>
+(function(){
+  var root = document.documentElement;
+  var btn = document.getElementById('themeToggle');
+  var saved = localStorage.getItem('gelios-theme');
+  if (saved === 'light') { root.dataset.theme = 'light'; btn.textContent = '🌙'; }
+  btn.addEventListener('click', function(){
+    var isLight = root.dataset.theme === 'light';
+    root.dataset.theme = isLight ? 'dark' : 'light';
+    btn.textContent = isLight ? '☀️' : '🌙';
+    localStorage.setItem('gelios-theme', isLight ? 'dark' : 'light');
+  });
+})();
+</script>
+</body>
+</html>
