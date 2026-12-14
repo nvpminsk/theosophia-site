@@ -1,5 +1,5 @@
 baseURL: "https://nvpminsk.github.io/theosophia-site/"
-languageCode: "ru-ru"
+locale: "ru-ru"
 title: "ГЕЛИОС | Портал интегрального знания"
 theme: "stack"
 
