@@ -9,4 +9,7 @@ resources/
 
 # Python
 __pycache__/
-*.pyc_old_posts_backup/
+*.pyc
+
+# Локальный бэкап старых статей
+_old_posts_backup/
