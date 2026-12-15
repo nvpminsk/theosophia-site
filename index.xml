@@ -1,113 +1,309 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>ГЕЛИОС | Портал интегрального знания</title><link>https://nvpminsk.github.io/theosophia-site/</link><description>Recent content on ГЕЛИОС | Портал интегрального знания</description><generator>Hugo -- gohugo.io</generator><language>ru-ru</language><lastBuildDate>Tue, 15 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://nvpminsk.github.io/theosophia-site/index.xml" rel="self" type="application/rss+xml"/><item><title>📋 TechLog: Состояние проекта ГЕЛИОС на 15 декабря 2026</title><link>https://nvpminsk.github.io/theosophia-site/posts/techlog-gelios-15-12-2026/</link><pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate><guid>https://nvpminsk.github.io/theosophia-site/posts/techlog-gelios-15-12-2026/</guid><description>&lt;h1 id="-techlog--проект-гелиос"&gt;📋 TechLog — Проект ГЕЛИОС
-&lt;/h1&gt;
- &lt;blockquote&gt;
- &lt;p&gt;&lt;strong&gt;Дата:&lt;/strong&gt; 15 декабря 2026&lt;br&gt;
-&lt;strong&gt;Назначение:&lt;/strong&gt; Единая точка входа по всем чатам проекта&lt;br&gt;
-&lt;strong&gt;Принцип:&lt;/strong&gt; Свежие записи вверху, устаревшее уходит вниз и удаляется&lt;/p&gt;
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>ГЕЛИОС | Портал интегрального знания</title><link>https://nvpminsk.github.io/theosophia-site/</link><description>Recent content on ГЕЛИОС | Портал интегрального знания</description><generator>Hugo -- gohugo.io</generator><language>ru-ru</language><lastBuildDate>Tue, 15 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://nvpminsk.github.io/theosophia-site/index.xml" rel="self" type="application/rss+xml"/><item><title>ГЕЛИОС | TechLog — Форматы работы</title><link>https://nvpminsk.github.io/theosophia-site/posts/techlog-gelios-15-12-2026/</link><pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate><guid>https://nvpminsk.github.io/theosophia-site/posts/techlog-gelios-15-12-2026/</guid><description>&lt;style&gt;
+/* --- Сброс и базовые переменные --- */
+:root {
+ --accent: #F5C542;
+ --accent-bg: rgba(245,197,66,0.12);
+ --card-bg: rgba(255,255,255,0.06);
+ --card-hover: rgba(255,255,255,0.1);
+ --text: #e0e0e0;
+ --text-dim: #999;
+ --border: rgba(255,255,255,0.1);
+ --radius: 14px;
+ --card-height: 340px;
+}
 
- &lt;/blockquote&gt;
-&lt;hr&gt;
+/* --- Шапка --- */
+.techlog-header {
+ display: flex; justify-content: space-between; align-items: flex-end;
+ flex-wrap: wrap; gap: 8px 20px; margin-bottom: 6px;
+}
+.techlog-header h1 {
+ font-size: 1.6rem; margin: 0; line-height: 1.2;
+}
+.techlog-header .meta {
+ display: flex; gap: 12px; flex-wrap: wrap;
+ font-size: 0.8rem; color: var(--text-dim);
+}
+.techlog-header .meta span { white-space: nowrap; }
+.techlog-header .user { font-size: 0.78rem; color: var(--text-dim); margin-top: 4px; }
 
- &lt;blockquote&gt;
- &lt;p&gt;📌 &lt;strong&gt;Текущая рекомендация:&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Больше всего работы сегодня сделано по 🌐 САЙТУ&lt;/strong&gt; — полная переработка структуры, кастомные шаблоны, чистка. Молодец!&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Следующий логичный шаг:&lt;/strong&gt; продолжать сайт — сделать кастомные шаблоны для остальных 7 разделов (аналогично Науке), потом поиск (Lunr.js), потом домен и /radio/.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Не забывай:&lt;/strong&gt; как ответит Internet Archive — загрузить оставшиеся 12 MP3 и создать страницу &lt;code&gt;/radio/&lt;/code&gt;.&lt;/p&gt;
+/* --- Сводный баннер (жёлтый) --- */
+.banner {
+ background: var(--accent-bg); border: 1px solid var(--accent);
+ border-radius: var(--radius); padding: 16px 20px; margin: 14px 0 20px;
+ display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 16px;
+}
+@media (max-width: 700px) { .banner { grid-template-columns: 1fr; } }
+.banner h3 {
+ font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.06em;
+ color: var(--accent); margin: 0 0 8px; font-weight: 600;
+}
+.banner ul { margin: 0; padding: 0 0 0 16px; font-size: 0.82rem; line-height: 1.5; color: var(--text); }
+.banner li { margin-bottom: 4px; }
 
- &lt;/blockquote&gt;
-&lt;hr&gt;
-&lt;h2 id="-свежие-записи"&gt;🆕 Свежие записи
-&lt;/h2&gt;&lt;h3 id="15-декабря-2026"&gt;15 декабря 2026
-&lt;/h3&gt;&lt;h4 id="-сайт--полная-переработка-"&gt;🌐 Сайт — полная переработка 🔥
-&lt;/h4&gt;&lt;p&gt;Сегодня сделана &lt;strong&gt;огромная работа по сайту.&lt;/strong&gt; Фактически он перестроен с нуля.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Что сделано:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;Создана &lt;strong&gt;полная иерархия подразделов&lt;/strong&gt; — 48 папок &lt;code&gt;_index.md&lt;/code&gt; для всех 8 категорий. Каждая тема теперь имеет детальную структуру&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Наука&lt;/strong&gt; — отдельный кастомный шаблон: герой с фоном из формул, 10 подразделов, блоки аудио/видео/видеотека, концептуальные статьи, новости. Эмблема в одной строке с названием&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Физика Кармы&lt;/strong&gt; — выделена из Науки в самостоятельный раздел (4 слоя: художественный, научно-популярный, эзотерический, строгий научный)&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Навигатор&lt;/strong&gt; — полностью переработан. Сетка 4 колонки, 8 разделов, в каждом блоке описание + подразделы-плашки + опорные статьи + «Весь раздел →». Блок «Последние материалы» внизу, поиск (строка)&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Обложка&lt;/strong&gt; — золотое древо Ашваттха (4-я версия от Gemini), эмблема НИЦ ГЕЛИОС по центру, заголовок Cormorant Garamond с золотым градиентом, девиз ΓΝΩΘΙΣ ΣΑΥΤΟΝ, акростих (Гармония·Единение·Любовь·Искренность·Оптимизм·Свобода), 8 карточек 4×2&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;copy_to_site.py&lt;/strong&gt; — заработал: маркировка &lt;code&gt;=&lt;/code&gt; → публикуется на сайт&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Чистка:&lt;/strong&gt; удалены дубли старых статей (4 файла о происхождении человека). Музыка и Йога — убраны с сайта&lt;/li&gt;
-&lt;li&gt;Статьи перемещены: Блаватская и родство Земли-Луны — в новые структурированные папки&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;Состояние:&lt;/strong&gt; ✅ Базовая структура сайта готова. &lt;strong&gt;Следующий этап:&lt;/strong&gt; кастомные шаблоны для остальных разделов, затем поиск.&lt;/p&gt;
-&lt;hr&gt;
-&lt;h4 id="-techlog--создана-эта-страница"&gt;📋 TechLog — создана эта страница
-&lt;/h4&gt;&lt;p&gt;Страница TechLog опубликована и обновляется. Формат — лента свежих записей + архив по темам.&lt;/p&gt;
-&lt;hr&gt;
-&lt;h3 id="ранее-до-15-декабря"&gt;Ранее (до 15 декабря)
-&lt;/h3&gt;&lt;h4 id="-видео"&gt;🎬 Видео
-&lt;/h4&gt;&lt;p&gt;&lt;strong&gt;Что сделано:&lt;/strong&gt; Разработан пайплайн: одна статичная картинка + аудио → MP4 через FFmpeg. GIF забракован (даёт ~1000 МБ). Рабочий формат: JPG/PNG + zoom, размер ~30-80 МБ за 17 мин. Написан скилл &lt;code&gt;Скилл_Видео_из_заставки_и_аудио.md&lt;/code&gt;. Итог отправлен в Telegram.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Проблема:&lt;/strong&gt; Пока только 1 картинка на видео. Для многослайдовых презентаций решение не доработано.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Статус:&lt;/strong&gt; ✅ &lt;strong&gt;Базовое решение готово.&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Дальше:&lt;/strong&gt; YouTube API. Многослайдовые видео (если понадобится).&lt;/p&gt;
-&lt;hr&gt;
-&lt;h4 id="-аудио"&gt;🎧 Аудио
-&lt;/h4&gt;&lt;p&gt;&lt;strong&gt;Что сделано:&lt;/strong&gt; Проведён масштабный обзор TTS-сервисов (Яндекс SpeechKit, edge-tts, Fish Audio, NotebookLM). &lt;strong&gt;Выбран NotebookLM&lt;/strong&gt; — два голоса, диалоги, качество. Написан скилл озвучки. Написаны вспомогательные скрипты: &lt;code&gt;tts_yandex_speechkit.py&lt;/code&gt;, &lt;code&gt;1click_generate_audio.py&lt;/code&gt;.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Проблема:&lt;/strong&gt; NotebookLM — внешняя платформа Google. При сбоях нужен fallback (edge-tts).&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Статус:&lt;/strong&gt; ✅ &lt;strong&gt;Готово к использованию.&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Дальше:&lt;/strong&gt; Создать единый синтетический скилл аудио+видео.&lt;/p&gt;
-&lt;hr&gt;
-&lt;h4 id="-радио--internet-archive"&gt;📻 Радио / Internet Archive
-&lt;/h4&gt;&lt;p&gt;&lt;strong&gt;Что сделано:&lt;/strong&gt; Зарегистрирован аккаунт на IA, получены S3-ключи. Написаны скрипты: &lt;code&gt;convert_m4a_to_mp3.py&lt;/code&gt;, &lt;code&gt;ia_bulk_upload.py&lt;/code&gt;, &lt;code&gt;upload_philosophy.py&lt;/code&gt;. &lt;strong&gt;Загружено 9 файлов&lt;/strong&gt; (6 — Древние цивилизации, 2 — Бодрийяр, 1 — Кашмирский шиваизм). Ещё 12 MP3 готовы. Инструкция v3.0 написана.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Проблема:&lt;/strong&gt; Спам-фильтр нового аккаунта IA блокирует загрузку (503 Slow Down). Отправлен запрос в &lt;code&gt;info@archive.org&lt;/code&gt;.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Статус:&lt;/strong&gt; 🔄 &lt;strong&gt;На паузе.&lt;/strong&gt; Жду ответа (2-3 дня).&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Дальше:&lt;/strong&gt; Как ответят — загрузить 12 MP3, создать &lt;code&gt;/radio/&lt;/code&gt; на сайте.&lt;/p&gt;
-&lt;hr&gt;
-&lt;h4 id="-информация-и-структура-папок"&gt;📄 Информация и структура папок
-&lt;/h4&gt;&lt;p&gt;&lt;strong&gt;Что сделано:&lt;/strong&gt; Разработана &lt;strong&gt;Фабрика смыслов&lt;/strong&gt; — система метаданных и меток на файлах. Переименование и сквозная нумерация папок. Очистка дублей в «Новых диалогах», философии, науке. Логика: структура папок Obsidian = структура сайта. Файлы маркируются: &lt;code&gt;=&lt;/code&gt; (для сайта), &lt;code&gt;!&lt;/code&gt; (в работе), &lt;code&gt;#&lt;/code&gt; (авторские). Проведена полная чистка &lt;code&gt;z_Доп. форматы&lt;/code&gt;: синхронизация с Obsidian, структурирование музыки (75 .opus — табу), очистка &lt;code&gt;00. Входящее&lt;/code&gt;.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Статус:&lt;/strong&gt; ✅ &lt;strong&gt;Завершено.&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Дальше:&lt;/strong&gt; При новых файлах — следовать Фабрике смыслов.&lt;/p&gt;
-&lt;hr&gt;
-&lt;h4 id="-рисунки"&gt;🎨 Рисунки
-&lt;/h4&gt;
- &lt;blockquote&gt;
- &lt;p&gt;&lt;em&gt;Работа пока не ведётся.&lt;/em&gt;&lt;/p&gt;
+/* --- Сетка 3×2 --- */
+.grid6 {
+ display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 12px;
+ margin: 16px 0;
+}
+@media (max-width: 900px) { .grid6 { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 550px) { .grid6 { grid-template-columns: 1fr; } }
 
- &lt;/blockquote&gt;
-&lt;hr&gt;
-&lt;h2 id="-быстрый-доступ"&gt;📍 Быстрый доступ
-&lt;/h2&gt;&lt;table&gt;
-	&lt;thead&gt;
-			&lt;tr&gt;
-					&lt;th&gt;Что&lt;/th&gt;
-					&lt;th&gt;Где&lt;/th&gt;
-			&lt;/tr&gt;
-	&lt;/thead&gt;
-	&lt;tbody&gt;
-			&lt;tr&gt;
-					&lt;td&gt;Скилл по видео&lt;/td&gt;
-					&lt;td&gt;&lt;code&gt;04_ФОРМАТЫ/04_Видео/📋_Скилл_Видео_из_заставки_и_аудио.md&lt;/code&gt;&lt;/td&gt;
-			&lt;/tr&gt;
-			&lt;tr&gt;
-					&lt;td&gt;Скрипты&lt;/td&gt;
-					&lt;td&gt;&lt;code&gt;zz_Scripts_10/&lt;/code&gt; — конвертация, загрузка, Telegram&lt;/td&gt;
-			&lt;/tr&gt;
-			&lt;tr&gt;
-					&lt;td&gt;Сайт (локально)&lt;/td&gt;
-					&lt;td&gt;&lt;code&gt;D:\Projects\theosophia-site&lt;/code&gt;&lt;/td&gt;
-			&lt;/tr&gt;
-			&lt;tr&gt;
-					&lt;td&gt;Сайт (live)&lt;/td&gt;
-					&lt;td&gt;&lt;a class="link" href="https://nvpminsk.github.io/theosophia-site/" target="_blank" rel="noopener"
- &gt;nvpminsk.github.io/theosophia-site&lt;/a&gt;&lt;/td&gt;
-			&lt;/tr&gt;
-			&lt;tr&gt;
-					&lt;td&gt;Этот TechLog (live)&lt;/td&gt;
-					&lt;td&gt;&lt;a class="link" href="https://nvpminsk.github.io/theosophia-site/posts/techlog-gelios-15-12-2026/" target="_blank" rel="noopener"
- &gt;прямая ссылка&lt;/a&gt;&lt;/td&gt;
-			&lt;/tr&gt;
-			&lt;tr&gt;
-					&lt;td&gt;Папка чатов&lt;/td&gt;
-					&lt;td&gt;&lt;code&gt;w_История чатов в ChatBox/&lt;/code&gt;&lt;/td&gt;
-			&lt;/tr&gt;
-	&lt;/tbody&gt;
-&lt;/table&gt;
-&lt;hr&gt;
-&lt;p&gt;&lt;em&gt;Страница обновляется по мере поступления новых чатов.&lt;/em&gt;&lt;br&gt;
-&lt;em&gt;Старые записи удаляются, когда теряют актуальность.&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Обновлено: 15 декабря 2026, 15:46 UTC+3&lt;/em&gt;&lt;/p&gt;</description></item><item><title>Тестовая статья: Запуск конвейера ГЕЛИОС</title><link>https://nvpminsk.github.io/theosophia-site/posts/2026-12-14-test-konvejera-gelios/</link><pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate><guid>https://nvpminsk.github.io/theosophia-site/posts/2026-12-14-test-konvejera-gelios/</guid><description>&lt;h1 id="тестовая-статья-запуск-конвейера-гелиос"&gt;Тестовая статья: Запуск конвейера ГЕЛИОС
+/* --- Карточка блока --- */
+.block-card {
+ background: var(--card-bg); border: 1px solid var(--border);
+ border-radius: var(--radius); padding: 14px 16px;
+ height: var(--card-height);
+ display: flex; flex-direction: column;
+ transition: background 0.2s;
+}
+.block-card:hover { background: var(--card-hover); }
+.block-card .title {
+ display: flex; justify-content: space-between; align-items: center;
+ margin-bottom: 8px; flex-shrink: 0;
+}
+.block-card .title span:first-child {
+ font-weight: 700; font-size: 0.9rem;
+}
+.block-card .badge {
+ font-size: 0.62rem; text-transform: uppercase; letter-spacing: 0.05em;
+ padding: 2px 8px; border-radius: 20px; background: rgba(255,255,255,0.08);
+ color: var(--text-dim); font-weight: 600;
+}
+.block-card .badge.work { background: rgba(245,197,66,0.2); color: var(--accent); }
+.block-card .badge.done { background: rgba(76,175,80,0.18); color: #81C784; }
+.block-card .badge.wait { background: rgba(255,152,0,0.15); color: #FFB74D; }
+.block-card .badge.plan { background: rgba(100,181,246,0.12); color: #90CAF9; }
+.block-card .scroll-area {
+ flex: 1; overflow-y: auto; min-height: 0;
+ font-size: 0.78rem; line-height: 1.45; color: var(--text);
+ padding-right: 4px;
+}
+.block-card .scroll-area::-webkit-scrollbar { width: 3px; }
+.block-card .scroll-area::-webkit-scrollbar-thumb { background: rgba(255,255,255,0.15); border-radius: 4px; }
+.block-card .entry { margin-bottom: 6px; }
+.block-card .entry .date { color: var(--accent); font-weight: 600; }
+.block-card .entry .what { color: var(--text); }
+.block-card .next {
+ flex-shrink: 0; margin-top: 8px; padding-top: 8px;
+ border-top: 1px solid var(--border);
+ font-size: 0.78rem; font-weight: 600;
+}
+.block-card .next::before { content: "→ "; color: var(--accent); }
+.block-card .empty {
+ color: var(--text-dim); font-style: italic; font-size: 0.78rem;
+ margin-top: 8px;
+}
+
+/* --- Быстрый доступ (footer) --- */
+.quick-links {
+ margin-top: 18px; padding-top: 12px;
+ border-top: 1px solid var(--border);
+ display: flex; flex-wrap: wrap; gap: 8px 14px;
+ font-size: 0.78rem;
+}
+.quick-links a { color: var(--accent); text-decoration: none; }
+.quick-links a:hover { text-decoration: underline; }
+.techlog-footer {
+ margin-top: 14px; font-size: 0.72rem; color: var(--text-dim);
+}
+&lt;/style&gt;
+&lt;div class="techlog-header"&gt;
+ &lt;div&gt;
+ &lt;h1&gt;← ГЕЛИОС | TechLog — Форматы работы&lt;/h1&gt;
+ &lt;div class="meta"&gt;
+ &lt;span&gt;📅 15.12.2026&lt;/span&gt;
+ &lt;span&gt;⏱ Обновлено: 15 декабря 2026, 23:45&lt;/span&gt;
+ &lt;/div&gt;
+ &lt;div class="user"&gt;Журнал разработки и форматов контента&lt;/div&gt;
+ &lt;/div&gt;
+&lt;/div&gt;
+&lt;!-----------------------------------------------------------&gt;
+&lt;!---------------------- СВОДНЫЙ БАННЕР ----------------------&gt;
+&lt;!-----------------------------------------------------------&gt;
+&lt;div class="banner"&gt;
+ &lt;div&gt;
+ &lt;h3&gt;✅ Сделано за день&lt;/h3&gt;
+ &lt;ul&gt;
+ &lt;li&gt;Создана полная иерархия подразделов для 8 категорий (48 папок)&lt;/li&gt;
+ &lt;li&gt;Собран кастомный шаблон раздела «Наука» с героем и 10 подразделами&lt;/li&gt;
+ &lt;li&gt;«Физика Кармы» выделена как самостоятельный раздел (4 слоя)&lt;/li&gt;
+ &lt;li&gt;Навигатор переработан: сетка 4 колонки, 8 разделов, поиск&lt;/li&gt;
+ &lt;li&gt;Обложка: золотое древо Ашваттха, эмблема, акростих&lt;/li&gt;
+ &lt;/ul&gt;
+ &lt;/div&gt;
+ &lt;div&gt;
+ &lt;h3&gt;💡 Основные заделы&lt;/h3&gt;
+ &lt;ul&gt;
+ &lt;li&gt;12 MP3 готовы к загрузке на Internet Archive для Радио ГЕЛИОС&lt;/li&gt;
+ &lt;li&gt;copy_to_site.py настроен — маркировка «=» публикует на сайт&lt;/li&gt;
+ &lt;li&gt;FFmpeg-пайплайн для видео работает (1 картинка + аудио → MP4)&lt;/li&gt;
+ &lt;li&gt;NotebookLM выбран для озвучки статей&lt;/li&gt;
+ &lt;/ul&gt;
+ &lt;/div&gt;
+ &lt;div&gt;
+ &lt;h3&gt;🚀 Задачи на будущее&lt;/h3&gt;
+ &lt;ul&gt;
+ &lt;li&gt;Обойти блокировку Internet Archive (503 Slow Down)&lt;/li&gt;
+ &lt;li&gt;Кастомные шаблоны для остальных 7 разделов (как у Науки)&lt;/li&gt;
+ &lt;li&gt;Полнотекстовый поиск (Hugo JSON + Lunr.js)&lt;/li&gt;
+ &lt;li&gt;Страница /radio/ с плеером&lt;/li&gt;
+ &lt;li&gt;Привязка домена theosophia.ru&lt;/li&gt;
+ &lt;/ul&gt;
+ &lt;/div&gt;
+&lt;/div&gt;
+&lt;!-----------------------------------------------------------&gt;
+&lt;!----------------------- СЕТКА 3×2 --------------------------&gt;
+&lt;!-----------------------------------------------------------&gt;
+&lt;div class="grid6"&gt;
+&lt;!-- 01. Картинки --&gt;
+&lt;div class="block-card"&gt;
+ &lt;div class="title"&gt;
+ &lt;span&gt;🖼️ 01. Картинки&lt;/span&gt;
+ &lt;span class="badge"&gt;ОЖИДАНИЕ&lt;/span&gt;
+ &lt;/div&gt;
+ &lt;div class="scroll-area"&gt;
+ &lt;div class="empty"&gt;Пока задач нет • Все фоновые изображения и схемы на сегодня подготовлены&lt;/div&gt;
+ &lt;/div&gt;
+ &lt;div class="next"&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;!-- 02. Информация и структура --&gt;
+&lt;div class="block-card"&gt;
+ &lt;div class="title"&gt;
+ &lt;span&gt;📄 02. Информация и структура&lt;/span&gt;
+ &lt;span class="badge work"&gt;В РАБОТЕ&lt;/span&gt;
+ &lt;/div&gt;
+ &lt;div class="scroll-area"&gt;
+ &lt;div class="entry"&gt;
+ &lt;span class="date"&gt;15.12.2026&lt;/span&gt;
+ &lt;span class="what"&gt; • Настроен copy_to_site.py, фильтрация Obsidian по метке «=»&lt;/span&gt;
+ &lt;/div&gt;
+ &lt;div class="entry"&gt;
+ &lt;span class="date"&gt;14.12.2026&lt;/span&gt;
+ &lt;span class="what"&gt; • Очищены дублирующие файлы и старые копии папок. Фабрика смыслов — структурирована&lt;/span&gt;
+ &lt;/div&gt;
+ &lt;div class="entry"&gt;
+ &lt;span class="date"&gt;13.12.2026&lt;/span&gt;
+ &lt;span class="what"&gt; • Разработана Фабрика смыслов: метаданные, метки (=, !, #), сквозная нумерация&lt;/span&gt;
+ &lt;/div&gt;
+ &lt;/div&gt;
+ &lt;div class="next"&gt;Массовое тестирование парсинга метаданных&lt;/div&gt;
+&lt;/div&gt;
+&lt;!-- 03. PDF и PowerPoint презентации --&gt;
+&lt;div class="block-card"&gt;
+ &lt;div class="title"&gt;
+ &lt;span&gt;📊 03. PDF и PowerPoint&lt;/span&gt;
+ &lt;span class="badge plan"&gt;ПЛАН&lt;/span&gt;
+ &lt;/div&gt;
+ &lt;div class="scroll-area"&gt;
+ &lt;div class="entry"&gt;
+ &lt;span class="date"&gt;15.12.2026&lt;/span&gt;
+ &lt;span class="what"&gt; • Размечены концептуальные схемы для презентаций&lt;/span&gt;
+ &lt;/div&gt;
+ &lt;div class="entry"&gt;
+ &lt;span class="date"&gt;14.12.2026&lt;/span&gt;
+ &lt;span class="what"&gt; • Выявлены ключевые слайды по «Физике Кармы»&lt;/span&gt;
+ &lt;/div&gt;
+ &lt;/div&gt;
+ &lt;div class="next"&gt;Экспорт базовых PPTX-слайдов в статику сайта&lt;/div&gt;
+&lt;/div&gt;
+&lt;!-- 04. Аудио --&gt;
+&lt;div class="block-card"&gt;
+ &lt;div class="title"&gt;
+ &lt;span&gt;🎙️ 04. Аудио&lt;/span&gt;
+ &lt;span class="badge wait"&gt;ЖДЁМ&lt;/span&gt;
+ &lt;/div&gt;
+ &lt;div class="scroll-area"&gt;
+ &lt;div class="entry"&gt;
+ &lt;span class="date"&gt;15.12.2026&lt;/span&gt;
+ &lt;span class="what"&gt; • NotebookLM сгенерировал введения для разделов&lt;/span&gt;
+ &lt;/div&gt;
+ &lt;div class="entry"&gt;
+ &lt;span class="date"&gt;14.12.2026&lt;/span&gt;
+ &lt;span class="what"&gt; • 12 MP3 готовы к загрузке на Internet Archive&lt;/span&gt;
+ &lt;/div&gt;
+ &lt;div class="entry"&gt;
+ &lt;span class="date"&gt;13.12.2026&lt;/span&gt;
+ &lt;span class="what"&gt; • Выбран NotebookLM как основной TTS-инструмент. Написан скилл озвучки&lt;/span&gt;
+ &lt;/div&gt;
+ &lt;div class="entry"&gt;
+ &lt;span class="date"&gt;12.12.2026&lt;/span&gt;
+ &lt;span class="what"&gt; • 9 файлов загружены на IA. Написаны скрипты конвертации и загрузки&lt;/span&gt;
+ &lt;/div&gt;
+ &lt;/div&gt;
+ &lt;div class="next"&gt;Преодолеть 503 Slow Down на Internet Archive; запуск /radio/&lt;/div&gt;
+&lt;/div&gt;
+&lt;!-- 05. Видео --&gt;
+&lt;div class="block-card"&gt;
+ &lt;div class="title"&gt;
+ &lt;span&gt;🎥 05. Видео&lt;/span&gt;
+ &lt;span class="badge done"&gt;ГОТОВО&lt;/span&gt;
+ &lt;/div&gt;
+ &lt;div class="scroll-area"&gt;
+ &lt;div class="entry"&gt;
+ &lt;span class="date"&gt;15.12.2026&lt;/span&gt;
+ &lt;span class="what"&gt; • FFmpeg-пайплайн оптимизирован: 1 картинка + аудио → MP4 1080p&lt;/span&gt;
+ &lt;/div&gt;
+ &lt;div class="entry"&gt;
+ &lt;span class="date"&gt;13.12.2026&lt;/span&gt;
+ &lt;span class="what"&gt; • Подготовлены видеоматериалы для YouTube-раздела. Скилл написан&lt;/span&gt;
+ &lt;/div&gt;
+ &lt;div class="entry"&gt;
+ &lt;span class="date"&gt;12.12.2026&lt;/span&gt;
+ &lt;span class="what"&gt; • GIF забракован (1000 МБ). Фикс: JPG/PNG + zoom, 30-80 МБ за 17 мин&lt;/span&gt;
+ &lt;/div&gt;
+ &lt;/div&gt;
+ &lt;div class="next"&gt;Привязка видеоплееров в карточках разделов. YouTube API&lt;/div&gt;
+&lt;/div&gt;
+&lt;!-- 06. Сайт --&gt;
+&lt;div class="block-card"&gt;
+ &lt;div class="title"&gt;
+ &lt;span&gt;🌐 06. Сайт&lt;/span&gt;
+ &lt;span class="badge work"&gt;В РАБОТЕ&lt;/span&gt;
+ &lt;/div&gt;
+ &lt;div class="scroll-area"&gt;
+ &lt;div class="entry"&gt;
+ &lt;span class="date"&gt;15.12.2026&lt;/span&gt;
+ &lt;span class="what"&gt; • 🔥 Обновлён раздел «Наука»: кастомный шаблон, фон с формулами, 10 подразделов&lt;/span&gt;
+ &lt;/div&gt;
+ &lt;div class="entry"&gt;
+ &lt;span class="date"&gt;15.12.2026&lt;/span&gt;
+ &lt;span class="what"&gt; • Вынесена «Физика Кармы» как отдельный раздел (4 слоя)&lt;/span&gt;
+ &lt;/div&gt;
+ &lt;div class="entry"&gt;
+ &lt;span class="date"&gt;15.12.2026&lt;/span&gt;
+ &lt;span class="what"&gt; • Навигатор переработан: сетка 4 колонки, 8 разделов, поиск, «Последние материалы»&lt;/span&gt;
+ &lt;/div&gt;
+ &lt;div class="entry"&gt;
+ &lt;span class="date"&gt;15.12.2026&lt;/span&gt;
+ &lt;span class="what"&gt; • Обложка: древо Ашваттха, эмблема, акростих, 8 карточек 4×2&lt;/span&gt;
+ &lt;/div&gt;
+ &lt;div class="entry"&gt;
+ &lt;span class="date"&gt;14.12.2026&lt;/span&gt;
+ &lt;span class="what"&gt; • Адаптивный макет навигатора и обложки. Настроен CI/CD&lt;/span&gt;
+ &lt;/div&gt;
+ &lt;div class="entry"&gt;
+ &lt;span class="date"&gt;13.12.2026&lt;/span&gt;
+ &lt;span class="what"&gt; • Создан Hugo-сайт на GitHub Pages, тема Stack, 8 разделов&lt;/span&gt;
+ &lt;/div&gt;
+ &lt;/div&gt;
+ &lt;div class="next"&gt;Кастомные шаблоны для остальных разделов. Поиск. Домен theosophia.ru&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;!-----------------------------------------------------------&gt;
+&lt;!---------------------- БЫСТРЫЙ ДОСТУП -----------------------&gt;
+&lt;!-----------------------------------------------------------&gt;
+&lt;div class="quick-links"&gt;
+ ⚡ &lt;strong&gt;БЫСТРЫЙ ДОСТУП:&lt;/strong&gt;
+ &lt;a href="https://github.com/nvpminsk/theosophia-site" target="_blank"&gt;🐙 Репозиторий GitHub&lt;/a&gt;
+ &lt;a href="https://nvpminsk.github.io/theosophia-site/" target="_blank"&gt;🌍 Live-версия (GitHub Pages)&lt;/a&gt;
+ &lt;a href="https://nvpminsk.github.io/theosophia-site/navigator/" target="_blank"&gt;📖 Навигатор&lt;/a&gt;
+ &lt;span&gt;📁 Папка чатов: w_История чатов в ChatBox/&lt;/span&gt;
+ &lt;span&gt;📓 Obsidian: 10_md. Техническая работа над проектом ГЕЛИОС&lt;/span&gt;
+&lt;/div&gt;
+&lt;div class="techlog-footer"&gt;
+ © 2026 ГЕЛИОС • TechLog — Форматы работы • Николай Панчишин • Hugo &amp;amp; GitHub Pages
+&lt;/div&gt;</description></item><item><title>Тестовая статья: Запуск конвейера ГЕЛИОС</title><link>https://nvpminsk.github.io/theosophia-site/posts/2026-12-14-test-konvejera-gelios/</link><pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate><guid>https://nvpminsk.github.io/theosophia-site/posts/2026-12-14-test-konvejera-gelios/</guid><description>&lt;h1 id="тестовая-статья-запуск-конвейера-гелиос"&gt;Тестовая статья: Запуск конвейера ГЕЛИОС
 &lt;/h1&gt;&lt;p&gt;Это тестовая статья для проверки конвейера &lt;strong&gt;Obsidian → copy_to_site.py → Hugo → GitHub&lt;/strong&gt;.&lt;/p&gt;
 &lt;h2 id="что-проверяем"&gt;Что проверяем
 &lt;/h2&gt;&lt;ol&gt;
