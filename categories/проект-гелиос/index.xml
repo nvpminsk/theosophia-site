@@ -6,7 +6,20 @@ aside.sidebar, .sidebar, .left-sidebar, .right-sidebar,
 .left-col, .right-col, .panel-left, .panel-right,
 .site-name, .site-description, .site-logo,
 .logo, .navbar, .page-header,
-header[role="banner"] {
+header[role="banner"],
+/* Скрываем breadcrumb-ссылку категории "Проект ГЕЛИОС" над заголовком */
+.article-header .article-details .article-category a,
+.article-header .article-details .article-category,
+.article-header .article-details .series-label,
+/* Скрываем теги в футере статьи */
+.article-footer .article-tags,
+.article-footer .article-tags li,
+.article-footer .article-tags a,
+/* Скрываем любые ссылки на категории над заголовком */
+.article-header [class*="category"],
+.article-header [class*="breadcrumb"],
+.article-header nav,
+.article-header .container &gt; a:first-child {
  display: none !important;
 }
 .main, .container, .content-wrap,
