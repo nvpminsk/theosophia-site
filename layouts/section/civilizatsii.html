@@ -10,26 +10,26 @@
 </head>
 <body>
 <div class="page">
-<header class="top-bar">
+<header class="top-bar" style="background:url(/theosophia-site/images/panel-civilizatsii.jpg) center/cover no-repeat;border-bottom:1px solid rgba(180,83,9,.3)">
 <div class="top-bar-inner">
 <div class="top-left">
-<a href="/theosophia-site/navigator/" class="top-home">← ГЕЛИОС</a>
-<span class="top-sep">|</span><span class="top-section">ДРЕВНИЕ ЦИВИЛИЗАЦИИ</span>
-<div class="breadcrumbs">Главная / Оглавление / <span class="bc-current">Древние цивилизации</span></div>
+<a href="/theosophia-site/navigator/" class="top-home" style="color:#D4A574">← ГЕЛИОС</a>
+<span class="top-sep" style="color:rgba(212,165,116,.4)">|</span><span class="top-section" style="color:#E5C9A0">ДРЕВНИЕ ЦИВИЛИЗАЦИИ</span>
+<div class="breadcrumbs" style="color:rgba(200,180,140,.6)">Главная / Оглавление / <span class="bc-current" style="color:#D4A574">Древние цивилизации</span></div>
 </div>
 <div class="top-right">
 <nav class="top-anchors">
-<a href="#methodology" class="anchor-link">Методология</a>
-<a href="#directions" class="anchor-link">Направления</a>
-<a href="#books" class="anchor-link">Книги</a>
-<a href="#research" class="anchor-link">Исследования</a>
-<a href="#media" class="anchor-link">Медиатека</a>
+<a href="#methodology" class="anchor-link" style="color:rgba(200,180,140,.7)">Методология</a>
+<a href="#directions" class="anchor-link" style="color:rgba(200,180,140,.7)">Направления</a>
+<a href="#books" class="anchor-link" style="color:rgba(200,180,140,.7)">Книги</a>
+<a href="#research" class="anchor-link" style="color:rgba(200,180,140,.7)">Исследования</a>
+<a href="#media" class="anchor-link" style="color:rgba(200,180,140,.7)">Медиатека</a>
 </nav>
 <div class="top-tools">
-<input type="search" class="top-search" placeholder="Поиск...">
-<button class="theme-btn" id="themeToggle">☀️</button>
+<input type="search" class="top-search" placeholder="Поиск..." style="background:rgba(255,255,255,.08);border-color:rgba(200,180,140,.2);color:#E5C9A0">
+<button class="theme-btn" id="themeToggle" style="background:rgba(255,255,255,.08);border-color:rgba(200,180,140,.2)">☀️</button>
 </div>
-<a href="/theosophia-site/navigator/" class="all-sections-btn">Все разделы</a>
+<a href="/theosophia-site/navigator/" class="all-sections-btn" style="background:#B45309;color:#fff">Все разделы</a>
 </div>
 </div>
 </header>
@@ -168,11 +168,11 @@
 
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
-body{font-family:Inter,system-ui,sans-serif;background:#F5F2EB;color:#2B2620;overflow-x:hidden;--bg:#F5F2EB;--panel:#FBF9F4;--muted:#6B6357;--line:rgba(80,60,20,.1);--text:#2B2620;--accent-base:#8A6A3B}
-html[data-theme=dark]{--bg:#0a0e1a;--panel:#111827;--muted:#8B93A7;--line:rgba(255,255,255,.07);--text:#E5E7EB;--accent-base:#D4A574}
+body{font-family:Inter,system-ui,sans-serif;background:#2B1B0E;color:#E5C9A0;overflow-x:hidden;--bg:#2B1B0E;--panel:rgba(60,35,15,.7);--muted:#A08060;--line:rgba(180,83,9,.15);--text:#E5C9A0;--accent-base:#D4A574}
+html[data-theme=dark]{--bg:#0e0602;--panel:rgba(30,15,5,.85);--muted:#9C8A78;--line:rgba(180,83,9,.2);--text:#D4C5B0;--accent-base:#C99860}
 html,body{background:var(--bg);color:var(--text);transition:background .3s,color .3s}
 .page{max-width:1280px;margin:0 auto;padding:0 20px 20px}
-.top-bar{position:sticky;top:0;z-index:10;background:var(--bg);border-bottom:1px solid var(--line);padding:10px 0}
+.top-bar{position:sticky;top:0;z-index:10;background:var(--bg);border-bottom:1px solid var(--line);padding:10px 0;min-height:56px}
 .top-bar-inner{display:flex;justify-content:space-between;align-items:center;gap:14px}
 .top-left{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
 .top-home{color:var(--accent-base);text-decoration:none;font-size:.82rem;font-weight:500;letter-spacing:.4px}
