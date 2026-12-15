@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ru-ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Наука | ГЕЛИОС</title>
+<meta name="description" content="Физика, биология, химия, геология, лингвистика — интегральный авторский взгляд на науку">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Cormorant+SC:wght@600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+<div class="science-page">
+
+  <!-- Hero с фоном -->
+  <div class="hero" style="background:url(/theosophia-site/images/bg-nauka.jpg) center/cover no-repeat">
+    <div class="overlay"></div>
+
+    <!-- Верхняя навигация -->
+    <div class="top-nav">
+      <a href="/theosophia-site/" class="top-link">← ГЕЛИОС</a>
+      <a href="/theosophia-site/navigator/" class="top-link">Оглавление</a>
+    </div>
+
+    <!-- Заголовок раздела -->
+    <div class="hero-text">
+      <h1 class="sec-title">Наука</h1>
+      <p class="sec-desc">Физика, биология, химия, геология, лингвистика — интегральный авторский взгляд на научную картину мира. Каждая дисциплина рассмотрена сквозь призму единства знания и с опорой на фундаментальные принципы.</p>
+    </div>
+  </div>
+
+  <!-- Подразделы — сетка карточек как на обложке -->
+  <section class="content-section">
+    <h2 class="section-heading">Направления</h2>
+    <div class="sub-grid">
+      {{ $subs := where .Site.RegularPages "Section" "nauka" }}
+      {{ $sectionsData := slice
+        (dict "slug" "00-novye-materialy" "title" "00. Новые материалы")
+        (dict "slug" "01-konferentsii" "title" "01. Научные конференции")
+        (dict "slug" "02-matematika" "title" "02. Математика")
+        (dict "slug" "03-biologiia" "title" "03. Биология")
+        (dict "slug" "04-khimiia" "title" "04. Химия")
+        (dict "slug" "05-geologiia" "title" "05. Геология, география, климат")
+        (dict "slug" "06-ekologiia" "title" "06. Экология")
+        (dict "slug" "07-lingvistika" "title" "07. Лингвистика")
+        (dict "slug" "08-tekhnologii" "title" "08. Современные технологии")
+      }}
+      {{ range $sectionsData }}
+      <a href="/theosophia-site/posts/nauka/{{ .slug }}/" class="sub-card" style="border-color:#2563EB">
+        <span class="sub-title">{{ .title }}</span>
+        <span class="sub-status">наполняется</span>
+      </a>
+      {{ end }}
+    </div>
+  </section>
+
+  <!-- Блоки: Видео, Радио, Новости -->
+  <div class="bloks-row">
+    <div class="blok blok-video">
+      <span class="blok-icon">🎥</span>
+      <h3 class="blok-title">Видео</h3>
+      <p class="blok-desc">Лекции, доклады, экспериментальные данные</p>
+      <a href="#" class="blok-link">Смотреть →</a>
+    </div>
+    <div class="blok blok-radio">
+      <span class="blok-icon">🎙️</span>
+      <h3 class="blok-title">Радио ГЕЛИОС</h3>
+      <p class="blok-desc">Аудио-лекции в непрерывном потоке</p>
+      <a href="#" class="blok-link">Слушать →</a>
+    </div>
+    <div class="blok blok-news">
+      <span class="blok-icon">📰</span>
+      <h3 class="blok-title">Новости науки</h3>
+      <p class="blok-desc">Последние публикации и обновления раздела</p>
+      <a href="#" class="blok-link">Читать →</a>
+    </div>
+  </div>
+
+  <!-- Связанный раздел -->
+  <section class="content-section related-section">
+    <p class="related-label">Центральный проект:</p>
+    <a href="/theosophia-site/posts/fizika-karmy/" class="related-link" style="border-color:#C9A227;color:#C9A227">
+      <span class="related-star">★</span>
+      <span class="related-title">Физика Кармы</span>
+      <span class="related-arrow">→</span>
+    </a>
+  </section>
+
+  <footer class="page-footer">
+    <span>© 2026 ГЕЛИОС — Авторский проект Николая Панчишина</span>
+  </footer>
+</div>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',system-ui,sans-serif;background:#0a0e1a;color:#e5e7eb;overflow-x:hidden}
+.science-page{max-width:1100px;margin:0 auto}
+
+.hero{position:relative;padding:40px 30px 80px;display:flex;flex-direction:column;min-height:280px;border-radius:0 0 20px 20px}
+.overlay{position:absolute;inset:0;background:rgba(10,14,26,0.45);z-index:1;border-radius:0 0 20px 20px}
+.top-nav{position:relative;z-index:2;display:flex;gap:20px;margin-bottom:40px}
+.top-link{color:rgba(255,255,255,0.5);text-decoration:none;font-size:.85rem;letter-spacing:.5px;transition:color .2s}
+.top-link:hover{color:#d4a574}
+.hero-text{position:relative;z-index:2;max-width:700px}
+.sec-title{font-family:'Cormorant Garamond',Georgia,serif;font-size:3.5rem;font-weight:700;color:#d4a574;margin-bottom:10px;letter-spacing:.04em;line-height:1.05}
+.sec-desc{font-size:1.08rem;line-height:1.7;color:rgba(255,255,255,0.7);max-width:600px}
+
+.content-section{padding:40px 30px 10px}
+.section-heading{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.5rem;font-weight:600;color:#d4a574;margin-bottom:20px;letter-spacing:.03em}
+
+.sub-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
+.sub-card{display:flex;flex-direction:column;align-items:center;justify-content:center;padding:28px 18px;min-height:110px;background:rgba(255,255,255,0.03);backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,0.12);border-radius:14px;text-decoration:none;transition:all .3s;color:#e5e7eb;font-size:.95rem;font-weight:500;text-align:center;line-height:1.3}
+.sub-card:hover{background:rgba(255,255,255,0.07);box-shadow:0 0 25px rgba(37,99,235,.1);transform:translateY(-3px)}
+.sub-title{margin-bottom:6px}
+.sub-status{font-size:.75rem;color:rgba(255,255,255,0.3);font-style:italic}
+
+.bloks-row{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;padding:10px 30px 20px}
+.blok{background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.08);border-radius:14px;padding:24px 20px;display:flex;flex-direction:column;transition:all .3s}
+.blok:hover{background:rgba(255,255,255,0.06);transform:translateY(-2px)}
+.blok-icon{font-size:2rem;margin-bottom:10px}
+.blok-title{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.2rem;font-weight:600;color:#e5e7eb;margin-bottom:6px}
+.blok-desc{font-size:.82rem;color:rgba(255,255,255,0.35);line-height:1.4;margin-bottom:12px}
+.blok-link{font-size:.82rem;color:#d4a574;text-decoration:none;font-weight:500;margin-top:auto;transition:opacity .2s}
+.blok-link:hover{opacity:.75}
+
+.related-section{border-top:1px solid rgba(255,255,255,0.06);display:flex;align-items:center;gap:16px;padding:30px}
+.related-label{font-size:.82rem;color:rgba(255,255,255,0.3)}
+.related-link{display:flex;align-items:center;gap:10px;text-decoration:none;border:1px solid;border-radius:12px;padding:12px 18px;transition:all .3s;font-weight:500}
+.related-link:hover{background:rgba(201,162,39,0.08);transform:translateY(-2px)}
+.related-star{font-size:1.2rem}
+.related-title{font-size:1rem;font-weight:600}
+
+.page-footer{text-align:center;padding:20px;color:rgba(255,255,255,0.12);font-size:.7rem;border-top:1px solid rgba(255,255,255,0.04);margin-top:10px}
+
+@media(max-width:768px){
+.sec-title{font-size:2.5rem}
+.bloks-row{grid-template-columns:1fr}
+.hero{padding:30px 20px 60px}
+.content-section{padding:30px 20px}
+}
+</style>
+</body>
+</html>
