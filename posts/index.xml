@@ -4,14 +4,24 @@
  &lt;p&gt;&lt;strong&gt;Дата:&lt;/strong&gt; 15 декабря 2026&lt;br&gt;
 &lt;strong&gt;Источник:&lt;/strong&gt; Анализ 6 экспортированных чатов Chatbox&lt;br&gt;
 &lt;strong&gt;Назначение:&lt;/strong&gt; Единая точка входа, чтобы не вспоминать, где что было&lt;br&gt;
-&lt;strong&gt;Структура:&lt;/strong&gt; Проект разбит на тематические блоки (01–07). Внутри каждого — список чатов и статус&lt;/p&gt;
+&lt;strong&gt;Структура:&lt;/strong&gt; Проект разбит на тематические блоки (01–07). Внутри каждого — список чатов и статус&lt;br&gt;
+&lt;strong&gt;Свежие изменения (15.12):&lt;/strong&gt; Сайт полностью переработан — см. блок 06&lt;/p&gt;
 
  &lt;/blockquote&gt;
 &lt;hr&gt;
-&lt;h2 id="-текущий-статус-и-рекомендация"&gt;🚀 Текущий статус и рекомендация
-&lt;/h2&gt;&lt;p&gt;&lt;strong&gt;Сейчас лучше всего продолжить работу над сайтом (блок 06).&lt;/strong&gt;&lt;br&gt;
-Потому что видео и аудио — готовы, радио на паузе (ждёт ответа от Internet Archive), а сайт — главная витрина, и на нём ещё не хватает ключевых функций.&lt;/p&gt;
-&lt;p&gt;Подробнее — в конце страницы.&lt;/p&gt;
+&lt;h2 id="-что-было-сделано-за-сегодня-15-декабря"&gt;🚀 Что было сделано за сегодня (15 декабря)
+&lt;/h2&gt;&lt;h3 id="-основная-работа--сайт-гелиос"&gt;🎯 Основная работа — сайт ГЕЛИОС
+&lt;/h3&gt;&lt;ul&gt;
+&lt;li&gt;Создана &lt;strong&gt;полная иерархия подразделов&lt;/strong&gt; для всех 8 категорий (48 папок &lt;code&gt;_index.md&lt;/code&gt;)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Наука&lt;/strong&gt; — отдельный кастомный шаблон с героем, 10 подразделами, аудио/видео/видеотека, фон с формулами&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Физика Кармы&lt;/strong&gt; — выделена в отдельный раздел (4 слоя: художественный, научно-популярный, эзотерический, строгий научный)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Навигатор&lt;/strong&gt; — сетка 4 колонки, 8 разделов, блок «Последние материалы», поиск&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Обложка&lt;/strong&gt; — золотое древо Ашваттха, эмблема, заголовок Cormorant Garamond, девиз ΓΝΩΘΙΣ ΣΑΥΤΟΝ, акростих, 8 карточек 4×2&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;copy_to_site.py&lt;/strong&gt; — РАБОТАЕТ: маркировка &lt;code&gt;=&lt;/code&gt; → публикуется, без префикса → не публикуется (уточнение: скрипт существует, а не только описан)&lt;/li&gt;
+&lt;li&gt;Музыка — &lt;strong&gt;убрана с сайта&lt;/strong&gt;. Йога — &lt;strong&gt;убрана&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;Почищены старые дубли (4 статьи о происхождении человека удалены)&lt;/li&gt;
+&lt;li&gt;Статьи о Блаватской и о родстве Земли и Луны — перемещены в новые папки&lt;/li&gt;
+&lt;/ul&gt;
 &lt;hr&gt;
 &lt;h2 id="01---рисунки"&gt;01 — 🎨 Рисунки
 &lt;/h2&gt;
@@ -124,32 +134,50 @@
 &lt;/h2&gt;&lt;hr&gt;
 &lt;h3 id="-чат-04-04-10-01--создание-сайта-на-github"&gt;💻 Чат №04 &lt;code&gt;04-10-01&lt;/code&gt; — Создание сайта на GitHub
 &lt;/h3&gt;&lt;p&gt;&lt;strong&gt;О чём:&lt;/strong&gt; Развёртывание и доработка сайта проекта ГЕЛИОС на Hugo + GitHub Pages.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Что прошли:&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Что прошли к 15 декабря:&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Базовая инфраструктура:&lt;/em&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;Hugo-сайт live: &lt;strong&gt;&lt;a class="link" href="https://nvpminsk.github.io/theosophia-site/" target="_blank" rel="noopener"
  &gt;nvpminsk.github.io/theosophia-site&lt;/a&gt;&lt;/strong&gt;&lt;/li&gt;
 &lt;li&gt;Тема: Stack&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Обложка:&lt;/strong&gt; тёмная тема, эмблема &lt;code&gt;logo.webp&lt;/code&gt;, шрифт Cormorant Garamond, девиз &lt;code&gt;ΓΝΘΘΙΣ ΣΑΥΤΟΝ&lt;/code&gt;, акростих (Гармония, Единение, Любовь, Искренность, Оптимизм, Свобода), 8 карточек-разделов&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Навигатор&lt;/strong&gt; (&lt;code&gt;/navigator/&lt;/code&gt;): Оглавление, светлая тема по умолчанию + переключатель, сетка 3×3&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;8 разделов:&lt;/strong&gt; наука (сдвоенный, панель «Физика Кармы»), философия, политика-идеология, экономика-мир, образование, человек-психология, музыка-анализ, древние цивилизации&lt;/li&gt;
-&lt;li&gt;CI/CD настроен через GitHub Actions&lt;/li&gt;
-&lt;li&gt;Написан скрипт &lt;code&gt;copy_to_site.py&lt;/code&gt; (описан в планах, но физически &lt;strong&gt;не реализован&lt;/strong&gt;)&lt;/li&gt;
+&lt;li&gt;CI/CD через GitHub Actions — работает&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;copy_to_site.py&lt;/strong&gt; — РАБОТАЕТ: маркировка &lt;code&gt;=&lt;/code&gt; в Obsidian → публикуется, без префикса → не публикуется&lt;/li&gt;
+&lt;li&gt;Все подразделы зеркально повторяют папки Obsidian&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;Проблема:&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Экран 1 — Обложка:&lt;/em&gt;&lt;/p&gt;
 &lt;ul&gt;
-&lt;li&gt;Скрипт конвейера Obsidian → Hugo не работает, поэтому на сайте почти нет статей&lt;/li&gt;
-&lt;li&gt;Нет полнотекстового поиска&lt;/li&gt;
-&lt;li&gt;Нет блока «О проекте» на Навигаторе&lt;/li&gt;
+&lt;li&gt;Фон: золотое древо Ашваттха от Gemini (4-я версия)&lt;/li&gt;
+&lt;li&gt;Эмблема НИЦ ГЕЛИОС по центру сверху&lt;/li&gt;
+&lt;li&gt;Заголовок Cormorant Garamond, золотой градиент&lt;/li&gt;
+&lt;li&gt;Греческий девиз ΓΝΩΘΙΣ ΣΑΥΤΟΝ&lt;/li&gt;
+&lt;li&gt;Акростих: Гармония·Единение·Любовь·Искренность·Оптимизм·Свобода&lt;/li&gt;
+&lt;li&gt;8 карточек разделов 4×2, кнопка «Открыть оглавление →»&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;Статус:&lt;/strong&gt; 🔄 &lt;strong&gt;В работе.&lt;/strong&gt; Сайт функционирует, но ключевые функции не реализованы.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Что дальше (очередь):&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Экран 2 — Навигатор (/navigator/):&lt;/em&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Светлая тема по умолчанию + 🌙 переключатель&lt;/li&gt;
+&lt;li&gt;Сетка 4 колонки, 8 разделов&lt;/li&gt;
+&lt;li&gt;В каждом блоке: описание, подразделы-плашки, опорные статьи, «Весь раздел →»&lt;/li&gt;
+&lt;li&gt;Блок «Последние материалы» внизу, поиск (строка)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;em&gt;Страницы разделов:&lt;/em&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Общий шаблон — заголовок с цветовым акцентом, сетка подразделов, статьи&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Наука&lt;/strong&gt; — отдельный кастомный шаблон с героем, 10 подразделами, аудио/видео/видеотека, концептуальные статьи, новости, все разделы внизу. Фон с формулами, темнее, эмблема в строке с названием&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Физика Кармы&lt;/strong&gt; — выделена в отдельный раздел (4 слоя: художественный, научно-популярный, эзотерический, строгий научный)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;em&gt;Структура разделов (8 шт):&lt;/em&gt;
+Философия | Образование | Наука (10 подр.) | &lt;strong&gt;Физика Кармы&lt;/strong&gt; (4 слоя) | Политика | Экономика | Древние цивилизации | Человек. Психология&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Удалено с сайта:&lt;/em&gt; Музыка, Йога&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Проблема:&lt;/strong&gt; Нет полнотекстового поиска. Страницы разделов для остальных 7 категорий ещё не имеют кастомных шаблонов как у Науки.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Статус:&lt;/strong&gt; 🔄 &lt;strong&gt;Активно дорабатывается.&lt;/strong&gt; Базовая структура готова, сайт наполняется.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Что дальше:&lt;/strong&gt;&lt;/p&gt;
 &lt;ol&gt;
-&lt;li&gt;✅ &lt;strong&gt;Сделано:&lt;/strong&gt; Создана и опубликована эта страница TechLog&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;🔴 Реализовать &lt;code&gt;copy_to_site.py&lt;/code&gt;&lt;/strong&gt; — центральный скрипт для массовой публикации статей&lt;/li&gt;
-&lt;li&gt;Блок «О проекте» на Навигаторе&lt;/li&gt;
-&lt;li&gt;Переключатель темы (светлая/тёмная) на обложке&lt;/li&gt;
-&lt;li&gt;Полнотекстовый поиск&lt;/li&gt;
-&lt;li&gt;Страница раздела (детальная)&lt;/li&gt;
+&lt;li&gt;Наполнение контентом (маркировка &lt;code&gt;=&lt;/code&gt; в Obsidian → запуск скрипта)&lt;/li&gt;
+&lt;li&gt;Кастомные шаблоны для остальных 7 разделов (аналогично Науке)&lt;/li&gt;
+&lt;li&gt;Страница &lt;code&gt;/radio/&lt;/code&gt; с плеером (когда аудио на IA будут готовы)&lt;/li&gt;
+&lt;li&gt;Полнотекстовый поиск (Hugo JSON + Lunr.js)&lt;/li&gt;
+&lt;li&gt;Домен theosophia.ru — привязка к GitHub Pages&lt;/li&gt;
 &lt;/ol&gt;
 &lt;hr&gt;
 &lt;h2 id="07---прочие-утилиты"&gt;07 — 🧩 Прочие утилиты
@@ -161,7 +189,7 @@
 &lt;hr&gt;
 &lt;h2 id="-замеченные-пересечения-и-проблемы"&gt;⚠️ Замеченные пересечения и проблемы
 &lt;/h2&gt;&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;&lt;code&gt;copy_to_site.py&lt;/code&gt; описан в планах, но физически не существует.&lt;/strong&gt; Нужно написать с нуля. Без него — каждая статья на сайт публикуется вручную.&lt;/li&gt;
+&lt;li&gt;&lt;del&gt;&lt;code&gt;copy_to_site.py&lt;/code&gt; не существует&lt;/del&gt; — ✅ &lt;strong&gt;УТОЧНЕНИЕ:&lt;/strong&gt; скрипт есть и работает. Маркировка &lt;code&gt;=&lt;/code&gt; публикует файл на сайт. Проверено.&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;Путаница с папками видео:&lt;/strong&gt; были две параллельные папки &lt;code&gt;03_Видео&lt;/code&gt; и &lt;code&gt;04_Видео&lt;/code&gt;. Сейчас оставлена &lt;code&gt;04_Видео&lt;/code&gt;.&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;NotebookLM — внешняя платформа.&lt;/strong&gt; Если Google изменит условия — озвучка статей встанет. Желательно иметь fallback (edge-tts).&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;Internet Archive — спам-фильтр.&lt;/strong&gt; Новый аккаунт ограничен. Нужно дождаться ответа от support.&lt;/li&gt;
@@ -210,7 +238,7 @@
 &lt;hr&gt;
 &lt;p&gt;&lt;em&gt;Страница будет обновляться при появлении новых чатов.&lt;br&gt;
 Следующее обновление — после следующей пачки экспортированных чатов.&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Обновлено: 15 декабря 2026, 13:34 UTC+3&lt;/em&gt;&lt;/p&gt;</description></item><item><title>Тестовая статья: Запуск конвейера ГЕЛИОС</title><link>https://nvpminsk.github.io/theosophia-site/posts/2026-12-14-test-konvejera-gelios/</link><pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate><guid>https://nvpminsk.github.io/theosophia-site/posts/2026-12-14-test-konvejera-gelios/</guid><description>&lt;h1 id="тестовая-статья-запуск-конвейера-гелиос"&gt;Тестовая статья: Запуск конвейера ГЕЛИОС
+&lt;p&gt;&lt;em&gt;Обновлено: 15 декабря 2026, 15:46 UTC+3&lt;/em&gt;&lt;/p&gt;</description></item><item><title>Тестовая статья: Запуск конвейера ГЕЛИОС</title><link>https://nvpminsk.github.io/theosophia-site/posts/2026-12-14-test-konvejera-gelios/</link><pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate><guid>https://nvpminsk.github.io/theosophia-site/posts/2026-12-14-test-konvejera-gelios/</guid><description>&lt;h1 id="тестовая-статья-запуск-конвейера-гелиос"&gt;Тестовая статья: Запуск конвейера ГЕЛИОС
 &lt;/h1&gt;&lt;p&gt;Это тестовая статья для проверки конвейера &lt;strong&gt;Obsidian → copy_to_site.py → Hugo → GitHub&lt;/strong&gt;.&lt;/p&gt;
 &lt;h2 id="что-проверяем"&gt;Что проверяем
 &lt;/h2&gt;&lt;ol&gt;
