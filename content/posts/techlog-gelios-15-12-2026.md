@@ -58,6 +58,31 @@ body > .wrapper,
   color: #1a1a1a !important;
 }
 
+/* Скрываем дублирующие заголовки темы Stack */
+/* Категория "Проект ГЕЛИОС" */
+.article-category,
+header.article-category,
+.article-header .article-category,
+.article-details .article-category,
+/* Дубль заголовка h2 с ссылкой */
+.article-details h2,
+.article-header h2,
+/* Дубль описания h3 */
+.article-details h3,
+.article-header h3,
+/* Блок с датой и временем чтения */
+.article-meta,
+.article-details .article-meta,
+/* Сами контейнеры */
+.article-details,
+.article-header .article-details {
+  display: none !important;
+  height: 0 !important;
+  min-height: 0 !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
 /* --- Обёртка --- */
 .techlog-wrap {
   max-width: 1300px;
