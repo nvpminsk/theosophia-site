@@ -1,5 +1,0 @@
----
-title: "Истоки"
-draft: false
----
-

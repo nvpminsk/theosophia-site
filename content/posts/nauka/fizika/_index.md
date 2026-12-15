@@ -1,5 +1,0 @@
----
-title: "Физика"
-draft: false
----
-

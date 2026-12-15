@@ -1,5 +1,0 @@
----
-title: "Восток"
-draft: false
----
-
