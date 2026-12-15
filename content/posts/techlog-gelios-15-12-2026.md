@@ -7,9 +7,8 @@ tags: ["techlog", "статус"]
 description: "Журнал разработки и форматов контента"
 ---
 
-<!-- Встроенный CSS, который переопределяет тему Stack и работает на белом фоне -->
 <style>
-/* --- Полный сброс темы Stack для этой страницы --- */
+/* --- Полный сброс темы Stack --- */
 aside.sidebar, .sidebar, .left-sidebar, .right-sidebar,
 #sidebar, [class*="sidebar"], .widget, .widget-list,
 .panel > .sidebar, .side {
@@ -31,11 +30,11 @@ body > .container {
   color: #1a1a1a !important;
 }
 
-/* --- Сама страница TechLog --- */
+/* --- Обёртка --- */
 .techlog-wrap {
-  max-width: 1100px;
+  max-width: 1200px;
   margin: 0 auto;
-  padding: 32px 28px 40px;
+  padding: 40px 36px 50px;
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
   color: #1a1a1a;
   background: #ffffff;
@@ -49,81 +48,81 @@ body > .container {
   flex-wrap: wrap;
   gap: 6px 16px;
   margin-bottom: 10px;
-  padding-bottom: 10px;
-  border-bottom: 2px solid #e5e7eb;
+  padding-bottom: 12px;
+  border-bottom: 3px solid #d1d5db;
 }
 .techlog-header h1 {
-  font-size: 1.5rem;
-  font-weight: 700;
+  font-size: 2.6rem;
+  font-weight: 800;
   margin: 0;
   color: #111;
-  line-height: 1.25;
+  line-height: 1.2;
 }
 .techlog-header .meta {
-  font-size: 0.82rem;
+  font-size: 1.2rem;
   color: #6b7280;
   display: flex;
-  gap: 10px;
+  gap: 16px;
 }
 .techlog-header .user {
-  font-size: 0.82rem;
+  font-size: 1.2rem;
   color: #6b7280;
   width: 100%;
-  margin-top: 2px;
+  margin-top: 4px;
 }
 
-/* --- Баннер (жёлтый) --- */
+/* --- Баннер --- */
 .banner {
   background: #fef9e7;
-  border: 2px solid #f5c542;
-  border-radius: 12px;
-  padding: 18px 22px;
-  margin: 14px 0 22px;
+  border: 3px solid #f5c542;
+  border-radius: 14px;
+  padding: 22px 26px;
+  margin: 16px 0 26px;
   display: grid;
   grid-template-columns: 1fr 1fr 1fr;
-  gap: 14px;
+  gap: 18px;
 }
 @media (max-width: 700px) { .banner { grid-template-columns: 1fr; } }
 .banner-col h3 {
-  font-size: 0.78rem;
-  font-weight: 700;
+  font-size: 1.3rem;
+  font-weight: 800;
   text-transform: uppercase;
-  letter-spacing: 0.05em;
+  letter-spacing: 0.04em;
   color: #b8860b;
-  margin: 0 0 8px;
+  margin: 0 0 10px;
 }
 .banner-col ul {
   margin: 0;
-  padding: 0 0 0 18px;
-  font-size: 0.82rem;
-  line-height: 1.55;
+  padding: 0 0 0 26px;
+  font-size: 1.2rem;
+  line-height: 1.6;
   color: #333;
 }
-.banner-col li { margin-bottom: 4px; }
+.banner-col li { margin-bottom: 6px; }
 
 /* --- Сетка 3×2 --- */
 .grid6 {
   display: grid;
   grid-template-columns: 1fr 1fr 1fr;
-  gap: 14px;
-  margin-bottom: 18px;
+  gap: 18px;
+  margin-bottom: 22px;
 }
 @media (max-width: 900px) { .grid6 { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 550px) { .grid6 { grid-template-columns: 1fr; } }
 
-/* --- Карточка блока --- */
+/* --- Карточка --- */
 .block-card {
   background: #f9fafb;
-  border: 2px solid #d1d5db;
-  border-radius: 12px;
-  padding: 16px 18px 14px;
-  height: 420px;
+  border: 3px solid #d1d5db;
+  border-radius: 14px;
+  padding: 20px 22px 16px;
+  height: 600px;
   display: flex;
   flex-direction: column;
   transition: box-shadow 0.15s;
 }
 .block-card:hover {
-  box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+  box-shadow: 0 3px 16px rgba(0,0,0,0.1);
   border-color: #9ca3af;
 }
 
@@ -133,21 +132,21 @@ body > .container {
   justify-content: space-between;
   align-items: center;
   margin-bottom: 10px;
-  padding-bottom: 8px;
-  border-bottom: 2px solid #e5e7eb;
+  padding-bottom: 10px;
+  border-bottom: 3px solid #d1d5db;
   flex-shrink: 0;
 }
 .block-card .card-title .name {
-  font-size: 1rem;
-  font-weight: 700;
+  font-size: 1.8rem;
+  font-weight: 800;
   color: #111;
 }
 .block-card .badge {
-  font-size: 0.68rem;
+  font-size: 0.9rem;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.04em;
-  padding: 2px 10px;
+  padding: 4px 14px;
   border-radius: 20px;
   flex-shrink: 0;
 }
@@ -157,89 +156,85 @@ body > .container {
 .badge.plan   { background: #dbeafe; color: #1e40af; }
 .badge.idle   { background: #f3f4f6; color: #6b7280; }
 
-/* --- Скроллируемая область --- */
+/* --- Скролл-область --- */
 .block-card .scroll-area {
   flex: 1;
   overflow-y: auto;
   min-height: 0;
-  font-size: 0.85rem;
-  line-height: 1.55;
+  font-size: 1.2rem;
+  line-height: 1.6;
   color: #333;
-  padding-right: 6px;
-  margin-bottom: 4px;
+  padding-right: 8px;
+  margin-bottom: 6px;
 }
-.block-card .scroll-area::-webkit-scrollbar { width: 4px; }
-.block-card .scroll-area::-webkit-scrollbar-track { background: #f3f4f6; border-radius: 4px; }
-.block-card .scroll-area::-webkit-scrollbar-thumb { background: #d1d5db; border-radius: 4px; }
+.block-card .scroll-area::-webkit-scrollbar { width: 8px; }
+.block-card .scroll-area::-webkit-scrollbar-track { background: #e5e7eb; border-radius: 6px; }
+.block-card .scroll-area::-webkit-scrollbar-thumb { background: #9ca3af; border-radius: 6px; }
 
-/* --- Запись внутри карточки --- */
+/* --- Запись --- */
 .block-card .entry {
-  margin-bottom: 7px;
-  padding: 5px 8px;
+  margin-bottom: 8px;
+  padding: 8px 12px;
   background: #ffffff;
-  border: 1px solid #e5e7eb;
-  border-radius: 6px;
+  border: 2px solid #e5e7eb;
+  border-radius: 8px;
 }
 .block-card .entry .date {
-  font-weight: 700;
+  font-weight: 800;
   color: #b8860b;
-  font-size: 0.8rem;
+  font-size: 1.1rem;
 }
 .block-card .entry .what {
-  font-size: 0.82rem;
+  font-size: 1.1rem;
   color: #333;
-  line-height: 1.45;
+  line-height: 1.5;
 }
 .block-card .empty {
   color: #9ca3af;
   font-style: italic;
-  font-size: 0.82rem;
-  padding: 8px;
+  font-size: 1.3rem;
+  padding: 20px;
   text-align: center;
-  margin-top: 20px;
+  margin-top: 60px;
 }
 
-/* --- Строка «Дальше» --- */
+/* --- Дальше --- */
 .block-card .next {
   flex-shrink: 0;
-  margin-top: 8px;
-  padding-top: 8px;
-  border-top: 2px solid #e5e7eb;
-  font-size: 0.82rem;
-  font-weight: 600;
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 3px solid #d1d5db;
+  font-size: 1.2rem;
+  font-weight: 700;
   color: #111;
 }
 .block-card .next::before {
   content: "→ ";
   color: #b8860b;
-  font-weight: 700;
+  font-weight: 800;
 }
 
 /* --- Быстрый доступ --- */
 .quick-links {
-  margin-top: 10px;
-  padding: 14px 16px;
+  margin-top: 18px;
+  padding: 20px 24px;
   background: #f9fafb;
-  border: 2px solid #e5e7eb;
-  border-radius: 12px;
+  border: 3px solid #d1d5db;
+  border-radius: 14px;
   display: flex;
   flex-wrap: wrap;
-  gap: 6px 18px;
-  font-size: 0.82rem;
+  gap: 8px 24px;
+  font-size: 1.1rem;
 }
-.quick-links strong { color: #111; font-weight: 700; }
-.quick-links a {
-  color: #2563eb;
-  text-decoration: none;
-  font-weight: 600;
-}
+.quick-links strong { color: #111; font-weight: 800; }
+.quick-links a { color: #2563eb; text-decoration: none; font-weight: 600; }
 .quick-links a:hover { text-decoration: underline; }
 .quick-links span { color: #6b7280; }
 
 /* --- Футер --- */
 .techlog-footer {
-  margin-top: 12px;
-  font-size: 0.75rem;
+  margin-top: 20px;
+  font-size: 1rem;
   color: #9ca3af;
   text-align: center;
 }
@@ -258,7 +253,7 @@ body > .container {
   </div>
 </div>
 
-<!-------------------------- БАННЕР ------------------------->
+<!---------------------- БАННЕР ---------------------->
 <div class="banner">
   <div class="banner-col">
     <h3>✅ Сделано за день</h3>
@@ -291,7 +286,7 @@ body > .container {
   </div>
 </div>
 
-<!-------------------------- СЕТКА 3×2 ------------------------->
+<!---------------------- СЕТКА 3×2 ---------------------->
 <div class="grid6">
 
 <!-- 01. Картинки -->
@@ -435,14 +430,14 @@ body > .container {
 
 </div>
 
-<!-------------------------- БЫСТРЫЙ ДОСТУП ------------------------->
+<!---------------------- БЫСТРЫЙ ДОСТУП ---------------------->
 <div class="quick-links">
   <strong>⚡ БЫСТРЫЙ ДОСТУП:</strong>
   <a href="https://github.com/nvpminsk/theosophia-site" target="_blank">🐙 Репозиторий GitHub</a>
   <a href="https://nvpminsk.github.io/theosophia-site/" target="_blank">🌍 Live-версия</a>
   <a href="https://nvpminsk.github.io/theosophia-site/navigator/" target="_blank">📖 Навигатор</a>
   <span>📁 Чаты: w_История чатов в ChatBox/</span>
-  <span>📓 Obsidian: 10_md. Техническая работа над проектом ГЕЛИОС</span>
+  <span>📓 Obsidian: 10_md. Техническая работа</span>
 </div>
 
 <div class="techlog-footer">
