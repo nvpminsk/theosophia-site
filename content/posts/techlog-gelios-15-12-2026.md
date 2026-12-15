@@ -28,12 +28,21 @@ header[role="banner"],
 .article-header [class*="category"],
 .article-header [class*="breadcrumb"],
 .article-header nav,
-.article-header .container > a:first-child {
+.article-header .container > a:first-child,
+/* Сам article-header целиком — убираем со всем местом */
+header.article-header,
+.article-header.article-header,
+.article-details,
+.article-header .article-details {
   display: none !important;
+  height: 0 !important;
+  min-height: 0 !important;
+  padding: 0 !important;
+  margin: 0 !important;
 }
 .main, .container, .content-wrap,
 .panel, .panel.main, .panel-content,
-.article-content, .article-header,
+.article-content,
 article, .wrapper > *,
 body > .container,
 body > .wrapper,
