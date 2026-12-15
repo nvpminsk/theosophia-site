@@ -1,7 +1,7 @@
 {{ define "main" }}
 {{ $color := "#D4A574" }}
-{{ if eq .Section "filosofiya" }}{{ $color = "#8B5CF6" }}{{ else if eq .Section "nauka" }}{{ $color = "#2563EB" }}{{ else if eq .Section "drevnie-tsivilizatsii" }}{{ $color = "#B45309" }}{{ else if eq .Section "politika-ideologiya" }}{{ $color = "#059669" }}{{ else if eq .Section "ekonomika-mir" }}{{ $color = "#0D9488" }}{{ else if eq .Section "obrazovanie" }}{{ $color = "#EA580C" }}{{ else if eq .Section "muzyka-analiz" }}{{ $color = "#CA8A04" }}{{ else if eq .Section "chelovek-psikhologiya" }}{{ $color = "#DB2777" }}{{ end }}
-<div class="page-wrap">
+{{ if eq .Section "filosofiya" }}{{ $color = "#8B5CF6" }}{{ else if eq .Section "nauka" }}{{ $color = "#2563EB" }}{{ else if eq .Section "fizika-karmy" }}{{ $color = "#C9A227" }}{{ else if eq .Section "drevnie-tsivilizatsii" }}{{ $color = "#B45309" }}{{ else if eq .Section "politika-ideologiya" }}{{ $color = "#059669" }}{{ else if eq .Section "ekonomika-mir" }}{{ $color = "#0D9488" }}{{ else if eq .Section "obrazovanie" }}{{ $color = "#EA580C" }}{{ else if eq .Section "muzyka-analiz" }}{{ $color = "#CA8A04" }}{{ else if eq .Section "chelovek-psikhologiya" }}{{ $color = "#DB2777" }}{{ end }}
+<div class="page-wrap"{{ if eq .Section "nauka" }} id="nauka-bg"{{ end }}>
   <!-- Шапка раздела -->
   <header class="sec-header" style="border-left:4px solid {{ $color }};padding-left:22px;margin-bottom:36px">
     <h1 class="sec-title" style="color:{{ $color }}">{{ .Title }}</h1>
@@ -77,6 +77,10 @@
 .art-desc{font-size:.9rem;color:#9ca3af;line-height:1.5}
 
 .empty-box{padding:30px 24px;background:#111827;border:1px solid #1f2937;border-radius:12px;color:#6b7280;font-size:.95rem;font-style:italic}
+
+#nauka-bg{position:relative;max-width:100%;padding:28px 40px 50px;background:url('/theosophia-site/images/bg-nauka.jpg') center/cover no-repeat fixed;min-height:100vh}
+#nauka-bg::before{content:'';position:absolute;inset:0;background:rgba(10,14,26,0.5);z-index:0}
+#nauka-bg>*{position:relative;z-index:1;max-width:840px;margin-left:auto;margin-right:auto}
 
 @media(max-width:700px){
 .sec-title{font-size:2rem}
