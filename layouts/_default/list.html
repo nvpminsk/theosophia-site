@@ -53,16 +53,16 @@
 <style>
 .page-wrap{max-width:840px;margin:0 auto;padding:28px 20px 50px}
 
-.sec-title{font-family:'Cormorant Garamond',Georgia,serif;font-size:2.6rem;font-weight:700;margin-bottom:6px;line-height:1.15}
-.sec-desc{color:#9ca3af;font-size:1rem;line-height:1.65;margin-bottom:6px}
-.sec-count{color:#6b7280;font-size:.85rem}
+.sec-title{font-family:'Cormorant Garamond',Georgia,serif;font-size:2.8rem;font-weight:700;margin-bottom:8px;line-height:1.15;letter-spacing:.02em}
+.sec-desc{color:#9ca3af;font-size:1.05rem;line-height:1.7;margin-bottom:6px}
+.sec-count{color:#6b7280;font-size:.85rem;margin-bottom:4px}
 
-.sub-heading{font-size:1.2rem;font-weight:600;margin-bottom:18px;padding-bottom:10px;border-bottom:1px solid #1f2937}
+.sub-heading{font-size:1.15rem;font-weight:600;margin-bottom:16px;padding-bottom:10px;border-bottom:1px solid #1f2937}
 
-.sub-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px}
-.sub-card{display:block;padding:18px 20px;background:#111827;border:1px solid #1f2937;border-radius:12px;text-decoration:none;text-align:center;transition:all .3s;position:relative}
-.sub-card:hover{border-color:var(--sec-color,#2563EB);box-shadow:0 0 30px rgba(37,99,235,.08);transform:translateY(-3px)}
-.sub-count{position:absolute;top:-8px;right:-8px;background:var(--sec-color,#2563EB);color:#fff;font-size:.7rem;font-weight:700;width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center}
+.sub-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}
+.sub-card{display:block;padding:22px 20px;background:rgba(255,255,255,0.03);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,0.1);border-radius:14px;text-decoration:none;text-align:center;transition:all .3s;position:relative}
+.sub-card:hover{border-color:var(--sec-color,#2563EB);background:rgba(255,255,255,0.06);box-shadow:0 0 35px rgba(37,99,235,.08);transform:translateY(-3px)}
+.sub-count{position:absolute;top:-6px;right:-6px;color:#fff;font-size:.7rem;font-weight:700;width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center}
 .sub-title{font-size:1rem;font-weight:600;color:#e5e7eb;margin-bottom:4px;line-height:1.35}
 .sub-meta{font-size:.8rem;color:#6b7280}
 
@@ -79,8 +79,13 @@
 .empty-box{padding:30px 24px;background:#111827;border:1px solid #1f2937;border-radius:12px;color:#6b7280;font-size:.95rem;font-style:italic}
 
 #nauka-bg{position:relative;max-width:100%;padding:28px 40px 50px;background:url('/theosophia-site/images/bg-nauka.jpg') center/cover no-repeat fixed;min-height:100vh}
-#nauka-bg::before{content:'';position:absolute;inset:0;background:rgba(10,14,26,0.5);z-index:0}
+#nauka-bg::before{content:'';position:absolute;inset:0;background:rgba(10,14,26,0.45);z-index:0}
 #nauka-bg>*{position:relative;z-index:1;max-width:840px;margin-left:auto;margin-right:auto}
+
+/* Убираем sidebar на страницах разделов */
+aside.sidebar,.left-sidebar{display:none!important}
+.main-area,.main{width:100%!important;max-width:100%!important}
+.container.main-container{justify-content:center!important}
 
 @media(max-width:700px){
 .sec-title{font-size:2rem}
