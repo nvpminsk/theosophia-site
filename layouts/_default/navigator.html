@@ -25,58 +25,43 @@
 
   <main class="nav-grid">
     {{ $sections := slice
-      (dict "slug" "nauka" "title" "Наука" "color" "#2563EB" "emoji" "🔬" "span" 2
-        "desc" "Центральный исследовательский проект портала. Ядро — «Физика Кармы»: попытка описать кармические закономерности языком современной физики, биологии, химии и лингвистики. Вокруг ядра — конкретные дисциплины с авторским взглядом на научную картину мира."
-        "subs" (slice "Физика Кармы ★" "Физика" "Биология" "Химия" "Геология и климат" "Экология" "Математика" "Лингвистика" "Технологии" "Конференции"))
-      (dict "slug" "filosofiya" "title" "Философия" "color" "#8B5CF6" "emoji" "📖" "span" 1
-        "desc" "Сердце портала. Здесь собираются мировые традиции мысли — от ведических учений и кашмирского шиваизма до христианского гнозиса и западной метафизики. Задача раздела — не пересказ, а синтез: увидеть единую логику за разными языками традиций."
-        "subs" (slice "Восток" "Христианский гнозис" "Теософия и алхимия" "Западная философия" "Сравнительный анализ" "Древние мифы" "Разные темы"))
-      (dict "slug" "politika-ideologiya" "title" "Политика и идеология" "color" "#059669" "emoji" "⚖️" "span" 1
-        "desc" "Авторский анализ устройства общества: как формируется вектор развития, почему одни идеи побеждают, а другие исчезают. Без новостной суеты — только механизмы и логика процессов."
-        "subs" (slice "Регионы мира" "Концептуальные работы" "Авторы и блогеры" "ERSD-политика" "Художественный формат"))
-      (dict "slug" "ekonomika-mir" "title" "Экономика и современный мир" "color" "#0D9488" "emoji" "🌍" "span" 1
-        "desc" "Ситуация в мире и экономические модели. Как устроены глобальные процессы, что стоит за кризисами, какие сценарии реальны — и чем это отличается от того, что говорят медиа."
-        "subs" (slice "Ситуация в мире" "Экономические модели" "Анализ стран" "Глобальные процессы"))
-      (dict "slug" "obrazovanie" "title" "Образование" "color" "#EA580C" "emoji" "🎓" "span" 1
-        "desc" "Как учиться и учить в эпоху нейросетей. Методы, подходы, разборы — и Клуб КЛИО как живая практика диалога о сложном."
-        "subs" (slice "ИИ в образовании" "Развитие человека" "Клуб КЛИО"))
-      (dict "slug" "chelovek-psikhologiya" "title" "Человек. Психология" "color" "#DB2777" "emoji" "🧠" "span" 1
-        "desc" "Внутренняя территория: самопознание и любовь к себе, отношения мужчины и женщины, нейробиология сознания, работа с подсознанием и цифровая гигиена."
-        "subs" (slice "Самопознание" "Мужчина и женщина" "Нейробиология" "Подсознание" "Цифровая гигиена"))
-      (dict "slug" "muzyka-analiz" "title" "Музыка" "color" "#CA8A04" "emoji" "🎵" "span" 1
-        "desc" "Музыка как форма мышления. Философия музыки, музыка сфер, мантрология — и разбор классики, в которой звучит та же метафизика, что и в текстах."
-        "subs" (slice "Философия музыки" "Мантрология" "Западная классика" "Восточная сакральная" "Практика"))
-      (dict "slug" "drevnie-tsivilizatsii" "title" "Древние цивилизации" "color" "#B45309" "emoji" "🏛" "span" 1
-        "desc" "История как механизм, а не хронология. Раздел исследует, как работали технологии древних, почему цивилизации достигали величия и что стоит за сакральными центрами планеты."
-        "subs" (slice "Философия истории" "Истоки" "Наследники Атлантиды" "Сакральные центры" "Регионы и личности" "Механизмы и технологии"))
+      (dict "slug" "filosofiya" "title" "Философия" "color" "#8B5CF6" "emoji" "📖"
+        "desc" "Мировые традиции мысли: от ведических учений до христианского гнозиса и западной метафизики."
+        "subs" (slice "Восток" "Христианский гнозис" "Теософия и алхимия" "Западная философия" "Сравнительный анализ" "Художественный стиль"))
+      (dict "slug" "obrazovanie" "title" "Образование" "color" "#EA580C" "emoji" "🎓"
+        "desc" "Как учиться и учить в эпоху нейросетей. Клуб КЛИО."
+        "subs" (slice "Клуб КЛИО"))
+      (dict "slug" "nauka" "title" "Наука" "color" "#2563EB" "emoji" "🔬"
+        "desc" "Естественные и точные науки: от биологии до лингвистики."
+        "subs" (slice "Математика" "Биология" "Химия" "Геология" "Экология" "Лингвистика" "Технологии"))
+      (dict "slug" "fizika-karmy" "title" "Физика Кармы" "color" "#C9A227" "emoji" "⭐"
+        "desc" "Центральная концепция автора: описание кармических закономерностей языком физики, биологии и лингвистики."
+        "subs" (slice "Художественный" "Научно-популярный" "Эзотерический" "Строгий научный"))
+      (dict "slug" "politika-ideologiya" "title" "Политика и идеология" "color" "#059669" "emoji" "⚖️"
+        "desc" "Устройство общества: регионы, идеи, концепции и ERSD-анализ."
+        "subs" (slice "Авторы и блогеры" "Регионы мира" "Концептуальные работы" "Художественный формат" "ERSD-политика"))
+      (dict "slug" "ekonomika-mir" "title" "Экономика и мир" "color" "#0D9488" "emoji" "🌍"
+        "desc" "Ситуация в мире, экономические модели и глобальные процессы."
+        "subs" (slice "Глобальные процессы"))
+      (dict "slug" "drevnie-tsivilizatsii" "title" "Древние цивилизации" "color" "#B45309" "emoji" "🏛"
+        "desc" "История как механизм: технологии древних, сакральные центры, наследие Атлантиды."
+        "subs" (slice "Философия истории" "Истоки" "Наследники Атлантиды" "Сакральные центры" "Регионы" "Механизмы"))
+      (dict "slug" "chelovek-psikhologiya" "title" "Человек. Психология" "color" "#DB2777" "emoji" "🧠"
+        "desc" "Самопознание, отношения, нейробиология и работа с подсознанием."
+        "subs" (slice "Зависимости" "Самооценка" "Гордыня" "Агрессия" "Нейробиология" "Отношения" "Подсознание"))
     }}
 
     {{ range $sections }}
     {{ $sec := $.Site.GetPage (printf "/posts/%s" .slug) }}
     {{ $count := 0 }}
     {{ if $sec }}{{ $count = len $sec.RegularPages }}{{ end }}
-    <article class="hall{{ if eq .span 2 }} hall--wide{{ end }}" data-slug="{{ .slug }}" style="--accent:{{ .color }};grid-column:span {{ .span }};">
+    <article class="hall" data-slug="{{ .slug }}" style="--accent:{{ .color }};">
       <header class="hall-head">
         <span class="hall-emoji">{{ .emoji }}</span>
         <h2 class="hall-title"><a href="/theosophia-site/posts/{{ .slug }}/">{{ .title }}</a></h2>
         {{ if eq $count 0 }}<span class="hall-badge">Наполняется</span>{{ else }}<span class="hall-count">{{ $count }}</span>{{ end }}
       </header>
       <p class="hall-desc">{{ .desc }}</p>
-
-      {{ if eq .span 2 }}
-      <aside class="core-panel">
-        <span class="core-star">★</span>
-        <h3 class="core-title">Физика Кармы</h3>
-        <p class="core-text">Центральная концепция портала: описание кармических закономерностей языком современной физики, биологии и лингвистики.</p>
-        <div class="core-layers">
-          <span>Художественный</span>
-          <span>Научно-популярный</span>
-          <span>Эзотерический</span>
-          <span>Строгий научный</span>
-        </div>
-        <a href="/theosophia-site/posts/nauka/" class="core-link">Перейти в ядро →</a>
-      </aside>
-      {{ end }}
 
       <div class="hall-subs">
         {{ range .subs }}<span class="sub-chip">{{ . }}</span>{{ end }}
@@ -147,7 +132,7 @@ html,body{background:var(--bg);color:var(--text);font-family:'Inter',system-ui,s
 .nav-title{font-family:'Cormorant Garamond',Georgia,serif;font-size:2.3rem;font-weight:700;letter-spacing:.05em;color:var(--accent-base);margin-bottom:2px}
 .nav-sub{color:var(--muted);font-size:.85rem;letter-spacing:.4px}
 
-.nav-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:26px}
+.nav-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:26px}
 .hall{background:var(--panel);border:1px solid var(--line);border-top:2px solid var(--accent);border-radius:10px;padding:15px 15px 13px;display:flex;flex-direction:column;transition:border-color .25s,transform .25s,box-shadow .25s}
 .hall:hover{transform:translateY(-2px);box-shadow:0 8px 26px rgba(0,0,0,.13)}
 .hall-head{display:flex;align-items:center;gap:7px;margin-bottom:6px;flex-wrap:wrap}
@@ -168,32 +153,6 @@ html,body{background:var(--bg);color:var(--text);font-family:'Inter',system-ui,s
 .hall-more{color:var(--accent);font-size:.74rem;text-decoration:none;font-weight:500;letter-spacing:.3px;transition:opacity .2s;margin-top:2px}
 .hall-more:hover{opacity:.7}
 
-/* === Сдвоенный блок «Наука» === */
-.hall--wide{display:grid;grid-template-columns:1.15fr 1fr;column-gap:18px;align-items:start}
-.hall--wide .hall-head{grid-column:1/-1}
-.hall--wide .hall-desc{grid-column:2;margin-bottom:10px}
-.hall--wide .hall-subs{grid-column:2}
-.hall--wide .hall-featured{grid-column:2}
-.hall--wide .hall-more{grid-column:2}
-
-.core-panel{
-  grid-column:1;grid-row:2 / span 4;
-  background:linear-gradient(160deg, rgba(201,162,39,.09), var(--panel));
-  border:1px solid rgba(201,162,39,.28);
-  border-left:3px solid #C9A227;
-  border-radius:9px;
-  padding:16px 17px;
-  display:flex;flex-direction:column;
-  height:100%;
-}
-.core-star{color:#C9A227;font-size:1rem;line-height:1;margin-bottom:6px}
-.core-title{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.42rem;font-weight:700;color:var(--text);margin-bottom:7px;line-height:1.15}
-.core-text{color:var(--muted);font-size:.775rem;line-height:1.5;margin-bottom:12px}
-.core-layers{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:auto}
-.core-layers span{font-size:.65rem;color:var(--muted);border:1px solid var(--line);border-radius:4px;padding:3px 6px}
-.core-link{color:#C9A227;font-size:.76rem;text-decoration:none;font-weight:500;margin-top:12px;transition:opacity .2s}
-.core-link:hover{opacity:.7}
-
 .nav-bottom{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px;margin-bottom:18px}
 .bottom-title{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.2rem;font-weight:600;color:var(--accent-base);margin-bottom:10px}
 .latest-list{display:grid;grid-template-columns:repeat(2,1fr);gap:6px 20px}
@@ -205,13 +164,8 @@ html,body{background:var(--bg);color:var(--text);font-family:'Inter',system-ui,s
 
 .nav-footer{text-align:center;color:var(--muted);font-size:.7rem;padding-top:12px;border-top:1px solid var(--line)}
 
-/* Планшет: 2 колонки, все блоки равные */
-@media(max-width:1080px){
-.nav-grid{grid-template-columns:repeat(2,1fr)}
-.hall{grid-column:span 1 !important}
-.hall--wide{display:flex;flex-direction:column}
-.core-panel{order:1;margin-top:0;margin-bottom:12px}
-}
+/* Планшет: 2 колонки */
+@media(max-width:1080px){.nav-grid{grid-template-columns:repeat(2,1fr)}}
 /* Телефон: 1 колонка, Наука первой */
 @media(max-width:700px){
 .nav-page{padding:18px 13px 26px}
