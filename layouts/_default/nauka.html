@@ -38,7 +38,10 @@
 <div class="hero-overlay"></div>
 <div class="hero-inner">
 <div class="hero-text">
-<h1 class="hero-title" style="color:#2563EB">НАУКА</h1>
+<a href="/theosophia-site/navigator/" class="hero-logo-link">
+<img src="/theosophia-site/images/logo.jpg" alt="ГЕЛИОС" class="hero-logo">
+</a>
+<h1 class="hero-title" style="color:#5B9BD5">НАУКА</h1>
 <p class="hero-slogan">Наука как инструмент познания Единого Закона: от фундаментальных законов материи к интегральной картине мира</p>
 <p class="hero-desc">Научный раздел портала ГЕЛИОС посвящён осмыслению фундаментальных законов мироздания. Здесь точные науки, биология, климатология и лингвистика объединяются в целостное интегральное знание, преодолевая искусственные барьеры между дисциплинами и раскрывая единую ткань бытия.</p>
 </div>
@@ -175,9 +178,12 @@ html,body{background:var(--bg);color:var(--text);transition:background .3s,color
 .all-sections-btn{background:var(--accent-base);color:#fff;border:none;border-radius:6px;padding:5px 12px;font-size:.73rem;cursor:pointer;text-decoration:none;white-space:nowrap}
 
 .hero-section{position:relative;border-radius:14px;margin:14px 0;overflow:hidden}
-.hero-overlay{position:absolute;inset:0;background:rgba(10,14,26,0.55);z-index:1}
+.hero-overlay{position:absolute;inset:0;background:rgba(10,14,26,0.7);z-index:1}
 .hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.3fr 1fr;gap:30px;padding:36px;align-items:start}
-.hero-title{font-family:'Cormorant Garamond',Georgia,serif;font-size:3.2rem;font-weight:700;letter-spacing:.04em;color:#2563EB;margin-bottom:8px}
+.hero-title{font-family:'Cormorant Garamond',Georgia,serif;font-size:3.2rem;font-weight:700;letter-spacing:.04em;color:#5B9BD5;margin-bottom:8px}
+.hero-logo-link{display:inline-block;margin-bottom:10px}
+.hero-logo{width:70px;height:70px;border-radius:50%;opacity:.85;transition:opacity .2s;box-shadow:0 0 15px rgba(212,165,116,.1)}
+.hero-logo:hover{opacity:1}
 .hero-slogan{font-size:.88rem;font-weight:500;color:rgba(255,255,255,.8);margin-bottom:10px;line-height:1.4}
 .hero-desc{font-size:.88rem;line-height:1.6;color:rgba(255,255,255,.65)}
 
