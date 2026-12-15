@@ -1,0 +1,45 @@
+{{ define "main" }}
+{{ $color := "#D4A574" }}
+{{ if eq .Section "filosofiya" }}{{ $color = "#8B5CF6" }}{{ else if eq .Section "nauka" }}{{ $color = "#2563EB" }}{{ else if eq .Section "drevnie-tsivilizatsii" }}{{ $color = "#B45309" }}{{ else if eq .Section "politika-ideologiya" }}{{ $color = "#059669" }}{{ else if eq .Section "ekonomika-mir" }}{{ $color = "#0D9488" }}{{ else if eq .Section "obrazovanie" }}{{ $color = "#EA580C" }}{{ else if eq .Section "muzyka-analiz" }}{{ $color = "#CA8A04" }}{{ else if eq .Section "chelovek-psikhologiya" }}{{ $color = "#DB2777" }}{{ end }}
+<div class="page-wrap" style="max-width:800px;margin:0 auto;padding:20px 16px 40px">
+  <header class="sec-header" style="border-left:3px solid {{ $color }};padding-left:18px;margin-bottom:30px">
+    <h1 style="font-family:'Cormorant Garamond',Georgia,serif;font-size:2.2rem;font-weight:700;color:{{ $color }};margin-bottom:4px">{{ .Title }}</h1>
+    {{ with .Params.description }}<p style="color:#9ca3af;font-size:.92rem;line-height:1.55;margin-bottom:6px">{{ . }}</p>{{ end }}
+    <p style="color:#6b7280;font-size:.78rem">{{ len .RegularPages }} {{ if eq (len .RegularPages) 1 }}материал{{ else }}материалов{{ end }}</p>
+  </header>
+
+  {{ $subDirs := .Sections }}
+  {{ if gt (len $subDirs) 0 }}
+  <section style="margin-bottom:32px">
+    <h2 style="font-size:1.05rem;font-weight:600;color:#e5e7eb;margin-bottom:14px;padding-bottom:8px;border-bottom:1px solid #1f2937">Подразделы</h2>
+    <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px">
+      {{ range $subDirs }}
+      <a href="{{ .RelPermalink }}" style="display:block;padding:14px 16px;background:#111827;border:1px solid #1f2937;border-radius:10px;text-decoration:none;transition:all .25s" onmouseover="this.style.borderColor='{{ $color }}';this.style.boxShadow='0 0 20px rgba(212,165,116,.08)'" onmouseout="this.style.borderColor='#1f2937';this.style.boxShadow='none'">
+        <h3 style="font-size:.92rem;font-weight:600;color:#e5e7eb;margin-bottom:4px;line-height:1.3">{{ .Title }}</h3>
+        <span style="font-size:.75rem;color:#6b7280">{{ len .RegularPages }} {{ if eq (len .RegularPages) 1 }}статья{{ else }}статьи{{ end }}</span>
+      </a>
+      {{ end }}
+    </div>
+  </section>
+  {{ end }}
+
+  <section>
+    <h2 style="font-size:1.05rem;font-weight:600;color:#e5e7eb;margin-bottom:14px;padding-bottom:8px;border-bottom:1px solid #1f2937">{{ if gt (len .RegularPages) 0 }}Статьи раздела{{ else }}Раздел наполняется{{ end }}</h2>
+    {{ if gt (len .RegularPages) 0 }}
+    <div style="display:flex;flex-direction:column;gap:2px">
+      {{ range .RegularPages.ByDate.Reverse }}
+      <article style="padding:14px 0;border-bottom:1px solid rgba(255,255,255,.04)">
+        <h3 style="font-size:1rem;font-weight:500;margin-bottom:3px;line-height:1.35"><a href="{{ .RelPermalink }}" style="color:#e5e7eb;text-decoration:none;transition:color .2s" onmouseover="this.style.color='{{ $color }}'" onmouseout="this.style.color='#e5e7eb'">{{ .Title }}</a></h3>
+        <span style="font-size:.75rem;color:#6b7280">{{ .Date.Format "02.01.2006" }}</span>
+        {{ if .Params.description }}<p style="font-size:.82rem;color:#9ca3af;line-height:1.4;margin-top:4px">{{ .Params.description | truncate 120 }}</p>{{ end }}
+      </article>
+      {{ end }}
+    </div>
+    {{ else }}
+    <div style="padding:20px;background:#111827;border:1px solid #1f2937;border-radius:10px;color:#6b7280;font-size:.88rem;font-style:italic">
+      Раздел готовится. Материалы появятся после того, как я пройду эту тему в своём чате и промаркирую файлы.
+    </div>
+    {{ end }}
+  </section>
+</div>
+{{ end }}
