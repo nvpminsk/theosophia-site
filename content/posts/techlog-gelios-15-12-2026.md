@@ -9,6 +9,24 @@ description: "Журнал разработки и форматов контен
 
 <style>
 /* --- Сброс и базовые переменные --- */
+/* --- Убираем сайдбар и растягиваем на всю ширину --- */
+aside.sidebar, .sidebar, .left-sidebar, .right-sidebar,
+#sidebar, [class*="sidebar"] {
+  display: none !important;
+}
+.main, .container, .content-wrap,
+.panel, .panel.main,
+.panel-content, .article-content {
+  max-width: 100% !important;
+  width: 100% !important;
+}
+body > .wrapper,
+body > .container.main,
+.panel.main {
+  max-width: 100% !important;
+  padding: 0 24px !important;
+}
+
 :root {
   --accent: #F5C542;
   --accent-bg: rgba(245,197,66,0.12);
@@ -18,7 +36,7 @@ description: "Журнал разработки и форматов контен
   --text-dim: #999;
   --border: rgba(255,255,255,0.1);
   --radius: 14px;
-  --card-height: 340px;
+  --card-height: 380px;
 }
 
 /* --- Шапка --- */
