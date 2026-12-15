@@ -1,5 +1,23 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Posts on ГЕЛИОС | Портал интегрального знания</title><link>https://nvpminsk.github.io/theosophia-site/posts/</link><description>Recent content in Posts on ГЕЛИОС | Портал интегрального знания</description><generator>Hugo -- gohugo.io</generator><language>ru-ru</language><lastBuildDate>Tue, 15 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://nvpminsk.github.io/theosophia-site/posts/index.xml" rel="self" type="application/rss+xml"/><item><title>ГЕЛИОС | TechLog — Форматы работы</title><link>https://nvpminsk.github.io/theosophia-site/posts/techlog-gelios-15-12-2026/</link><pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate><guid>https://nvpminsk.github.io/theosophia-site/posts/techlog-gelios-15-12-2026/</guid><description>&lt;style&gt;
 /* --- Сброс и базовые переменные --- */
+/* --- Убираем сайдбар и растягиваем на всю ширину --- */
+aside.sidebar, .sidebar, .left-sidebar, .right-sidebar,
+#sidebar, [class*="sidebar"] {
+ display: none !important;
+}
+.main, .container, .content-wrap,
+.panel, .panel.main,
+.panel-content, .article-content {
+ max-width: 100% !important;
+ width: 100% !important;
+}
+body &gt; .wrapper,
+body &gt; .container.main,
+.panel.main {
+ max-width: 100% !important;
+ padding: 0 24px !important;
+}
+
 :root {
  --accent: #F5C542;
  --accent-bg: rgba(245,197,66,0.12);
@@ -9,7 +27,7 @@
  --text-dim: #999;
  --border: rgba(255,255,255,0.1);
  --radius: 14px;
- --card-height: 340px;
+ --card-height: 380px;
 }
 
 /* --- Шапка --- */
