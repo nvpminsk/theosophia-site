@@ -1,206 +1,78 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Статус on ГЕЛИОС | Портал интегрального знания</title><link>https://nvpminsk.github.io/theosophia-site/tags/%D1%81%D1%82%D0%B0%D1%82%D1%83%D1%81/</link><description>Recent content in Статус on ГЕЛИОС | Портал интегрального знания</description><generator>Hugo -- gohugo.io</generator><language>ru-ru</language><lastBuildDate>Tue, 15 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://nvpminsk.github.io/theosophia-site/tags/%D1%81%D1%82%D0%B0%D1%82%D1%83%D1%81/index.xml" rel="self" type="application/rss+xml"/><item><title>📋 TechLog: Состояние проекта ГЕЛИОС на 15 декабря 2026</title><link>https://nvpminsk.github.io/theosophia-site/posts/techlog-gelios-15-12-2026/</link><pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate><guid>https://nvpminsk.github.io/theosophia-site/posts/techlog-gelios-15-12-2026/</guid><description>&lt;h1 id="-techlog-состояние-проекта-гелиос"&gt;📋 TechLog: Состояние проекта ГЕЛИОС
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Статус on ГЕЛИОС | Портал интегрального знания</title><link>https://nvpminsk.github.io/theosophia-site/tags/%D1%81%D1%82%D0%B0%D1%82%D1%83%D1%81/</link><description>Recent content in Статус on ГЕЛИОС | Портал интегрального знания</description><generator>Hugo -- gohugo.io</generator><language>ru-ru</language><lastBuildDate>Tue, 15 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://nvpminsk.github.io/theosophia-site/tags/%D1%81%D1%82%D0%B0%D1%82%D1%83%D1%81/index.xml" rel="self" type="application/rss+xml"/><item><title>📋 TechLog: Состояние проекта ГЕЛИОС на 15 декабря 2026</title><link>https://nvpminsk.github.io/theosophia-site/posts/techlog-gelios-15-12-2026/</link><pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate><guid>https://nvpminsk.github.io/theosophia-site/posts/techlog-gelios-15-12-2026/</guid><description>&lt;h1 id="-techlog--проект-гелиос"&gt;📋 TechLog — Проект ГЕЛИОС
 &lt;/h1&gt;
  &lt;blockquote&gt;
  &lt;p&gt;&lt;strong&gt;Дата:&lt;/strong&gt; 15 декабря 2026&lt;br&gt;
-&lt;strong&gt;Источник:&lt;/strong&gt; Анализ 6 экспортированных чатов Chatbox&lt;br&gt;
-&lt;strong&gt;Назначение:&lt;/strong&gt; Единая точка входа, чтобы не вспоминать, где что было&lt;br&gt;
-&lt;strong&gt;Структура:&lt;/strong&gt; Проект разбит на тематические блоки (01–07). Внутри каждого — список чатов и статус&lt;br&gt;
-&lt;strong&gt;Свежие изменения (15.12):&lt;/strong&gt; Сайт полностью переработан — см. блок 06&lt;/p&gt;
+&lt;strong&gt;Назначение:&lt;/strong&gt; Единая точка входа по всем чатам проекта&lt;br&gt;
+&lt;strong&gt;Принцип:&lt;/strong&gt; Свежие записи вверху, устаревшее уходит вниз и удаляется&lt;/p&gt;
 
  &lt;/blockquote&gt;
 &lt;hr&gt;
-&lt;h2 id="-что-было-сделано-за-сегодня-15-декабря"&gt;🚀 Что было сделано за сегодня (15 декабря)
-&lt;/h2&gt;&lt;h3 id="-основная-работа--сайт-гелиос"&gt;🎯 Основная работа — сайт ГЕЛИОС
-&lt;/h3&gt;&lt;ul&gt;
-&lt;li&gt;Создана &lt;strong&gt;полная иерархия подразделов&lt;/strong&gt; для всех 8 категорий (48 папок &lt;code&gt;_index.md&lt;/code&gt;)&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Наука&lt;/strong&gt; — отдельный кастомный шаблон с героем, 10 подразделами, аудио/видео/видеотека, фон с формулами&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Физика Кармы&lt;/strong&gt; — выделена в отдельный раздел (4 слоя: художественный, научно-популярный, эзотерический, строгий научный)&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Навигатор&lt;/strong&gt; — сетка 4 колонки, 8 разделов, блок «Последние материалы», поиск&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Обложка&lt;/strong&gt; — золотое древо Ашваттха, эмблема, заголовок Cormorant Garamond, девиз ΓΝΩΘΙΣ ΣΑΥΤΟΝ, акростих, 8 карточек 4×2&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;copy_to_site.py&lt;/strong&gt; — РАБОТАЕТ: маркировка &lt;code&gt;=&lt;/code&gt; → публикуется, без префикса → не публикуется (уточнение: скрипт существует, а не только описан)&lt;/li&gt;
-&lt;li&gt;Музыка — &lt;strong&gt;убрана с сайта&lt;/strong&gt;. Йога — &lt;strong&gt;убрана&lt;/strong&gt;&lt;/li&gt;
-&lt;li&gt;Почищены старые дубли (4 статьи о происхождении человека удалены)&lt;/li&gt;
-&lt;li&gt;Статьи о Блаватской и о родстве Земли и Луны — перемещены в новые папки&lt;/li&gt;
-&lt;/ul&gt;
+
+ &lt;blockquote&gt;
+ &lt;p&gt;📌 &lt;strong&gt;Текущая рекомендация:&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Больше всего работы сегодня сделано по 🌐 САЙТУ&lt;/strong&gt; — полная переработка структуры, кастомные шаблоны, чистка. Молодец!&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Следующий логичный шаг:&lt;/strong&gt; продолжать сайт — сделать кастомные шаблоны для остальных 7 разделов (аналогично Науке), потом поиск (Lunr.js), потом домен и /radio/.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Не забывай:&lt;/strong&gt; как ответит Internet Archive — загрузить оставшиеся 12 MP3 и создать страницу &lt;code&gt;/radio/&lt;/code&gt;.&lt;/p&gt;
+
+ &lt;/blockquote&gt;
 &lt;hr&gt;
-&lt;h2 id="01---рисунки"&gt;01 — 🎨 Рисунки
-&lt;/h2&gt;
+&lt;h2 id="-свежие-записи"&gt;🆕 Свежие записи
+&lt;/h2&gt;&lt;h3 id="15-декабря-2026"&gt;15 декабря 2026
+&lt;/h3&gt;&lt;h4 id="-сайт--полная-переработка-"&gt;🌐 Сайт — полная переработка 🔥
+&lt;/h4&gt;&lt;p&gt;Сегодня сделана &lt;strong&gt;огромная работа по сайту.&lt;/strong&gt; Фактически он перестроен с нуля.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Что сделано:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Создана &lt;strong&gt;полная иерархия подразделов&lt;/strong&gt; — 48 папок &lt;code&gt;_index.md&lt;/code&gt; для всех 8 категорий. Каждая тема теперь имеет детальную структуру&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Наука&lt;/strong&gt; — отдельный кастомный шаблон: герой с фоном из формул, 10 подразделов, блоки аудио/видео/видеотека, концептуальные статьи, новости. Эмблема в одной строке с названием&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Физика Кармы&lt;/strong&gt; — выделена из Науки в самостоятельный раздел (4 слоя: художественный, научно-популярный, эзотерический, строгий научный)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Навигатор&lt;/strong&gt; — полностью переработан. Сетка 4 колонки, 8 разделов, в каждом блоке описание + подразделы-плашки + опорные статьи + «Весь раздел →». Блок «Последние материалы» внизу, поиск (строка)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Обложка&lt;/strong&gt; — золотое древо Ашваттха (4-я версия от Gemini), эмблема НИЦ ГЕЛИОС по центру, заголовок Cormorant Garamond с золотым градиентом, девиз ΓΝΩΘΙΣ ΣΑΥΤΟΝ, акростих (Гармония·Единение·Любовь·Искренность·Оптимизм·Свобода), 8 карточек 4×2&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;copy_to_site.py&lt;/strong&gt; — заработал: маркировка &lt;code&gt;=&lt;/code&gt; → публикуется на сайт&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Чистка:&lt;/strong&gt; удалены дубли старых статей (4 файла о происхождении человека). Музыка и Йога — убраны с сайта&lt;/li&gt;
+&lt;li&gt;Статьи перемещены: Блаватская и родство Земли-Луны — в новые структурированные папки&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Состояние:&lt;/strong&gt; ✅ Базовая структура сайта готова. &lt;strong&gt;Следующий этап:&lt;/strong&gt; кастомные шаблоны для остальных разделов, затем поиск.&lt;/p&gt;
+&lt;hr&gt;
+&lt;h4 id="-techlog--создана-эта-страница"&gt;📋 TechLog — создана эта страница
+&lt;/h4&gt;&lt;p&gt;Страница TechLog опубликована и обновляется. Формат — лента свежих записей + архив по темам.&lt;/p&gt;
+&lt;hr&gt;
+&lt;h3 id="ранее-до-15-декабря"&gt;Ранее (до 15 декабря)
+&lt;/h3&gt;&lt;h4 id="-видео"&gt;🎬 Видео
+&lt;/h4&gt;&lt;p&gt;&lt;strong&gt;Что сделано:&lt;/strong&gt; Разработан пайплайн: одна статичная картинка + аудио → MP4 через FFmpeg. GIF забракован (даёт ~1000 МБ). Рабочий формат: JPG/PNG + zoom, размер ~30-80 МБ за 17 мин. Написан скилл &lt;code&gt;Скилл_Видео_из_заставки_и_аудио.md&lt;/code&gt;. Итог отправлен в Telegram.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Проблема:&lt;/strong&gt; Пока только 1 картинка на видео. Для многослайдовых презентаций решение не доработано.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Статус:&lt;/strong&gt; ✅ &lt;strong&gt;Базовое решение готово.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Дальше:&lt;/strong&gt; YouTube API. Многослайдовые видео (если понадобится).&lt;/p&gt;
+&lt;hr&gt;
+&lt;h4 id="-аудио"&gt;🎧 Аудио
+&lt;/h4&gt;&lt;p&gt;&lt;strong&gt;Что сделано:&lt;/strong&gt; Проведён масштабный обзор TTS-сервисов (Яндекс SpeechKit, edge-tts, Fish Audio, NotebookLM). &lt;strong&gt;Выбран NotebookLM&lt;/strong&gt; — два голоса, диалоги, качество. Написан скилл озвучки. Написаны вспомогательные скрипты: &lt;code&gt;tts_yandex_speechkit.py&lt;/code&gt;, &lt;code&gt;1click_generate_audio.py&lt;/code&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Проблема:&lt;/strong&gt; NotebookLM — внешняя платформа Google. При сбоях нужен fallback (edge-tts).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Статус:&lt;/strong&gt; ✅ &lt;strong&gt;Готово к использованию.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Дальше:&lt;/strong&gt; Создать единый синтетический скилл аудио+видео.&lt;/p&gt;
+&lt;hr&gt;
+&lt;h4 id="-радио--internet-archive"&gt;📻 Радио / Internet Archive
+&lt;/h4&gt;&lt;p&gt;&lt;strong&gt;Что сделано:&lt;/strong&gt; Зарегистрирован аккаунт на IA, получены S3-ключи. Написаны скрипты: &lt;code&gt;convert_m4a_to_mp3.py&lt;/code&gt;, &lt;code&gt;ia_bulk_upload.py&lt;/code&gt;, &lt;code&gt;upload_philosophy.py&lt;/code&gt;. &lt;strong&gt;Загружено 9 файлов&lt;/strong&gt; (6 — Древние цивилизации, 2 — Бодрийяр, 1 — Кашмирский шиваизм). Ещё 12 MP3 готовы. Инструкция v3.0 написана.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Проблема:&lt;/strong&gt; Спам-фильтр нового аккаунта IA блокирует загрузку (503 Slow Down). Отправлен запрос в &lt;code&gt;info@archive.org&lt;/code&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Статус:&lt;/strong&gt; 🔄 &lt;strong&gt;На паузе.&lt;/strong&gt; Жду ответа (2-3 дня).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Дальше:&lt;/strong&gt; Как ответят — загрузить 12 MP3, создать &lt;code&gt;/radio/&lt;/code&gt; на сайте.&lt;/p&gt;
+&lt;hr&gt;
+&lt;h4 id="-информация-и-структура-папок"&gt;📄 Информация и структура папок
+&lt;/h4&gt;&lt;p&gt;&lt;strong&gt;Что сделано:&lt;/strong&gt; Разработана &lt;strong&gt;Фабрика смыслов&lt;/strong&gt; — система метаданных и меток на файлах. Переименование и сквозная нумерация папок. Очистка дублей в «Новых диалогах», философии, науке. Логика: структура папок Obsidian = структура сайта. Файлы маркируются: &lt;code&gt;=&lt;/code&gt; (для сайта), &lt;code&gt;!&lt;/code&gt; (в работе), &lt;code&gt;#&lt;/code&gt; (авторские). Проведена полная чистка &lt;code&gt;z_Доп. форматы&lt;/code&gt;: синхронизация с Obsidian, структурирование музыки (75 .opus — табу), очистка &lt;code&gt;00. Входящее&lt;/code&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Статус:&lt;/strong&gt; ✅ &lt;strong&gt;Завершено.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Дальше:&lt;/strong&gt; При новых файлах — следовать Фабрике смыслов.&lt;/p&gt;
+&lt;hr&gt;
+&lt;h4 id="-рисунки"&gt;🎨 Рисунки
+&lt;/h4&gt;
  &lt;blockquote&gt;
  &lt;p&gt;&lt;em&gt;Работа пока не ведётся.&lt;/em&gt;&lt;/p&gt;
 
  &lt;/blockquote&gt;
-&lt;p&gt;Чат по этой теме не создавался.&lt;/p&gt;
 &lt;hr&gt;
-&lt;h2 id="02---информация-и-структура-папок"&gt;02 — 📄 Информация и структура папок
-&lt;/h2&gt;&lt;p&gt;Сюда входит: структурирование папок, работа со статьями, Фабрика смыслов, приведение файлов к единому виду.&lt;/p&gt;
-&lt;hr&gt;
-&lt;h3 id="-чат-03-03-02-01--структурирование-информации"&gt;📁 Чат №03 &lt;code&gt;03-02-01&lt;/code&gt; — Структурирование информации
-&lt;/h3&gt;&lt;p&gt;&lt;strong&gt;О чём:&lt;/strong&gt; Системная работа по наведению порядка в файлах проекта. Разработана &lt;strong&gt;Фабрика смыслов&lt;/strong&gt; — система метаданных и меток на файлах.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Что прошли:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;Переименование файлов, сквозная нумерация папок&lt;/li&gt;
-&lt;li&gt;Очистка дублей в папках «Новые диалоги», философия, наука&lt;/li&gt;
-&lt;li&gt;Разработана логика: структура папок Obsidian = структура сайта&lt;/li&gt;
-&lt;li&gt;Файлы маркируются символами: &lt;code&gt;=&lt;/code&gt; (для сайта), &lt;code&gt;!&lt;/code&gt; (в работе), &lt;code&gt;#&lt;/code&gt; (авторские)&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;Статус:&lt;/strong&gt; ✅ &lt;strong&gt;Завершено.&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Что дальше:&lt;/strong&gt; При добавлении новых файлов — следовать принципам Фабрики смыслов.&lt;/p&gt;
-&lt;hr&gt;
-&lt;h3 id="-чат-05-05-02-02--обработка-папок-доп-форматы"&gt;📁 Чат №05 &lt;code&gt;05-02-02&lt;/code&gt; — Обработка папок (доп. форматы)
-&lt;/h3&gt;&lt;p&gt;&lt;strong&gt;О чём:&lt;/strong&gt; Полная чистка папки &lt;code&gt;z_Доп. форматы&lt;/code&gt;: синхронизация с Obsidian, удаление дублей, переименование.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Что прошли:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;Структурирована музыкальная папка (75 файлов .opus — табу, не трогать)&lt;/li&gt;
-&lt;li&gt;Очищена папка &lt;code&gt;00. Входящее&lt;/code&gt;&lt;/li&gt;
-&lt;li&gt;Все папки приведены к единому виду&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;Проблема:&lt;/strong&gt; Нет — структура готова.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Статус:&lt;/strong&gt; ✅ &lt;strong&gt;Завершено.&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Что дальше:&lt;/strong&gt; Если появятся новые файлы в доп.форматах — добавлять по аналогии.&lt;/p&gt;
-&lt;hr&gt;
-&lt;h2 id="03---презентации"&gt;03 — 📽️ Презентации
-&lt;/h2&gt;
- &lt;blockquote&gt;
- &lt;p&gt;&lt;em&gt;Работа пока не ведётся напрямую. Презентации используются как исходный материал для видео (см. блок 05).&lt;/em&gt;&lt;/p&gt;
-
- &lt;/blockquote&gt;
-&lt;p&gt;Чат по этой теме не создавался.&lt;/p&gt;
-&lt;hr&gt;
-&lt;h2 id="04---аудио"&gt;04 — 🎧 Аудио
-&lt;/h2&gt;&lt;p&gt;Сюда входит: создание аудио из статей (TTS), выбор сервисов, хостинг на Internet Archive, радио-страница.&lt;/p&gt;
-&lt;hr&gt;
-&lt;h3 id="-чат-02-02-03-01--обработка-и-создание-аудио"&gt;🎙️ Чат №02 &lt;code&gt;02-03-01&lt;/code&gt; — Обработка и создание аудио
-&lt;/h3&gt;&lt;p&gt;&lt;strong&gt;О чём:&lt;/strong&gt; Выбор оптимального способа озвучки статей. Проведён масштабный обзор TTS-сервисов.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Что прошли:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;Протестированы: Яндекс TTS (SpeechKit), edge-tts (бесплатно), Fish Audio, &lt;strong&gt;NotebookLM (Google)&lt;/strong&gt;&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Выбран NotebookLM&lt;/strong&gt; как основной инструмент — два голоса, диалоги, качество&lt;/li&gt;
-&lt;li&gt;Написан скилл &lt;code&gt;Скилл_Озвучка_статей.md&lt;/code&gt;&lt;/li&gt;
-&lt;li&gt;Написаны вспомогательные скрипты: &lt;code&gt;tts_yandex_speechkit.py&lt;/code&gt;, &lt;code&gt;1click_generate_audio.py&lt;/code&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;Проблема:&lt;/strong&gt; NotebookLM — внешняя платформа Google. Если доступ изменится — весь пайплайн озвучки встанет. Нужен fallback (edge-tts).&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Статус:&lt;/strong&gt; ✅ &lt;strong&gt;Готово к использованию.&lt;/strong&gt; Скрипты и скилл есть.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Что дальше:&lt;/strong&gt; Создать единый синтетический скилл, объединяющий аудио и видео.&lt;/p&gt;
-&lt;hr&gt;
-&lt;h3 id="-чат-06-06-03-02--аудио-файлы-гелиос-радио"&gt;📻 Чат №06 &lt;code&gt;06-03-02&lt;/code&gt; — Аудио файлы. Гелиос радио
-&lt;/h3&gt;&lt;p&gt;&lt;strong&gt;О чём:&lt;/strong&gt; Хостинг аудиофайлов на Internet Archive для будущей страницы &lt;code&gt;/radio/&lt;/code&gt; на сайте.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Что прошли:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;Зарегистрирован аккаунт на IA (&lt;code&gt;nvpminsk@gmail.com&lt;/code&gt;), получены S3-ключи&lt;/li&gt;
-&lt;li&gt;Написаны скрипты: &lt;code&gt;convert_m4a_to_mp3.py&lt;/code&gt;, &lt;code&gt;ia_bulk_upload.py&lt;/code&gt;, &lt;code&gt;upload_philosophy.py&lt;/code&gt;&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Загружено 9 файлов:&lt;/strong&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;em&gt;Древние цивилизации (6):&lt;/em&gt; эволюция-синтез, кембрийский взрыв, эволюция монады, карта Шамбалы, спутники Шамбалы, версальское вино&lt;/li&gt;
-&lt;li&gt;&lt;em&gt;Бодрийяр/Философия (2):&lt;/em&gt; коллапс ИИ-симулякров, Бодрийяр-1&lt;/li&gt;
-&lt;li&gt;&lt;em&gt;Кашмирский шиваизм (1)&lt;/em&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/li&gt;
-&lt;li&gt;Ещё &lt;strong&gt;12 MP3&lt;/strong&gt; готовы к загрузке (тема «Философия»)&lt;/li&gt;
-&lt;li&gt;Написана инструкция &lt;code&gt;04_Internet_Archive_хостинг_аудио.md&lt;/code&gt; v3.0&lt;/li&gt;
-&lt;li&gt;Обложки созданы для всех загруженных файлов&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;Проблема:&lt;/strong&gt; Спам-фильтр нового аккаунта IA блокирует загрузки (503 Slow Down). Отправлен запрос в &lt;code&gt;info@archive.org&lt;/code&gt;.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Статус:&lt;/strong&gt; 🔄 &lt;strong&gt;На паузе.&lt;/strong&gt; Жду ответа от Internet Archive (2-3 дня).&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Что дальше:&lt;/strong&gt;&lt;/p&gt;
-&lt;ol&gt;
-&lt;li&gt;Получить ответ / whitelist от IA&lt;/li&gt;
-&lt;li&gt;Загрузить оставшиеся 12 MP3&lt;/li&gt;
-&lt;li&gt;Создать на сайте страницу &lt;code&gt;/radio/&lt;/code&gt; с плеером и плейлистом&lt;/li&gt;
-&lt;/ol&gt;
-&lt;hr&gt;
-&lt;h2 id="05---видео"&gt;05 — 🎬 Видео
-&lt;/h2&gt;&lt;hr&gt;
-&lt;h3 id="-чат-01-01-04-01--обработка-и-создание-видео"&gt;🎥 Чат №01 &lt;code&gt;01-04-01&lt;/code&gt; — Обработка и создание видео
-&lt;/h3&gt;&lt;p&gt;&lt;strong&gt;О чём:&lt;/strong&gt; Превращение аудиозаписей + картинок в видео для YouTube.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Что прошли:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;Разработан и протестирован пайплайн: одна статичная картинка + аудиофайл → MP4 через FFmpeg&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Форматы:&lt;/strong&gt; GIF забракован (даёт ~1000 МБ). Используем JPG/PNG + zoom. Размер ~30-80 МБ за 17 мин&lt;/li&gt;
-&lt;li&gt;Написан скилл &lt;code&gt;Скилл_Видео_из_заставки_и_аудио.md&lt;/code&gt;&lt;/li&gt;
-&lt;li&gt;Скрипты лежат в &lt;code&gt;zz_Scripts_10/&lt;/code&gt;&lt;/li&gt;
-&lt;li&gt;Экспериментировали: генерация говорящей головы через нейросети (пока не нужно)&lt;/li&gt;
-&lt;li&gt;Итог отправлен в Telegram через &lt;code&gt;telegram_summary.py&lt;/code&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;Проблема:&lt;/strong&gt; Пока только 1 картинка на видео. Для многослайдовых презентаций (PPT→слайды) решение не доработано.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Статус:&lt;/strong&gt; ✅ &lt;strong&gt;Базовое решение готово.&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Что дальше:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;YouTube API для автоматической загрузки видео&lt;/li&gt;
-&lt;li&gt;Многослайдовые видео (несколько картинок, синхронизация с аудио)&lt;/li&gt;
-&lt;li&gt;Если понадобится динамика — генеративные нейросети (пока не актуально)&lt;/li&gt;
-&lt;/ul&gt;
-&lt;hr&gt;
-&lt;h2 id="06---сайт-и-инфраструктура"&gt;06 — 🌐 Сайт и инфраструктура
-&lt;/h2&gt;&lt;hr&gt;
-&lt;h3 id="-чат-04-04-10-01--создание-сайта-на-github"&gt;💻 Чат №04 &lt;code&gt;04-10-01&lt;/code&gt; — Создание сайта на GitHub
-&lt;/h3&gt;&lt;p&gt;&lt;strong&gt;О чём:&lt;/strong&gt; Развёртывание и доработка сайта проекта ГЕЛИОС на Hugo + GitHub Pages.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Что прошли к 15 декабря:&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Базовая инфраструктура:&lt;/em&gt;&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;Hugo-сайт live: &lt;strong&gt;&lt;a class="link" href="https://nvpminsk.github.io/theosophia-site/" target="_blank" rel="noopener"
- &gt;nvpminsk.github.io/theosophia-site&lt;/a&gt;&lt;/strong&gt;&lt;/li&gt;
-&lt;li&gt;Тема: Stack&lt;/li&gt;
-&lt;li&gt;CI/CD через GitHub Actions — работает&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;copy_to_site.py&lt;/strong&gt; — РАБОТАЕТ: маркировка &lt;code&gt;=&lt;/code&gt; в Obsidian → публикуется, без префикса → не публикуется&lt;/li&gt;
-&lt;li&gt;Все подразделы зеркально повторяют папки Obsidian&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;em&gt;Экран 1 — Обложка:&lt;/em&gt;&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;Фон: золотое древо Ашваттха от Gemini (4-я версия)&lt;/li&gt;
-&lt;li&gt;Эмблема НИЦ ГЕЛИОС по центру сверху&lt;/li&gt;
-&lt;li&gt;Заголовок Cormorant Garamond, золотой градиент&lt;/li&gt;
-&lt;li&gt;Греческий девиз ΓΝΩΘΙΣ ΣΑΥΤΟΝ&lt;/li&gt;
-&lt;li&gt;Акростих: Гармония·Единение·Любовь·Искренность·Оптимизм·Свобода&lt;/li&gt;
-&lt;li&gt;8 карточек разделов 4×2, кнопка «Открыть оглавление →»&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;em&gt;Экран 2 — Навигатор (/navigator/):&lt;/em&gt;&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;Светлая тема по умолчанию + 🌙 переключатель&lt;/li&gt;
-&lt;li&gt;Сетка 4 колонки, 8 разделов&lt;/li&gt;
-&lt;li&gt;В каждом блоке: описание, подразделы-плашки, опорные статьи, «Весь раздел →»&lt;/li&gt;
-&lt;li&gt;Блок «Последние материалы» внизу, поиск (строка)&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;em&gt;Страницы разделов:&lt;/em&gt;&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;Общий шаблон — заголовок с цветовым акцентом, сетка подразделов, статьи&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Наука&lt;/strong&gt; — отдельный кастомный шаблон с героем, 10 подразделами, аудио/видео/видеотека, концептуальные статьи, новости, все разделы внизу. Фон с формулами, темнее, эмблема в строке с названием&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Физика Кармы&lt;/strong&gt; — выделена в отдельный раздел (4 слоя: художественный, научно-популярный, эзотерический, строгий научный)&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;em&gt;Структура разделов (8 шт):&lt;/em&gt;
-Философия | Образование | Наука (10 подр.) | &lt;strong&gt;Физика Кармы&lt;/strong&gt; (4 слоя) | Политика | Экономика | Древние цивилизации | Человек. Психология&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Удалено с сайта:&lt;/em&gt; Музыка, Йога&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Проблема:&lt;/strong&gt; Нет полнотекстового поиска. Страницы разделов для остальных 7 категорий ещё не имеют кастомных шаблонов как у Науки.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Статус:&lt;/strong&gt; 🔄 &lt;strong&gt;Активно дорабатывается.&lt;/strong&gt; Базовая структура готова, сайт наполняется.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Что дальше:&lt;/strong&gt;&lt;/p&gt;
-&lt;ol&gt;
-&lt;li&gt;Наполнение контентом (маркировка &lt;code&gt;=&lt;/code&gt; в Obsidian → запуск скрипта)&lt;/li&gt;
-&lt;li&gt;Кастомные шаблоны для остальных 7 разделов (аналогично Науке)&lt;/li&gt;
-&lt;li&gt;Страница &lt;code&gt;/radio/&lt;/code&gt; с плеером (когда аудио на IA будут готовы)&lt;/li&gt;
-&lt;li&gt;Полнотекстовый поиск (Hugo JSON + Lunr.js)&lt;/li&gt;
-&lt;li&gt;Домен theosophia.ru — привязка к GitHub Pages&lt;/li&gt;
-&lt;/ol&gt;
-&lt;hr&gt;
-&lt;h2 id="07---прочие-утилиты"&gt;07 — 🧩 Прочие утилиты
-&lt;/h2&gt;&lt;hr&gt;
-&lt;h3 id="-telegram-бот-для-итогов"&gt;🤖 Telegram-бот для итогов
-&lt;/h3&gt;&lt;p&gt;&lt;strong&gt;Что есть:&lt;/strong&gt; Написан и настроен скрипт &lt;code&gt;telegram_summary.py&lt;/code&gt; в &lt;code&gt;zz_Scripts_10/&lt;/code&gt;.&lt;br&gt;
-&lt;strong&gt;Как работает:&lt;/strong&gt; Принимает текст и название чата, отправляет сообщение в Telegram.&lt;br&gt;
-&lt;strong&gt;Использовался:&lt;/strong&gt; Для отправки итога по видео-чату.&lt;/p&gt;
-&lt;hr&gt;
-&lt;h2 id="-замеченные-пересечения-и-проблемы"&gt;⚠️ Замеченные пересечения и проблемы
-&lt;/h2&gt;&lt;ul&gt;
-&lt;li&gt;&lt;del&gt;&lt;code&gt;copy_to_site.py&lt;/code&gt; не существует&lt;/del&gt; — ✅ &lt;strong&gt;УТОЧНЕНИЕ:&lt;/strong&gt; скрипт есть и работает. Маркировка &lt;code&gt;=&lt;/code&gt; публикует файл на сайт. Проверено.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Путаница с папками видео:&lt;/strong&gt; были две параллельные папки &lt;code&gt;03_Видео&lt;/code&gt; и &lt;code&gt;04_Видео&lt;/code&gt;. Сейчас оставлена &lt;code&gt;04_Видео&lt;/code&gt;.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;NotebookLM — внешняя платформа.&lt;/strong&gt; Если Google изменит условия — озвучка статей встанет. Желательно иметь fallback (edge-tts).&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Internet Archive — спам-фильтр.&lt;/strong&gt; Новый аккаунт ограничен. Нужно дождаться ответа от support.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;hr&gt;
-&lt;h2 id="-где-что-искать"&gt;📍 Где что искать
+&lt;h2 id="-быстрый-доступ"&gt;📍 Быстрый доступ
 &lt;/h2&gt;&lt;table&gt;
 	&lt;thead&gt;
 			&lt;tr&gt;
 					&lt;th&gt;Что&lt;/th&gt;
-					&lt;th&gt;Путь&lt;/th&gt;
+					&lt;th&gt;Где&lt;/th&gt;
 			&lt;/tr&gt;
 	&lt;/thead&gt;
 	&lt;tbody&gt;
@@ -209,12 +81,8 @@
 					&lt;td&gt;&lt;code&gt;04_ФОРМАТЫ/04_Видео/📋_Скилл_Видео_из_заставки_и_аудио.md&lt;/code&gt;&lt;/td&gt;
 			&lt;/tr&gt;
 			&lt;tr&gt;
-					&lt;td&gt;Скилл по аудио&lt;/td&gt;
-					&lt;td&gt;&lt;code&gt;04_ФОРМАТЫ/...&lt;/code&gt; (см. чат 02-03-01)&lt;/td&gt;
-			&lt;/tr&gt;
-			&lt;tr&gt;
 					&lt;td&gt;Скрипты&lt;/td&gt;
-					&lt;td&gt;&lt;code&gt;zz_Scripts_10/&lt;/code&gt; — &lt;code&gt;convert_m4a_to_mp3.py&lt;/code&gt;, &lt;code&gt;ia_bulk_upload.py&lt;/code&gt;, &lt;code&gt;telegram_summary.py&lt;/code&gt;, &lt;code&gt;tts_yandex_speechkit.py&lt;/code&gt;, &lt;code&gt;1click_generate_audio.py&lt;/code&gt;&lt;/td&gt;
+					&lt;td&gt;&lt;code&gt;zz_Scripts_10/&lt;/code&gt; — конвертация, загрузка, Telegram&lt;/td&gt;
 			&lt;/tr&gt;
 			&lt;tr&gt;
 					&lt;td&gt;Сайт (локально)&lt;/td&gt;
@@ -226,8 +94,9 @@
  &gt;nvpminsk.github.io/theosophia-site&lt;/a&gt;&lt;/td&gt;
 			&lt;/tr&gt;
 			&lt;tr&gt;
-					&lt;td&gt;Инструкция по IA&lt;/td&gt;
-					&lt;td&gt;&lt;code&gt;04_Internet_Archive_хостинг_аудио.md&lt;/code&gt; v3.0&lt;/td&gt;
+					&lt;td&gt;Этот TechLog (live)&lt;/td&gt;
+					&lt;td&gt;&lt;a class="link" href="https://nvpminsk.github.io/theosophia-site/posts/techlog-gelios-15-12-2026/" target="_blank" rel="noopener"
+ &gt;прямая ссылка&lt;/a&gt;&lt;/td&gt;
 			&lt;/tr&gt;
 			&lt;tr&gt;
 					&lt;td&gt;Папка чатов&lt;/td&gt;
@@ -236,6 +105,6 @@
 	&lt;/tbody&gt;
 &lt;/table&gt;
 &lt;hr&gt;
-&lt;p&gt;&lt;em&gt;Страница будет обновляться при появлении новых чатов.&lt;br&gt;
-Следующее обновление — после следующей пачки экспортированных чатов.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Страница обновляется по мере поступления новых чатов.&lt;/em&gt;&lt;br&gt;
+&lt;em&gt;Старые записи удаляются, когда теряют актуальность.&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;em&gt;Обновлено: 15 декабря 2026, 15:46 UTC+3&lt;/em&gt;&lt;/p&gt;</description></item></channel></rss>
