@@ -288,7 +288,7 @@ header.article-category,
  &lt;h1&gt;ГЕЛИОС. Этапы и процесс работы&lt;/h1&gt;
  &lt;div class="meta"&gt;
  &lt;span&gt;📅 15.12.2026&lt;/span&gt;
- &lt;span&gt;⏱ Обновлено: 15 декабря 2026, 23:45&lt;/span&gt;
+ &lt;span&gt;⏱ Обновлено: 15 декабря 2026, 21:53&lt;/span&gt;
  &lt;/div&gt;
  &lt;div class="user"&gt;Журнал этапов и процесса работы над проектом ГЕЛИОС • Николай Панчишин&lt;/div&gt;
  &lt;/div&gt;
@@ -298,11 +298,9 @@ header.article-category,
  &lt;div class="banner-col"&gt;
  &lt;h3&gt;✅ Сделано за день&lt;/h3&gt;
  &lt;ul&gt;
- &lt;li&gt;Переработан раздел «Наука»: кастомный шаблон с фоном, 10 подразделов&lt;/li&gt;
- &lt;li&gt;«Физика Кармы» выделена как отдельный раздел (4 слоя)&lt;/li&gt;
- &lt;li&gt;Навигатор: сетка 4 колонки, поиск, лента материалов&lt;/li&gt;
- &lt;li&gt;Обложка: древо Ашваттха, эмблема, акростих, 8 карточек&lt;/li&gt;
- &lt;li&gt;Создана и настроена страница TechLog (эта) с дашбордом&lt;/li&gt;
+ &lt;li&gt;Создан кастомный шаблон «Древние цивилизации»: 6 подразделов, фон с пирамидами, золотая гамма&lt;/li&gt;
+ &lt;li&gt;Отработана технология кастомных страниц разделов на Hugo&lt;/li&gt;
+ &lt;li&gt;Ранее: Наука, Физика Кармы, Навигатор, обложка&lt;/li&gt;
  &lt;/ul&gt;
  &lt;/div&gt;
  &lt;div class="banner-col"&gt;
@@ -448,7 +446,12 @@ header.article-category,
  &lt;div class="scroll-area"&gt;
  &lt;div class="entry"&gt;
  &lt;span class="date"&gt;15.12.2026 • &lt;/span&gt;
- &lt;span class="what"&gt;🔥 Обновлён раздел «Наука»: кастомный шаблон с героем, фон с формулами, 10 подразделов, блоки аудио/видео/новости&lt;/span&gt;
+ &lt;span class="what"&gt;🔥 Создан кастомный шаблон для «Древних цивилизаций»: 6 подразделов, фон с пирамидами, золотая гамма (#B45309), сетка 3 колонки, топ-бар, матовое стекло&lt;/span&gt;
+ &lt;div class="chat-ref"&gt;📁 новый чат 06-04-02 (бывший 06-03-02 перенесён в архив)&lt;/div&gt;
+ &lt;/div&gt;
+ &lt;div class="entry"&gt;
+ &lt;span class="date"&gt;15.12.2026 • &lt;/span&gt;
+ &lt;span class="what"&gt;Обновлён раздел «Наука»: кастомный шаблон с героем, фон с формулами, 10 подразделов, блоки аудио/видео/новости&lt;/span&gt;
  &lt;div class="chat-ref"&gt;📁 чат 04-10-01 «Создание сайта на GitHub»&lt;/div&gt;
  &lt;/div&gt;
  &lt;div class="entry"&gt;
@@ -482,7 +485,7 @@ header.article-category,
  &lt;div class="chat-ref"&gt;📁 чат 04-10-01 «Создание сайта на GitHub»&lt;/div&gt;
  &lt;/div&gt;
  &lt;/div&gt;
- &lt;div class="next"&gt;Кастомные шаблоны для остальных разделов. Поиск. Домен theosophia.ru&lt;/div&gt;
+ &lt;div class="next"&gt;Кастомные шаблоны для остальных 6 разделов. Наполнение контентом. Поиск. Домен theosophia.ru&lt;/div&gt;
 &lt;/div&gt;
 &lt;/div&gt;
 &lt;!---------------------- БЫСТРЫЙ ДОСТУП ----------------------&gt;
