@@ -1,24 +1,30 @@
 ---
-title: "ГЕЛИОС | TechLog — Форматы работы"
+title: "ГЕЛИОС. Этапы и процесс работы"
 date: 2026-12-15
 draft: false
 categories: ["Проект ГЕЛИОС"]
 tags: ["techlog", "статус"]
-description: "Журнал разработки и форматов контента"
+description: "Журнал этапов и процесса работы над проектом ГЕЛИОС"
 ---
 
 <style>
 /* --- Полный сброс темы Stack --- */
 aside.sidebar, .sidebar, .left-sidebar, .right-sidebar,
 #sidebar, [class*="sidebar"], .widget, .widget-list,
-.panel > .sidebar, .side {
+.panel > .sidebar, .side,
+.left-col, .right-col, .panel-left, .panel-right,
+.site-name, .site-description, .site-logo,
+.logo, .navbar, .page-header,
+header[role="banner"] {
   display: none !important;
 }
 .main, .container, .content-wrap,
 .panel, .panel.main, .panel-content,
 .article-content, .article-header,
 article, .wrapper > *,
-body > .container {
+body > .container,
+body > .wrapper,
+.page, .content {
   max-width: 100% !important;
   width: 100% !important;
   padding-left: 0 !important;
@@ -32,7 +38,7 @@ body > .container {
 
 /* --- Обёртка --- */
 .techlog-wrap {
-  max-width: 1200px;
+  max-width: 1300px;
   margin: 0 auto;
   padding: 40px 36px 50px;
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
@@ -42,32 +48,27 @@ body > .container {
 
 /* --- Шапка --- */
 .techlog-header {
-  display: flex;
-  justify-content: space-between;
-  align-items: flex-end;
-  flex-wrap: wrap;
-  gap: 6px 16px;
   margin-bottom: 10px;
   padding-bottom: 12px;
   border-bottom: 3px solid #d1d5db;
 }
 .techlog-header h1 {
-  font-size: 2.6rem;
+  font-size: 3.2rem;
   font-weight: 800;
   margin: 0;
   color: #111;
-  line-height: 1.2;
+  line-height: 1.15;
 }
 .techlog-header .meta {
-  font-size: 1.2rem;
+  font-size: 1.4rem;
   color: #6b7280;
   display: flex;
-  gap: 16px;
+  gap: 20px;
+  margin-top: 6px;
 }
 .techlog-header .user {
   font-size: 1.2rem;
-  color: #6b7280;
-  width: 100%;
+  color: #9ca3af;
   margin-top: 4px;
 }
 
@@ -75,37 +76,37 @@ body > .container {
 .banner {
   background: #fef9e7;
   border: 3px solid #f5c542;
-  border-radius: 14px;
-  padding: 22px 26px;
-  margin: 16px 0 26px;
+  border-radius: 16px;
+  padding: 24px 30px;
+  margin: 16px 0 28px;
   display: grid;
   grid-template-columns: 1fr 1fr 1fr;
-  gap: 18px;
+  gap: 20px;
 }
 @media (max-width: 700px) { .banner { grid-template-columns: 1fr; } }
 .banner-col h3 {
-  font-size: 1.3rem;
+  font-size: 1.5rem;
   font-weight: 800;
   text-transform: uppercase;
   letter-spacing: 0.04em;
   color: #b8860b;
-  margin: 0 0 10px;
+  margin: 0 0 12px;
 }
 .banner-col ul {
   margin: 0;
-  padding: 0 0 0 26px;
-  font-size: 1.2rem;
-  line-height: 1.6;
+  padding: 0 0 0 28px;
+  font-size: 1.4rem;
+  line-height: 1.65;
   color: #333;
 }
-.banner-col li { margin-bottom: 6px; }
+.banner-col li { margin-bottom: 8px; }
 
 /* --- Сетка 3×2 --- */
 .grid6 {
   display: grid;
   grid-template-columns: 1fr 1fr 1fr;
-  gap: 18px;
-  margin-bottom: 22px;
+  gap: 20px;
+  margin-bottom: 24px;
 }
 @media (max-width: 900px) { .grid6 { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 550px) { .grid6 { grid-template-columns: 1fr; } }
@@ -114,15 +115,14 @@ body > .container {
 .block-card {
   background: #f9fafb;
   border: 3px solid #d1d5db;
-  border-radius: 14px;
-  padding: 20px 22px 16px;
-  height: 600px;
+  border-radius: 16px;
+  padding: 22px 24px 16px;
+  height: 620px;
   display: flex;
   flex-direction: column;
-  transition: box-shadow 0.15s;
 }
 .block-card:hover {
-  box-shadow: 0 3px 16px rgba(0,0,0,0.1);
+  box-shadow: 0 3px 18px rgba(0,0,0,0.1);
   border-color: #9ca3af;
 }
 
@@ -137,16 +137,16 @@ body > .container {
   flex-shrink: 0;
 }
 .block-card .card-title .name {
-  font-size: 1.8rem;
+  font-size: 2rem;
   font-weight: 800;
   color: #111;
 }
 .block-card .badge {
-  font-size: 0.9rem;
+  font-size: 1rem;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.04em;
-  padding: 4px 14px;
+  padding: 4px 16px;
   border-radius: 20px;
   flex-shrink: 0;
 }
@@ -161,7 +161,7 @@ body > .container {
   flex: 1;
   overflow-y: auto;
   min-height: 0;
-  font-size: 1.2rem;
+  font-size: 1.4rem;
   line-height: 1.6;
   color: #333;
   padding-right: 8px;
@@ -182,18 +182,23 @@ body > .container {
 .block-card .entry .date {
   font-weight: 800;
   color: #b8860b;
-  font-size: 1.1rem;
+  font-size: 1.2rem;
 }
 .block-card .entry .what {
-  font-size: 1.1rem;
+  font-size: 1.2rem;
   color: #333;
   line-height: 1.5;
+}
+.block-card .entry .chat-ref {
+  font-size: 1rem;
+  color: #9ca3af;
+  margin-top: 2px;
 }
 .block-card .empty {
   color: #9ca3af;
   font-style: italic;
-  font-size: 1.3rem;
-  padding: 20px;
+  font-size: 1.5rem;
+  padding: 24px;
   text-align: center;
   margin-top: 60px;
 }
@@ -204,7 +209,7 @@ body > .container {
   margin-top: 10px;
   padding-top: 10px;
   border-top: 3px solid #d1d5db;
-  font-size: 1.2rem;
+  font-size: 1.4rem;
   font-weight: 700;
   color: #111;
 }
@@ -217,14 +222,14 @@ body > .container {
 /* --- Быстрый доступ --- */
 .quick-links {
   margin-top: 18px;
-  padding: 20px 24px;
+  padding: 20px 26px;
   background: #f9fafb;
   border: 3px solid #d1d5db;
   border-radius: 14px;
   display: flex;
   flex-wrap: wrap;
   gap: 8px 24px;
-  font-size: 1.1rem;
+  font-size: 1.2rem;
 }
 .quick-links strong { color: #111; font-weight: 800; }
 .quick-links a { color: #2563eb; text-decoration: none; font-weight: 600; }
@@ -234,7 +239,7 @@ body > .container {
 /* --- Футер --- */
 .techlog-footer {
   margin-top: 20px;
-  font-size: 1rem;
+  font-size: 1.1rem;
   color: #9ca3af;
   text-align: center;
 }
@@ -244,12 +249,12 @@ body > .container {
 
 <div class="techlog-header">
   <div>
-    <h1>← ГЕЛИОС | TechLog — Форматы работы</h1>
+    <h1>ГЕЛИОС. Этапы и процесс работы</h1>
     <div class="meta">
       <span>📅 15.12.2026</span>
       <span>⏱ Обновлено: 15 декабря 2026, 23:45</span>
     </div>
-    <div class="user">Журнал разработки и форматов контента • Николай Панчишин</div>
+    <div class="user">Журнал этапов и процесса работы над проектом ГЕЛИОС • Николай Панчишин</div>
   </div>
 </div>
 
@@ -258,30 +263,30 @@ body > .container {
   <div class="banner-col">
     <h3>✅ Сделано за день</h3>
     <ul>
-      <li>Создана полная иерархия подразделов для 8 категорий (48 папок)</li>
-      <li>Кастомный шаблон «Наука» с героем и 10 подразделами</li>
-      <li>«Физика Кармы» — самостоятельный раздел (4 слоя)</li>
-      <li>Навигатор: сетка 4 колонки, 8 разделов, поиск</li>
-      <li>Обложка: древо Ашваттха, эмблема, акростих</li>
+      <li>Переработан раздел «Наука»: кастомный шаблон с фоном, 10 подразделов</li>
+      <li>«Физика Кармы» выделена как отдельный раздел (4 слоя)</li>
+      <li>Навигатор: сетка 4 колонки, поиск, лента материалов</li>
+      <li>Обложка: древо Ашваттха, эмблема, акростих, 8 карточек</li>
+      <li>Создана и настроена страница TechLog (эта) с дашбордом</li>
     </ul>
   </div>
   <div class="banner-col">
     <h3>💡 Основные заделы</h3>
     <ul>
-      <li>12 MP3 готовы к загрузке на Internet Archive</li>
-      <li>copy_to_site.py работает (маркировка «=»)</li>
-      <li>FFmpeg-пайплайн: 1 картинка + аудио → MP4</li>
-      <li>NotebookLM выбран для озвучки статей</li>
+      <li>12 MP3 готовы к загрузке на IA (тема «Философия», 12 файлов)</li>
+      <li>copy_to_site.py настроен: метка «=» в Obsidian → публикация</li>
+      <li>FFmpeg-пайплайн: 1 картинка + аудио → MP4 1080p, 30-80 МБ</li>
+      <li>9 аудиофайлов уже на IA: 6 по Древним цивилизациям, 2 по Бодрийяру, 1 Кашмирский шиваизм</li>
     </ul>
   </div>
   <div class="banner-col">
     <h3>🚀 Задачи на будущее</h3>
     <ul>
-      <li>Обойти 503 Slow Down на Internet Archive</li>
-      <li>Кастомные шаблоны для остальных 7 разделов</li>
-      <li>Полнотекстовый поиск (Lunr.js)</li>
+      <li>Internet Archive: обойти 503 Slow Down — ждём ответа support</li>
+      <li>Кастомные шаблоны для остальных 7 разделов (аналогично Науке)</li>
+      <li>Полнотекстовый поиск (Hugo JSON + Lunr.js)</li>
       <li>Страница /radio/ с плеером</li>
-      <li>Домен theosophia.ru</li>
+      <li>Привязка домена theosophia.ru к GitHub Pages</li>
     </ul>
   </div>
 </div>
@@ -293,10 +298,10 @@ body > .container {
 <div class="block-card">
   <div class="card-title">
     <span class="name">🖼️ 01. Картинки</span>
-    <span class="badge idle">ОЖИДАНИЕ</span>
+    <span class="badge idle">ПЛАН</span>
   </div>
   <div class="scroll-area">
-    <div class="empty">Пока задач нет. Все фоновые изображения и схемы подготовлены.</div>
+    <div class="empty">Пока задач нет.</div>
   </div>
   <div class="next"></div>
 </div>
@@ -305,69 +310,79 @@ body > .container {
 <div class="block-card">
   <div class="card-title">
     <span class="name">📄 02. Информация и структура</span>
-    <span class="badge work">В РАБОТЕ</span>
+    <span class="badge done">ГОТОВО</span>
   </div>
   <div class="scroll-area">
     <div class="entry">
-      <span class="date">15.12.2026</span>
-      <span class="what"> • Настроен copy_to_site.py, фильтрация Obsidian по метке «=»</span>
+      <span class="date">14.12.2026 • </span>
+      <span class="what">Очищены дублирующие файлы, папки приведены к единой структуре</span>
+      <div class="chat-ref">📁 чат 03-02-01 «Информация (структурирование)»</div>
     </div>
     <div class="entry">
-      <span class="date">14.12.2026</span>
-      <span class="what"> • Очищены дублирующие файлы и старые копии папок. Фабрика смыслов структурирована</span>
+      <span class="date">14.12.2026 • </span>
+      <span class="what">Разработана Фабрика смыслов: метаданные, метки (=, !, #), сквозная нумерация</span>
+      <div class="chat-ref">📁 чат 03-02-01 «Информация (структурирование)»</div>
     </div>
     <div class="entry">
-      <span class="date">13.12.2026</span>
-      <span class="what"> • Фабрика смыслов: метаданные, метки (=, !, #), сквозная нумерация</span>
+      <span class="date">14.12.2026 • </span>
+      <span class="what">Проведена чистка папки z_Доп. форматы: синхронизация с Obsidian, удаление дублей</span>
+      <div class="chat-ref">📁 чат 05-02-02 «Обработка папок»</div>
+    </div>
+    <div class="entry">
+      <span class="date">14.12.2026 • </span>
+      <span class="what">Настроен copy_to_site.py: маркировка «=» в Obsidian → публикация на сайт</span>
+      <div class="chat-ref">📁 чат 04-10-01 «Создание сайта на GitHub»</div>
     </div>
   </div>
-  <div class="next">Массовое тестирование парсинга метаданных</div>
+  <div class="next">При новых файлах — следовать Фабрике смыслов</div>
 </div>
 
 <!-- 03. PDF и PowerPoint -->
 <div class="block-card">
   <div class="card-title">
     <span class="name">📊 03. PDF и PowerPoint</span>
-    <span class="badge plan">ПЛАН</span>
+    <span class="badge idle">ПЛАН</span>
   </div>
   <div class="scroll-area">
-    <div class="entry">
-      <span class="date">15.12.2026</span>
-      <span class="what"> • Размечены концептуальные схемы для презентаций</span>
-    </div>
-    <div class="entry">
-      <span class="date">14.12.2026</span>
-      <span class="what"> • Выявлены ключевые слайды по «Физике Кармы»</span>
-    </div>
+    <div class="empty">Пока задач нет.</div>
   </div>
-  <div class="next">Экспорт базовых PPTX-слайдов в статику сайта</div>
+  <div class="next"></div>
 </div>
 
 <!-- 04. Аудио -->
 <div class="block-card">
   <div class="card-title">
     <span class="name">🎙️ 04. Аудио</span>
-    <span class="badge wait">ЖДЁМ</span>
+    <span class="badge wait">НА ПАУЗЕ</span>
   </div>
   <div class="scroll-area">
     <div class="entry">
-      <span class="date">15.12.2026</span>
-      <span class="what"> • NotebookLM сгенерировал введения для разделов</span>
+      <span class="date">15.12.2026 • </span>
+      <span class="what">Загружены тестовые аудио на Internet Archive. Возникла блокировка 503 Slow Down — отправлен запрос в support</span>
+      <div class="chat-ref">📁 чат 06-03-02 «Аудио файлы. Гелиос радио»</div>
     </div>
     <div class="entry">
-      <span class="date">14.12.2026</span>
-      <span class="what"> • 12 MP3 готовы к загрузке на Internet Archive</span>
+      <span class="date">14.12.2026 • </span>
+      <span class="what">12 MP3 готовы к загрузке (тема «Философия»). Написаны скрипты convert_m4a_to_mp3.py и ia_bulk_upload.py</span>
+      <div class="chat-ref">📁 чат 06-03-02 «Аудио файлы. Гелиос радио»</div>
     </div>
     <div class="entry">
-      <span class="date">13.12.2026</span>
-      <span class="what"> • NotebookLM выбран как TTS. Написан скилл озвучки</span>
+      <span class="date">14.12.2026 • </span>
+      <span class="what">Уже на IA: 6 файлов «Древние цивилизации», 2 «Бодрийяр», 1 «Кашмирский шиваизм»</span>
+      <div class="chat-ref">📁 чат 06-03-02 «Аудио файлы. Гелиос радио»</div>
     </div>
     <div class="entry">
-      <span class="date">12.12.2026</span>
-      <span class="what"> • 9 файлов загружены на IA. Скрипты конвертации</span>
+      <span class="date">13.12.2026 • </span>
+      <span class="what">Выбран инструмент озвучки — NotebookLM (два голоса, диалоги). Проведён обзор TTS-сервисов</span>
+      <div class="chat-ref">📁 чат 02-03-01 «Аудио (обработка и создание)»</div>
+    </div>
+    <div class="entry">
+      <span class="date">13.12.2026 • </span>
+      <span class="what">Написан скилл озвучки статей. Написаны вспомогательные скрипты</span>
+      <div class="chat-ref">📁 чат 02-03-01 «Аудио (обработка и создание)»</div>
     </div>
   </div>
-  <div class="next">Обойти 503 Slow Down на IA. Запуск /radio/</div>
+  <div class="next">Дождаться ответа от IA. Загрузить 12 MP3. Создать /radio/</div>
 </div>
 
 <!-- 05. Видео -->
@@ -378,19 +393,22 @@ body > .container {
   </div>
   <div class="scroll-area">
     <div class="entry">
-      <span class="date">15.12.2026</span>
-      <span class="what"> • FFmpeg-пайплайн: 1 картинка + аудио → MP4 1080p. Оптимизирован</span>
+      <span class="date">14.12.2026 • </span>
+      <span class="what">FFmpeg-пайплайн работает: 1 статичная картинка + аудио → MP4 1080p</span>
+      <div class="chat-ref">📁 чат 01-04-01 «Видео (обработка и создание)»</div>
     </div>
     <div class="entry">
-      <span class="date">13.12.2026</span>
-      <span class="what"> • Подготовлены материалы для YouTube. Скилл написан</span>
+      <span class="date">14.12.2026 • </span>
+      <span class="what">Форматы: JPG/PNG + zoom, 30-80 МБ за 17 мин. GIF забракован (~1000 МБ)</span>
+      <div class="chat-ref">📁 чат 01-04-01 «Видео (обработка и создание)»</div>
     </div>
     <div class="entry">
-      <span class="date">12.12.2026</span>
-      <span class="what"> • GIF забракован (1000 МБ). JPG/PNG + zoom, 30-80 МБ</span>
+      <span class="date">14.12.2026 • </span>
+      <span class="what">Написан скилл «Видео из заставки и аудио». Итог отправлен в Telegram</span>
+      <div class="chat-ref">📁 чат 01-04-01 «Видео (обработка и создание)»</div>
     </div>
   </div>
-  <div class="next">Видеоплееры в карточках разделов. YouTube API</div>
+  <div class="next">YouTube API. Многослайдовые видео (если понадобится)</div>
 </div>
 
 <!-- 06. Сайт -->
@@ -401,31 +419,42 @@ body > .container {
   </div>
   <div class="scroll-area">
     <div class="entry">
-      <span class="date">15.12.2026</span>
-      <span class="what"> • 🔥 Обновлён раздел «Наука»: кастомный шаблон, фон с формулами, 10 подразделов</span>
+      <span class="date">15.12.2026 • </span>
+      <span class="what">🔥 Обновлён раздел «Наука»: кастомный шаблон с героем, фон с формулами, 10 подразделов, блоки аудио/видео/новости</span>
+      <div class="chat-ref">📁 чат 04-10-01 «Создание сайта на GitHub»</div>
     </div>
     <div class="entry">
-      <span class="date">15.12.2026</span>
-      <span class="what"> • «Физика Кармы» — отдельный раздел (4 слоя)</span>
+      <span class="date">15.12.2026 • </span>
+      <span class="what">«Физика Кармы» вынесена в отдельный раздел (4 слоя: художественный, научно-популярный, эзотерический, строгий научный)</span>
+      <div class="chat-ref">📁 чат 04-10-01 «Создание сайта на GitHub»</div>
     </div>
     <div class="entry">
-      <span class="date">15.12.2026</span>
-      <span class="what"> • Навигатор: 4 колонки, 8 разделов, поиск</span>
+      <span class="date">15.12.2026 • </span>
+      <span class="what">Навигатор переработан: сетка 4 колонки, 8 разделов, описание + подразделы-плашки + опорные статьи, блок «Последние материалы»</span>
+      <div class="chat-ref">📁 чат 04-10-01 «Создание сайта на GitHub»</div>
     </div>
     <div class="entry">
-      <span class="date">15.12.2026</span>
-      <span class="what"> • Обложка: древо Ашваттха, эмблема, акростих, 8 карточек</span>
+      <span class="date">15.12.2026 • </span>
+      <span class="what">Обложка: золотое древо Ашваттха (Gemini 4-я версия), эмблема, заголовок Cormorant Garamond, девиз ΓΝΩΘΙΣ ΣΑΥΤΟΝ, акростих, 8 карточек</span>
+      <div class="chat-ref">📁 чат 04-10-01 «Создание сайта на GitHub»</div>
     </div>
     <div class="entry">
-      <span class="date">14.12.2026</span>
-      <span class="what"> • Адаптивный макет, CI/CD настроен</span>
+      <span class="date">15.12.2026 • </span>
+      <span class="what">Создана страница TechLog (эта) — дашборд состояния проекта</span>
+      <div class="chat-ref">📁 чат 00 «Общий обзор»</div>
     </div>
     <div class="entry">
-      <span class="date">13.12.2026</span>
-      <span class="what"> • Hugo + GitHub Pages, тема Stack, 8 разделов</span>
+      <span class="date">14.12.2026 • </span>
+      <span class="what">Настроен CI/CD через GitHub Actions. Адаптивный макет</span>
+      <div class="chat-ref">📁 чат 04-10-01 «Создание сайта на GitHub»</div>
+    </div>
+    <div class="entry">
+      <span class="date">13.12.2026 • </span>
+      <span class="what">Hugo + GitHub Pages: тема Stack, созданы 8 разделов, настроена структура</span>
+      <div class="chat-ref">📁 чат 04-10-01 «Создание сайта на GitHub»</div>
     </div>
   </div>
-  <div class="next">Кастомные шаблоны для остальных разделов. Поиск. Домен</div>
+  <div class="next">Кастомные шаблоны для остальных разделов. Поиск. Домен theosophia.ru</div>
 </div>
 
 </div>
@@ -436,12 +465,12 @@ body > .container {
   <a href="https://github.com/nvpminsk/theosophia-site" target="_blank">🐙 Репозиторий GitHub</a>
   <a href="https://nvpminsk.github.io/theosophia-site/" target="_blank">🌍 Live-версия</a>
   <a href="https://nvpminsk.github.io/theosophia-site/navigator/" target="_blank">📖 Навигатор</a>
-  <span>📁 Чаты: w_История чатов в ChatBox/</span>
-  <span>📓 Obsidian: 10_md. Техническая работа</span>
+  <span>📁 Папка чатов: w_История чатов в ChatBox/</span>
+  <span>📓 Скрипты: zz_Scripts_10/</span>
 </div>
 
 <div class="techlog-footer">
-  © 2026 ГЕЛИОС • TechLog — Форматы работы • Николай Панчишин
+  © 2026 ГЕЛИОС • Этапы и процесс работы • Николай Панчишин
 </div>
 
 </div>
