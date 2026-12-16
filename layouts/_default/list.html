@@ -1,6 +1,6 @@
 {{ define "main" }}
 {{ $color := "#D4A574" }}
-{{ if eq .Section "filosofiya" }}{{ $color = "#8B5CF6" }}{{ else if eq .Section "nauka" }}{{ $color = "#2563EB" }}{{ else if eq .Section "fizika-karmy" }}{{ $color = "#C9A227" }}{{ else if eq .Section "drevnie-tsivilizatsii" }}{{ $color = "#B45309" }}{{ else if eq .Section "politika-ideologiya" }}{{ $color = "#059669" }}{{ else if eq .Section "ekonomika-mir" }}{{ $color = "#0D9488" }}{{ else if eq .Section "obrazovanie" }}{{ $color = "#EA580C" }}{{ else if eq .Section "muzyka-analiz" }}{{ $color = "#CA8A04" }}{{ else if eq .Section "chelovek-psikhologiya" }}{{ $color = "#DB2777" }}{{ end }}
+{{ if eq .Section "filosofiya" }}{{ $color = "#8B5CF6" }}{{ else if eq .Section "nauka" }}{{ $color = "#2563EB" }}{{ else if eq .Section "fizika-karmy" }}{{ $color = "#C9A227" }}{{ else if eq .Section "drevnie-tsivilizatsii" }}{{ $color = "#B45309" }}{{ else if eq .Section "ideologiya-politika-ekonomika" }}{{ $color = "#059669" }}{{ else if eq .Section "muzyka-teoriya-estetika-filosofiya" }}{{ $color = "#CA8A04" }}{{ else if eq .Section "obrazovanie" }}{{ $color = "#EA580C" }}{{ else if eq .Section "chelovek-psikhologiya" }}{{ $color = "#DB2777" }}{{ end }}
 <div class="page-wrap"{{ if eq .Section "nauka" }} id="nauka-bg"{{ end }}>
   <!-- Шапка раздела -->
   <header class="sec-header" style="border-left:4px solid {{ $color }};padding-left:22px;margin-bottom:36px">
