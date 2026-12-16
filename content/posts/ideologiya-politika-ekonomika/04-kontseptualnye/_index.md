@@ -1,5 +1,5 @@
 ---
 title: "Концептуальные работы"
-draft: false
+weight: 2
 ---
 

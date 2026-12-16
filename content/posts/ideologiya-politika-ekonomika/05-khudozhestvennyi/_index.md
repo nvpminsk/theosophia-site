@@ -1,5 +1,5 @@
 ---
 title: "Художественный формат"
-draft: false
+weight: 4
 ---
 

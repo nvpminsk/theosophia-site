@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="ru-ru" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Идеология, политика, экономика | ГЕЛИОС</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+<div class="page">
+<header class="top-bar">
+<div class="top-bar-inner">
+<div class="top-left">
+<a href="/theosophia-site/navigator/" class="top-home">← ГЕЛИОС</a>
+<span class="top-sep">|</span><span class="top-section">ИДЕОЛОГИЯ. ПОЛИТИКА. ЭКОНОМИКА</span>
+<div class="breadcrumbs">Главная / Навигатор / <span class="bc-current">Идеология. Политика. Экономика.</span></div>
+</div>
+<div class="top-right">
+<nav class="top-anchors">
+<a href="#archive" class="anchor-link">Разделы</a>
+<a href="#cycles" class="anchor-link">Авторские циклы</a>
+<a href="#media" class="anchor-link">Медиа</a>
+</nav>
+<div class="top-tools">
+<input type="search" class="top-search" placeholder="Поиск...">
+<button class="theme-btn" id="themeToggle">☀️</button>
+</div>
+<a href="/theosophia-site/navigator/" class="all-sections-btn">Все разделы</a>
+</div>
+</div>
+</header>
+
+<div class="hero-section" style="background:url(/theosophia-site/images/bg-politics.jpg) center/cover no-repeat">
+<div class="hero-overlay"></div>
+<div class="hero-inner">
+<div class="hero-text">
+<div class="hero-title-row">
+<a href="/theosophia-site/navigator/" class="hero-logo-link">
+<img src="/theosophia-site/images/logo.jpg" alt="ГЕЛИОС" class="hero-logo">
+</a>
+<h1 class="hero-title">ИДЕОЛОГИЯ. ПОЛИТИКА. ЭКОНОМИКА.</h1>
+</div>
+<div class="hero-text-block">
+<p class="hero-slogan">Политика как живой планетарный организм: от концепций и смыслов к здоровому симбиозу общества и экономики</p>
+<p class="hero-desc">Раздел посвящён осмыслению политики, идеологии и экономики как взаимосвязанных ветвей единой живой системы. Соединение Востока и Запада, равноправный диалог всех позиций, преодоление кризисов через понимание законов бытия и соборную справедливость.</p>
+</div>
+</div>
+
+<div class="hero-media">
+<div class="media-card audio-card">
+<div class="media-badge">🎙 СЛУШАТЬ АУДИО</div>
+<div class="media-label">Аудио-введение от Николая Панчишина</div>
+<div class="audio-wave"><span class="wave-bar"></span><span class="wave-bar"></span><span class="wave-bar"></span><span class="wave-bar"></span><span class="wave-bar"></span></div>
+<span class="media-dur">3 мин</span>
+</div>
+<div class="media-card video-card">
+<div class="media-badge">📹 СМОТРЕТЬ ВИДЕО</div>
+<div class="media-label">Видео-презентация раздела</div>
+<div class="video-preview"><div class="play-btn">▶</div></div>
+<span class="media-dur">4 мин</span>
+</div>
+<div class="media-card pdf-card">
+<div class="media-badge">📄 СКАЧАТЬ ПРЕЗЕНТАЦИЮ</div>
+<div class="media-label">Презентация концепции и структуры</div>
+<div class="pdf-icon">📄</div>
+<span class="media-dur">PDF</span>
+</div>
+</div>
+</div>
+</div>
+
+<!-- Сетка разделов архива (2×4) -->
+<div class="archive-section" id="archive">
+<h2 class="section-heading" style="color:#059669">ОСНОВНЫЕ РАЗДЕЛЫ АРХИВА</h2>
+<div class="archive-grid">
+{{ $subs := where (sort .Sections ".Params.weight" "asc") ".Params.draft" "!=" true }}
+{{ $count := 0 }}
+{{ range $subs }}
+{{ if ne .Params.draft true }}
+{{ $count = add $count 1 }}
+<a href="{{ .RelPermalink }}" class="archive-card" style="border-color:#059669">
+<span class="archive-num">
+{{ if eq .Params.weight 1 }}★{{ else }}{{ printf "%02d" .Params.weight }}{{ end }}
+</span>
+<span class="archive-title">{{ .Title }}</span>
+<span class="archive-desc">{{ .Params.description | default "Материалы раздела" }}</span>
+<span class="archive-meta">{{ if gt (len .RegularPages) 0 }}{{ len .RegularPages }} статей{{ else }}наполняется{{ end }}</span>
+</a>
+{{ end }}
+{{ end }}
+{{ if lt $count 8 }}
+{{ $reserve := sub 8 $count }}
+{{ range seq $reserve }}
+<a href="#" class="archive-card archive-reserve" style="border-color:#059669">
+<span class="archive-num">[ ]</span>
+<span class="archive-title">Резервный блок</span>
+<span class="archive-desc">Новые исследования и концепции</span>
+<span class="archive-meta">Свободный слот</span>
+</a>
+{{ end }}
+{{ end }}
+</div>
+</div>
+
+<!-- Нижняя триада: Авторские циклы / Лента / Медиа -->
+<div class="bottom-triad" id="cycles">
+<div class="triad-col col-cycles">
+<h2 class="triad-heading" style="color:#059669">★ АВТОРСКИЕ ЦИКЛЫ И КОНЦЕПЦИИ</h2>
+<div class="cycle-cards">
+<div class="cycle-item" style="border-left-color:#059669">
+<span class="cycle-number">1</span>
+<div class="cycle-body">
+<span class="cycle-title">Концепция «Наследник»</span>
+<span class="cycle-desc">Пять ключей Наследника, экономика Наследника, антропология будущего, социальная физика</span>
+</div>
+<span class="cycle-date">15.12.2026</span>
+<a href="#" class="cycle-link">⊙ Читать →</a>
+</div>
+<div class="cycle-item" style="border-left-color:#059669">
+<span class="cycle-number">2</span>
+<div class="cycle-body">
+<span class="cycle-title">Термодинамика финансов</span>
+<span class="cycle-desc">Анти-энтропия капитала, два колеса финансовой системы, парадокс холодильника, философский инжиниринг</span>
+</div>
+<span class="cycle-date">12.12.2026</span>
+<a href="#" class="cycle-link">⊙ Читать →</a>
+</div>
+<div class="cycle-item" style="border-left-color:#059669">
+<span class="cycle-number">3</span>
+<div class="cycle-body">
+<span class="cycle-title">Экономика будущего и инновации</span>
+<span class="cycle-desc">Справедливые коэффициенты, коэффициенты справедливости, система Вергля, диагностика систем</span>
+</div>
+<span class="cycle-date">09.12.2026</span>
+<a href="#" class="cycle-link">⊙ Читать →</a>
+</div>
+</div>
+</div>
+
+<div class="triad-col col-news">
+<h2 class="triad-heading">ПОСЛЕДНИЕ МАТЕРИАЛЫ</h2>
+<div class="news-list">
+{{ $articles := where (where .Site.RegularPages "Section" "ideologiya-politika-ekonomika") "Params.draft" "!=" true | first 5 }}
+{{ if gt (len $articles) 0 }}{{ range $articles }}
+<a href="{{ .RelPermalink }}" class="news-item">
+<span class="news-date">{{ .Date.Format "02.01.2006" }}</span>
+<span class="news-title">{{ .Title }}</span>
+<span class="news-time">{{ .ReadingTime }} мин</span>
+</a>{{ end }}{{ else }}
+<p class="news-empty">Материалы появятся после публикации</p>{{ end }}
+</div>
+</div>
+
+<div class="triad-col col-media" id="media">
+<h2 class="triad-heading">МЕДИА, ФОРМАТЫ И ССЫЛКИ</h2>
+<div class="media-blocks">
+<a href="#" class="media-item media-item-placeholder"><span class="media-icon">🎬</span><span class="media-title">Видео-материалы</span><span class="media-status">В разработке</span></a>
+<a href="#" class="media-item"><span class="media-icon">📖</span><span class="media-title">Читать фрагмент — избранные главы из цикла «Наследник»</span><span class="media-arrow">→</span></a>
+<div class="related-tags">
+<span class="rel-label">Связанные разделы:</span>
+<a href="/theosophia-site/posts/filosofiya/" class="rel-tag" style="border-color:#8B5CF6">Философия</a>
+<a href="/theosophia-site/posts/chelovek-psikhologiya/" class="rel-tag" style="border-color:#DB2777">Психология</a>
+<a href="/theosophia-site/posts/nauka/" class="rel-tag" style="border-color:#2563EB">Наука</a>
+<a href="/theosophia-site/posts/drevnie-tsivilizatsii/" class="rel-tag" style="border-color:#B45309">Древние цивилизации</a>
+</div>
+</div>
+</div>
+</div>
+
+<footer class="page-footer">
+<p>© 2026 ГЕЛИОС — Авторский научно-исследовательский проект Николая Панчишина · Раздел: Идеология. Политика. Экономика. · HG & GitHub Pages</p>
+</footer>
+</div>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Inter,system-ui,sans-serif;background:url(/theosophia-site/images/bg-politics.jpg) center/cover fixed;color:#D4C5B0;overflow-x:hidden;--bg:transparent;--panel:rgba(0,0,0,.25);--muted:rgba(255,240,210,.6);--line:rgba(255,240,210,.12);--text:rgba(255,245,220,.92);--accent-base:#059669}
+html[data-theme=dark]{--panel:rgba(0,0,0,.35);--muted:rgba(200,185,160,.65);--line:rgba(255,240,210,.1);--text:rgba(230,215,190,.9);--accent-base:#047857}
+html,body{color:var(--text);transition:color .3s}
+.page{max-width:1280px;margin:0 auto;padding:0 20px 40px}
+
+/* Топ-бар */
+.top-bar{position:sticky;top:0;z-index:10;background:rgba(245,235,215,.7);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid rgba(5,150,105,.12);padding:10px 20px;margin:0 -20px}
+.top-bar-inner{display:flex;justify-content:space-between;align-items:center;gap:14px}
+.top-left{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.top-home{color:#1A0F08;text-decoration:none;font-size:.82rem;font-weight:700;letter-spacing:.4px;transition:color .2s}
+.top-home:hover{color:#000}
+.top-sep{color:rgba(50,25,5,.15);font-size:.8rem}
+.top-section{font-weight:800;font-size:.88rem;letter-spacing:.5px;color:#1A0F08}
+.breadcrumbs{font-size:.72rem;color:rgba(50,25,5,.5)}
+.bc-current{color:#1A0F08;font-weight:600}
+.top-right{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.top-anchors{display:flex;gap:8px;flex-wrap:wrap}
+.anchor-link{color:#2A1A0C;font-size:.72rem;text-decoration:none;letter-spacing:.3px;font-weight:500;transition:color .2s}
+.anchor-link:hover{color:#059669}
+.top-tools{display:flex;gap:6px}
+.top-search{background:rgba(255,255,255,.6);border:1px solid rgba(50,25,5,.15);border-radius:6px;padding:5px 10px;font-size:.75rem;width:140px;color:#1A0F08;outline:none}
+.top-search::placeholder{color:rgba(50,25,5,.4)}
+.top-search:focus{border-color:#1A0F08}
+.theme-btn{background:rgba(255,255,255,.6);border:1px solid rgba(50,25,5,.15);border-radius:6px;width:30px;height:30px;cursor:pointer;font-size:.85rem;color:#1A0F08}
+.all-sections-btn{background:rgba(5,150,105,.12);color:#1A0F08;border:1px solid rgba(5,150,105,.2);border-radius:6px;padding:5px 12px;font-size:.73rem;cursor:pointer;text-decoration:none;white-space:nowrap;font-weight:600;transition:all .2s}
+.all-sections-btn:hover{background:rgba(5,150,105,.25);color:#000}
+
+/* Hero */
+.hero-section{position:relative;border-radius:14px;margin:14px 0;overflow:hidden}
+.hero-overlay{position:absolute;inset:0;background:rgba(255,245,230,.4);z-index:1}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.3fr 1fr;gap:30px;padding:36px;align-items:start}
+.hero-title{font-family:'Cormorant Garamond',Georgia,serif;font-size:2.8rem;font-weight:700;letter-spacing:.04em;color:#065F46;text-shadow:0 2px 8px rgba(255,245,230,.5)}
+.hero-title-row{display:flex;align-items:center;gap:16px;margin-bottom:10px}
+.hero-logo-link{flex-shrink:0;line-height:1}
+.hero-logo{width:65px;height:65px;border-radius:50%;opacity:.88;transition:opacity .2s;box-shadow:0 0 15px rgba(5,150,105,.12)}
+.hero-logo:hover{opacity:1}
+.hero-slogan{font-size:.88rem;font-weight:600;color:rgba(255,250,240,.95);margin-bottom:10px;line-height:1.4}
+.hero-desc{font-size:.88rem;line-height:1.6;color:rgba(255,250,240,.8)}
+.hero-text-block{background:rgba(10,30,15,.65);border-radius:8px;padding:10px 14px;margin-top:6px;backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px)}
+
+/* Медиа-блок в Hero */
+.hero-media{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px}
+.media-card{background:rgba(255,255,255,.25);border:1px solid rgba(5,150,105,.08);border-radius:10px;padding:14px;display:flex;flex-direction:column;gap:6px;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.media-badge{font-size:.72rem;color:#1A0F08;font-weight:600}
+.media-label{font-size:.68rem;color:#3D2A1A;line-height:1.2}
+.media-dur{font-size:.62rem;color:#5A3A1A;margin-top:auto}
+.audio-wave{display:flex;gap:3px;height:24px;align-items:center;margin:4px 0}
+.wave-bar{width:3px;background:rgba(5,150,105,.3);border-radius:2px;height:50%;animation:wave 1.2s ease-in-out infinite}
+.wave-bar:nth-child(1){height:35%}.wave-bar:nth-child(2){height:65%}.wave-bar:nth-child(3){height:85%}.wave-bar:nth-child(4){height:50%}.wave-bar:nth-child(5){height:70%}
+.video-preview{background:rgba(5,150,105,.08);border-radius:6px;height:44px;display:flex;align-items:center;justify-content:center}
+.play-btn{font-size:1.1rem;color:#3D2A1A}
+.pdf-icon{font-size:1.8rem;color:#3D2A1A;text-align:center;margin:4px 0}
+
+/* Секция архива */
+.archive-section{padding:24px 0}
+.section-heading{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.15rem;font-weight:600;margin-bottom:18px;letter-spacing:.04em}
+.archive-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.archive-card{display:flex;flex-direction:column;padding:18px 16px;border:1px solid;border-radius:12px;text-decoration:none;background:rgba(0,0,0,.18);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);transition:all .3s;color:var(--text)}
+.archive-card:hover{transform:translateY(-3px);box-shadow:0 0 25px rgba(5,150,105,.1)}
+.archive-reserve{border-style:dashed;opacity:.65;cursor:default;background:rgba(0,0,0,.08);backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px)}
+.archive-reserve:hover{transform:none;box-shadow:none}
+.archive-num{font-size:.95rem;font-weight:700;margin-bottom:6px;color:#059669}
+.archive-title{font-size:.82rem;font-weight:600;margin-bottom:4px;line-height:1.25}
+.archive-desc{font-size:.7rem;color:var(--muted);line-height:1.3;margin-bottom:6px;flex:1}
+.archive-meta{font-size:.65rem;color:#059669;font-weight:500}
+
+/* Нижняя триада */
+.bottom-triad{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:16px;padding:18px 0;align-items:start}
+.triad-heading{font-family:'Cormorant Garamond',Georgia,serif;font-size:1rem;font-weight:600;color:var(--text);margin-bottom:12px;letter-spacing:.04em;display:inline-block;padding:5px 14px;background:rgba(5,80,50,.85);border-radius:6px;backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px)}
+.triad-heading[style]{background:rgba(5,80,50,.85)!important;color:var(--text)!important}
+
+/* Циклы */
+.cycle-cards{display:flex;flex-direction:column;gap:8px}
+.cycle-item{background:rgba(0,0,0,.15);border:1px solid var(--line);border-left:3px solid;border-radius:6px;padding:10px 14px;display:flex;flex-direction:column;gap:3px;backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px)}
+.cycle-number{font-size:.75rem;font-weight:700;color:#059669}
+.cycle-body{display:flex;flex-direction:column;gap:2px}
+.cycle-title{font-size:.82rem;font-weight:600}
+.cycle-desc{font-size:.7rem;color:var(--muted);line-height:1.3}
+.cycle-date{font-size:.65rem;color:var(--muted)}
+.cycle-link{font-size:.75rem;color:#059669;text-decoration:none;align-self:flex-end;transition:color .2s}
+.cycle-link:hover{color:#34D399}
+
+/* Лента */
+.news-list{display:flex;flex-direction:column;gap:4px}
+.news-item{display:flex;gap:10px;padding:8px 0;border-bottom:1px solid var(--line);text-decoration:none;align-items:baseline}
+.news-date{font-size:.7rem;color:var(--muted);white-space:nowrap;min-width:64px}
+.news-title{font-size:.8rem;color:var(--text);flex:1;transition:color .2s}
+.news-item:hover .news-title{color:#059669}
+.news-time{font-size:.65rem;color:var(--muted);white-space:nowrap}
+.news-empty{font-size:.82rem;color:var(--muted);font-style:italic}
+
+/* Медиа */
+.media-blocks{display:flex;flex-direction:column;gap:10px}
+.media-item{display:flex;align-items:center;gap:8px;padding:10px 12px;background:rgba(0,0,0,.15);border:1px solid var(--line);border-radius:8px;text-decoration:none;font-size:.78rem;transition:all .2s;backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px)}
+.media-item:hover{transform:translateY(-2px)}
+.media-item-placeholder{opacity:.65;cursor:default}
+.media-item-placeholder:hover{transform:none}
+.media-icon{font-size:1rem}
+.media-title{color:var(--text);flex:1;line-height:1.3}
+.media-arrow{color:var(--accent-base);font-size:.9rem}
+.media-status{color:var(--muted);font-size:.65rem;font-style:italic}
+.related-tags{display:flex;flex-wrap:wrap;align-items:center;gap:5px;margin-top:2px}
+.rel-label{font-size:.65rem;color:var(--muted);margin-right:2px}
+.rel-tag{font-size:.68rem;color:var(--text);border:1px solid;border-radius:5px;padding:2px 7px;text-decoration:none;transition:all .2s;background:rgba(0,0,0,.1);backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px)}
+.rel-tag:hover{transform:translateY(-1px);color:#059669}
+
+/* Футер */
+.page-footer{text-align:center;padding:18px 0;color:var(--muted);font-size:.7rem;border-top:1px solid var(--line);margin-top:10px;background:rgba(0,0,0,.08)}
+
+/* Адаптив */
+@media(max-width:960px){
+.hero-media{grid-template-columns:1fr}
+.hero-inner{grid-template-columns:1fr;padding:26px 18px}
+.hero-title{font-size:2.2rem}
+.archive-grid{grid-template-columns:repeat(2,1fr)}
+.bottom-triad{grid-template-columns:1fr}
+.top-anchors{display:none}
+}
+@media(max-width:600px){
+.archive-grid{grid-template-columns:1fr}
+}
+</style>
+<script>
+(function(){var r=document.documentElement;var b=document.getElementById('themeToggle');var s=localStorage.getItem('gelios-theme');var t=s||'light';r.dataset.theme=t;b.textContent=t==='light'?'☀️':'🌙';b.addEventListener('click',function(){var n=r.dataset.theme==='light'?'dark':'light';r.dataset.theme=n;b.textContent=n==='light'?'☀️':'🌙';localStorage.setItem('gelios-theme',n)})})();
+</script>
+</body>
+</html>

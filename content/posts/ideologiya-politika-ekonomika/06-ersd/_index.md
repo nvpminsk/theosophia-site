@@ -1,5 +1,5 @@
 ---
-title: "ERSD-политика"
-draft: false
+title: "ERSD-методология"
+draft: true
 ---
 
