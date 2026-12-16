@@ -1,5 +1,5 @@
 ---
 title: "Восток (Древние учения)"
-draft: false
+weight: 1
 ---
 

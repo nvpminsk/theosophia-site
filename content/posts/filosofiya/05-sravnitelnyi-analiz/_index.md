@@ -1,5 +1,5 @@
 ---
 title: "Сравнительный анализ"
-draft: false
+weight: 5
 ---
 

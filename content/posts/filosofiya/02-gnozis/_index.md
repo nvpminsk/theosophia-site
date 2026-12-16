@@ -1,5 +1,5 @@
 ---
 title: "Христианский гнозис"
-draft: false
+weight: 2
 ---
 

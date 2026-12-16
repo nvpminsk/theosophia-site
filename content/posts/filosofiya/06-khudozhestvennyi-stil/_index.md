@@ -1,5 +1,5 @@
 ---
 title: "Художественный стиль"
-draft: false
+weight: 6
 ---
 
