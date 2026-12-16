@@ -1,5 +1,5 @@
 ---
 title: "Духовная гордыня"
-draft: false
+weight: 3
 ---
 
