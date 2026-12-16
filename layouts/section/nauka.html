@@ -160,8 +160,8 @@
 
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
-body{font-family:Inter,system-ui,sans-serif;background:url(/theosophia-site/images/bg-nauka.jpg) center/cover fixed;color:#D4C5B0;overflow-x:hidden;--bg:transparent;--panel:rgba(0,0,0,.25);--muted:rgba(200,220,240,.6);--line:rgba(37,99,235,.12);--text:rgba(240,245,255,.92);--accent-base:#5B9BD5}
-html[data-theme=dark]{--panel:rgba(0,0,0,.35);--muted:rgba(180,200,220,.65);--line:rgba(37,99,235,.1);--text:rgba(220,230,250,.9);--accent-base:#60A5FA}
+body{font-family:Inter,system-ui,sans-serif;background:url(/theosophia-site/images/bg-nauka.jpg) center/cover fixed;color:#D4C5B0;overflow-x:hidden;--bg:transparent;--panel:rgba(12,22,55,.5);--muted:rgba(180,210,240,.65);--line:rgba(30,80,200,.15);--text:rgba(235,245,255,.95);--accent-base:#3B82F6}
+html[data-theme=dark]{--panel:rgba(10,18,40,.6);--muted:rgba(160,190,220,.6);--line:rgba(30,80,200,.1);--text:rgba(220,230,250,.9);--accent-base:#60A5FA}
 html,body{color:var(--text);transition:color .3s}
 .page{max-width:1280px;margin:0 auto;padding:0 20px 40px;overflow-x:hidden}
 .top-bar{position:sticky;top:0;z-index:10;background:rgba(245,240,250,.7);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid rgba(37,99,235,.12);padding:10px 20px;margin:0 -20px}
@@ -183,19 +183,19 @@ html,body{color:var(--text);transition:color .3s}
 .all-sections-btn:hover{background:rgba(37,99,235,.2);color:#000}
 
 .hero-section{position:relative;border-radius:14px;margin:14px 0;overflow:hidden}
-.hero-overlay{position:absolute;inset:0;background:rgba(10,14,26,0.55);z-index:1}
+.hero-overlay{position:absolute;inset:0;background:rgba(10,14,40,0.6);z-index:1}
 .hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.3fr 1fr;gap:30px;padding:36px;align-items:start}
-.hero-title{font-family:'Cormorant Garamond',Georgia,serif;font-size:3rem;font-weight:700;letter-spacing:.04em;color:#5B9BD5}
+.hero-title{font-family:'Cormorant Garamond',Georgia,serif;font-size:3rem;font-weight:700;letter-spacing:.04em;color:#3B82F6}
 .hero-title-row{display:flex;align-items:center;gap:16px;margin-bottom:10px}
 .hero-logo-link{flex-shrink:0;line-height:1}
-.hero-logo{width:65px;height:65px;border-radius:50%;opacity:.88;transition:opacity .2s;box-shadow:0 0 15px rgba(91,155,213,.12)}
+.hero-logo{width:65px;height:65px;border-radius:50%;opacity:.88;transition:opacity .2s;box-shadow:0 0 15px rgba(59,130,246,.15)}
 .hero-logo:hover{opacity:1}
 .hero-slogan{font-size:.88rem;font-weight:600;color:rgba(240,245,255,.95);margin-bottom:10px;line-height:1.4}
 .hero-desc{font-size:.88rem;line-height:1.6;color:rgba(240,245,255,.8)}
 .hero-text-block{background:rgba(10,20,40,.55);border-radius:8px;padding:10px 14px;margin-top:6px;backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px)}
 
 .hero-media{display:grid;grid-template-columns:1fr 1.3fr 1fr;gap:12px}
-.media-card{background:rgba(0,0,0,.25);border:1px solid rgba(91,155,213,.1);border-radius:10px;padding:14px;display:flex;flex-direction:column;gap:6px;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.media-card{background:rgba(12,22,55,.55);border:1px solid rgba(59,130,246,.12);border-radius:10px;padding:14px;display:flex;flex-direction:column;gap:6px;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
 .media-badge{font-size:.75rem;color:rgba(240,245,255,.95);font-weight:600}
 .media-label{font-size:.72rem;color:rgba(240,245,255,.7);line-height:1.25}
 .media-dur{font-size:.68rem;color:rgba(240,245,255,.5);margin-top:auto}
@@ -210,7 +210,7 @@ html,body{color:var(--text);transition:color .3s}
 
 .section-wrap{padding:20px 0}
 .section-content{display:flex;flex-direction:column;gap:14px}
-.fizika-hero{background:rgba(0,0,0,.2);border:1px solid;border-radius:12px;padding:20px 22px;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.fizika-hero{background:rgba(12,22,55,.5);border:1px solid;border-radius:12px;padding:20px 22px;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
 .fizika-meta{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:6px}
 .fizika-star{font-size:1rem}
 .fizika-badge{font-weight:700;font-size:.88rem;letter-spacing:.5px;color:rgba(240,245,255,.95)}
@@ -221,17 +221,17 @@ html,body{color:var(--text);transition:color .3s}
 .fizika-link{font-size:.82rem;text-decoration:none;font-weight:500;transition:opacity .2s}
 .fizika-link:hover{opacity:.75}
 .sub-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
-.sub-card{display:flex;flex-direction:column;align-items:center;justify-content:center;padding:22px 14px;min-height:95px;background:rgba(0,0,0,.25);border:1px solid;border-radius:12px;text-decoration:none;color:rgba(240,245,255,.92);text-align:center;line-height:1.25;font-weight:500;transition:all .3s;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
-.sub-card:hover{transform:translateY(-3px);box-shadow:0 0 25px rgba(37,99,235,.08)}
+.sub-card{display:flex;flex-direction:column;align-items:center;justify-content:center;padding:22px 14px;min-height:95px;background:rgba(12,22,55,.55);border:1px solid;border-radius:12px;text-decoration:none;color:rgba(235,245,255,.95);text-align:center;line-height:1.25;font-weight:500;transition:all .3s;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.sub-card:hover{transform:translateY(-3px);box-shadow:0 0 25px rgba(59,130,246,.12)}
 .sub-number{font-size:.95rem}.sub-status{font-size:.72rem;color:rgba(240,245,255,.6);margin-top:4px}
 
 .bottom-triad{display:grid;grid-template-columns:1.15fr 1fr 1fr;gap:16px;padding:18px 0;align-items:start}
-.triad-heading{font-family:'Cormorant Garamond',Georgia,serif;font-size:1rem;font-weight:600;color:rgba(240,245,255,.95);margin-bottom:12px;letter-spacing:.04em;display:inline-block;padding:5px 14px;background:rgba(20,40,80,.85);border-radius:6px;backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px)}
+.triad-heading{font-family:'Cormorant Garamond',Georgia,serif;font-size:1rem;font-weight:600;color:rgba(235,245,255,.95);margin-bottom:12px;letter-spacing:.04em;display:inline-block;padding:5px 14px;background:rgba(25,45,95,.92);border-radius:6px;backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px)}
 .concept-cards{display:flex;flex-direction:column;gap:6px}
-.concept-item{background:rgba(0,0,0,.2);border:1px solid rgba(91,155,213,.1);border-left:3px solid;border-radius:6px;padding:10px 14px;display:flex;align-items:center;gap:10px;flex-wrap:wrap;backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px)}
+.concept-item{background:rgba(12,22,55,.5);border:1px solid rgba(59,130,246,.12);border-left:3px solid;border-radius:6px;padding:10px 14px;display:flex;align-items:center;gap:10px;flex-wrap:wrap;backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px)}
 .concept-title{font-size:.82rem;font-weight:500;flex:1;min-width:0;color:rgba(240,245,255,.9)}
 .concept-meta{font-size:.7rem;color:rgba(240,245,255,.5);white-space:nowrap}
-.concept-link{font-size:.75rem;color:#93C5FD;text-decoration:none;white-space:nowrap}
+.concept-link{font-size:.75rem;color:#60A5FA;text-decoration:none;white-space:nowrap}
 .news-list{display:flex;flex-direction:column;gap:4px}
 .news-item{display:flex;gap:10px;padding:8px 0;border-bottom:1px solid rgba(91,155,213,.08);text-decoration:none}
 .news-date{font-size:.72rem;color:rgba(240,245,255,.5);white-space:nowrap;min-width:64px}
@@ -239,7 +239,7 @@ html,body{color:var(--text);transition:color .3s}
 .news-item:hover .news-title{color:#93C5FD}
 .news-empty{font-size:.82rem;color:rgba(240,245,255,.5);font-style:italic}
 .media-blocks{display:flex;flex-direction:column;gap:10px}
-.media-item{display:flex;align-items:center;gap:8px;padding:10px 12px;background:rgba(0,0,0,.2);border:1px solid rgba(91,155,213,.1);border-radius:8px;text-decoration:none;font-size:.82rem;transition:all .2s;backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px)}
+.media-item{display:flex;align-items:center;gap:8px;padding:10px 12px;background:rgba(12,22,55,.5);border:1px solid rgba(59,130,246,.12);border-radius:8px;text-decoration:none;font-size:.82rem;transition:all .2s;backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px)}
 .media-item:hover{transform:translateY(-2px)}
 .media-icon{font-size:1rem}
 .media-title{color:var(--text);flex:1;line-height:1.3}
