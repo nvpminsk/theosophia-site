@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ru-ru" data-theme="dark">
+<html lang="ru-ru" data-theme="light">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -321,8 +321,8 @@ a:hover{color:var(--accent-gold-hover)}
     themeIcon.textContent=next==='light'?'🌙':'☀️';
   }
 
-  let saved='dark';
-  try{saved=localStorage.getItem(STORAGE_KEY)||'dark'}catch(_){}
+  let saved='light';
+  try{saved=localStorage.getItem(STORAGE_KEY)||'light'}catch(_){}
   applyTheme(saved);
 
   toggleBtn.addEventListener('click',function(){
