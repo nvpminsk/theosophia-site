@@ -317,10 +317,10 @@ header.article-category,
  &lt;div class="banner-col"&gt;
  &lt;h3&gt;🚀 Задачи на будущее&lt;/h3&gt;
  &lt;ul&gt;
+ &lt;li&gt;Новый чат 09-10-04 — наполнение разделов (Философия, Наука, Политика и др.)&lt;/li&gt;
  &lt;li&gt;Кастомный шаблон для Физики Кармы&lt;/li&gt;
  &lt;li&gt;Страница /radio/ с плеером&lt;/li&gt;
  &lt;li&gt;Internet Archive: обойти 503 Slow Down&lt;/li&gt;
- &lt;li&gt;Наполнение контентом (маркировка «=» → copy_to_site.py)&lt;/li&gt;
  &lt;li&gt;Привязка домена theosophia.ru&lt;/li&gt;
  &lt;/ul&gt;
  &lt;/div&gt;
@@ -330,7 +330,7 @@ header.article-category,
 &lt;!-- 07. Грабли и ошибки --&gt;
 &lt;div class="block-card"&gt;
  &lt;div class="card-title"&gt;
- &lt;span class="name"&gt;⚠️ 07. Грабли и ошибки&lt;/span&gt;
+ &lt;span class="name"&gt;⚠️ 07. Грабли, планы, что учесть&lt;/span&gt;
  &lt;span class="badge work"&gt;В РАБОТЕ&lt;/span&gt;
  &lt;/div&gt;
  &lt;div class="scroll-area"&gt;
@@ -364,8 +364,13 @@ header.article-category,
  &lt;span class="what"&gt;📌 Шрифт Literata: экспериментальный шрифт не подошёл. Вернули Merriweather. Оптимальный размер: 0.95rem&lt;/span&gt;
  &lt;div class="chat-ref"&gt;📁 чат 07-10-02 «Работа с сайтом»&lt;/div&gt;
  &lt;/div&gt;
+ &lt;div class="entry"&gt;
+ &lt;span class="date"&gt;17.12.2026 • &lt;/span&gt;
+ &lt;span class="what"&gt;📌 Планы: следующий чат 09-10-04 — наполнение остальных разделов. Учесть: брать из структурированных папок Obsidian, использовать subpage/single шаблоны, маркировка «=», следить за граблями&lt;/span&gt;
+ &lt;div class="chat-ref"&gt;📁 чат 09-10-04 (планируется)&lt;/div&gt;
  &lt;/div&gt;
- &lt;div class="next"&gt;Следить за новыми ошибками при наполнении разделов&lt;/div&gt;
+ &lt;/div&gt;
+ &lt;div class="next"&gt;Следить за новыми ошибками при наполнении разделов. Перед стартом — проверить структуру Obsidian&lt;/div&gt;
 &lt;/div&gt;
 &lt;!-- 02. Информация и структура --&gt;
 &lt;div class="block-card"&gt;
