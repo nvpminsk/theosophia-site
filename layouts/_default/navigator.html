@@ -72,9 +72,14 @@
       <p class="hall-desc">{{ .desc }}</p>
 
       <div class="hall-subs">
+        {{ $first := index .subs 0 }}
+        {{ if reflect.IsMap $first }}
         {{ range .subs }}
         <span class="sub-chip">{{ .t }}</span>
         {{ if .d }}<span class="deep-chips">{{ range .d }}<span class="deep-chip">{{ . }}</span>{{ end }}</span>{{ end }}
+        {{ end }}
+        {{ else }}
+        {{ range .subs }}<span class="sub-chip">{{ . }}</span>{{ end }}
         {{ end }}
       </div>
 
