@@ -126,7 +126,7 @@
   --accent-base:#D4A574;
 }
 html[data-theme="light"]{
-  --bg:#F5F2EB; --panel:#FBF9F4; --panel2:#F1ECE0;
+  --bg:#F5F2EB; --panel:#FBF9F4; --panel2:#F1ECE0; --chip-bg:#5C3A1E; --chip-text:#FFF8F0;
   --text:#2B2620; --muted:#6B6357; --line:rgba(80,60,20,.13);
   --accent-base:#8A6A3B;
 }
@@ -160,7 +160,7 @@ html,body{background:var(--bg);color:var(--text);font-family:'Inter',system-ui,s
 .hall-count{font-size:.62rem;color:var(--accent);border:1px solid var(--accent);border-radius:20px;padding:1px 6px;opacity:.85}
 .hall-desc{color:var(--muted);font-size:.755rem;line-height:1.5;margin-bottom:5px}
 .hall-subs{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:5px}
-.sub-chip{font-size:.78rem;color:var(--text);background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:4px 9px;opacity:1;font-weight:500;transition:border-color .2s,color .2s;cursor:default}
+.sub-chip{font-size:.78rem;color:#FFF8F0;background:#5C3A1E;border:1px solid rgba(255,255,255,.08);border-radius:6px;padding:5px 11px;opacity:1;font-weight:500;transition:background .2s,color .2s;cursor:default}
 .sub-chip:hover{border-color:var(--accent);color:var(--accent)}
 .deep-chips{display:inline;white-space:normal}
 .hall-deep{display:flex;flex-wrap:wrap;gap:3px 8px;margin-bottom:11px;padding-top:4px;border-top:1px solid var(--line)}
@@ -219,6 +219,7 @@ html,body{background:var(--bg);color:var(--text);font-family:'Inter',system-ui,s
 </script>
 </body>
 </html>
+
 
 
 
