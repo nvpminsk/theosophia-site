@@ -329,10 +329,10 @@ header.article-category,
   <div class="banner-col">
     <h3>🚀 Задачи на будущее</h3>
     <ul>
+      <li>Новый чат 09-10-04 — наполнение разделов (Философия, Наука, Политика и др.)</li>
       <li>Кастомный шаблон для Физики Кармы</li>
       <li>Страница /radio/ с плеером</li>
       <li>Internet Archive: обойти 503 Slow Down</li>
-      <li>Наполнение контентом (маркировка «=» → copy_to_site.py)</li>
       <li>Привязка домена theosophia.ru</li>
     </ul>
   </div>
@@ -344,7 +344,7 @@ header.article-category,
 <!-- 07. Грабли и ошибки -->
 <div class="block-card">
   <div class="card-title">
-    <span class="name">⚠️ 07. Грабли и ошибки</span>
+    <span class="name">⚠️ 07. Грабли, планы, что учесть</span>
     <span class="badge work">В РАБОТЕ</span>
   </div>
   <div class="scroll-area">
@@ -378,8 +378,13 @@ header.article-category,
       <span class="what">📌 Шрифт Literata: экспериментальный шрифт не подошёл. Вернули Merriweather. Оптимальный размер: 0.95rem</span>
       <div class="chat-ref">📁 чат 07-10-02 «Работа с сайтом»</div>
     </div>
+    <div class="entry">
+      <span class="date">17.12.2026 • </span>
+      <span class="what">📌 Планы: следующий чат 09-10-04 — наполнение остальных разделов. Учесть: брать из структурированных папок Obsidian, использовать subpage/single шаблоны, маркировка «=», следить за граблями</span>
+      <div class="chat-ref">📁 чат 09-10-04 (планируется)</div>
+    </div>
   </div>
-  <div class="next">Следить за новыми ошибками при наполнении разделов</div>
+  <div class="next">Следить за новыми ошибками при наполнении разделов. Перед стартом — проверить структуру Obsidian</div>
 </div>
 
 <!-- 02. Информация и структура -->
