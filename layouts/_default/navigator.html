@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="ru" data-theme="light">
 <head>
 <meta charset="utf-8">
@@ -27,7 +27,8 @@
     {{ $sections := slice
       (dict "slug" "filosofiya" "title" "Духовность, философия, религия" "color" "#8B5CF6" "emoji" "📖"
         "desc" "Живая Теософия как пространство синтеза: от древних архетипов и гнозиса к динамической недвойственности."
-        "subs" (slice "Древние мифы" "Восток" "Христианский гнозис" "Теософия и эзотерика" "Западная философия" "Сравнительный анализ" "Художественный стиль"))
+        "subs" (slice "Древние мифы" "Восток" "Христианский гнозис" "Теософия и эзотерика" "Западная философия" "Сравнительный анализ" "Художественный стиль" "Разные темы")
+        "subs2" (dict "Восток" (slice "Буддизм" "Адвайта" "Шиваизм" "Веды") "Гнозис" (slice "Основы" "Символы" "Церковь" "Мистерии") "Запад" (slice "Оккам" "Спиноза" "Хайдеггер" "Бодрийяр")))
       (dict "slug" "obrazovanie" "title" "Образование и современные технологии" "color" "#EA580C" "emoji" "🎓"
         "desc" "Как учиться и учить в эпоху нейросетей. Методики, Клуб КЛИО, кризис образования и будущее."
         "subs" (slice "Клуб КЛИО" "ИИ и технологии" "Кризис образования" "Будущее и реформы"))
@@ -66,6 +67,14 @@
       <div class="hall-subs">
         {{ range .subs }}<span class="sub-chip">{{ . }}</span>{{ end }}
       </div>
+      {{ if .subs2 }}
+      <div class="hall-deep">
+        {{ range $group, $items := .subs2 }}
+        <span class="deep-group">{{ $group }}:</span>
+        {{ range $items }}<span class="deep-chip">{{ . }}</span>{{ end }}
+        {{ end }}
+      </div>
+      {{ end }}
 
       <div class="hall-featured">
         {{ if gt $count 0 }}
@@ -142,10 +151,14 @@ html,body{background:var(--bg);color:var(--text);font-family:'Inter',system-ui,s
 .hall-title a:hover{color:var(--accent)}
 .hall-badge{font-size:.55rem;text-transform:uppercase;letter-spacing:.8px;color:var(--muted);border:1px solid var(--line);border-radius:20px;padding:2px 6px;white-space:nowrap}
 .hall-count{font-size:.62rem;color:var(--accent);border:1px solid var(--accent);border-radius:20px;padding:1px 6px;opacity:.85}
-.hall-desc{color:var(--muted);font-size:.755rem;line-height:1.5;margin-bottom:11px}
-.hall-subs{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:11px}
+.hall-desc{color:var(--muted);font-size:.755rem;line-height:1.5;margin-bottom:5px}
+.hall-subs{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:5px}
 .sub-chip{font-size:.68rem;color:var(--text);background:var(--panel2);border:1px solid var(--line);border-radius:5px;padding:3px 7px;opacity:.92;transition:border-color .2s,color .2s;cursor:default}
 .sub-chip:hover{border-color:var(--accent);color:var(--accent)}
+.hall-deep{display:flex;flex-wrap:wrap;gap:3px 8px;margin-bottom:11px;padding-top:4px;border-top:1px solid var(--line)}
+.deep-group{font-size:.63rem;color:var(--accent);font-weight:500;white-space:nowrap}
+.deep-chip{font-size:.6rem;color:var(--muted);border:1px solid var(--line);border-radius:3px;padding:1px 5px;cursor:default;transition:color .2s}
+.deep-chip:hover{color:var(--accent)}
 .hall-featured{display:flex;flex-direction:column;gap:3px;margin-bottom:10px;margin-top:auto}
 .feat-link{color:var(--muted);font-size:.72rem;text-decoration:none;line-height:1.3;transition:color .2s}
 .feat-link:hover{color:var(--accent)}
@@ -198,3 +211,4 @@ html,body{background:var(--bg);color:var(--text);font-family:'Inter',system-ui,s
 </script>
 </body>
 </html>
+
