@@ -27,8 +27,15 @@
     {{ $sections := slice
       (dict "slug" "filosofiya" "title" "Духовность, философия, религия" "color" "#8B5CF6" "emoji" "📖"
         "desc" "Живая Теософия как пространство синтеза: от древних архетипов и гнозиса к динамической недвойственности."
-        "subs" (slice "Древние мифы" "Восточная философия" "Христианский гнозис" "Теософия и эзотерика" "Западная философия" "Сравнительный анализ" "Художественный стиль" "Разные темы")
-        "subs2" (slice "Буддизм" "Адвайта" "Шиваизм" "Веды" "Основы" "Символы" "Церковь" "Мистерии" "Оккам" "Спиноза" "Хайдеггер" "Бодрийяр"))
+        "subs" (slice
+          (dict "t" "Древние мифы")
+          (dict "t" "Восточная философия" "d" (slice "Буддизм" "Адвайта" "Шиваизм" "Веды"))
+          (dict "t" "Христианский гнозис" "d" (slice "Основы" "Символы" "Церковь" "Мистерии"))
+          (dict "t" "Теософия и эзотерика")
+          (dict "t" "Западная философия" "d" (slice "Оккам" "Спиноза" "Хайдеггер" "Бодрийяр"))
+          (dict "t" "Сравнительный анализ")
+          (dict "t" "Художественный стиль")
+          (dict "t" "Разные темы")))
       (dict "slug" "obrazovanie" "title" "Образование и современные технологии" "color" "#EA580C" "emoji" "🎓"
         "desc" "Как учиться и учить в эпоху нейросетей. Методики, Клуб КЛИО, кризис образования и будущее."
         "subs" (slice "Клуб КЛИО" "ИИ и технологии" "Кризис образования" "Будущее и реформы"))
@@ -65,13 +72,11 @@
       <p class="hall-desc">{{ .desc }}</p>
 
       <div class="hall-subs">
-        {{ range .subs }}<span class="sub-chip">{{ . }}</span>{{ end }}
+        {{ range .subs }}
+        <span class="sub-chip">{{ .t }}</span>
+        {{ if .d }}<span class="deep-chips">{{ range .d }}<span class="deep-chip">{{ . }}</span>{{ end }}</span>{{ end }}
+        {{ end }}
       </div>
-      {{ if .subs2 }}
-      <div class="hall-deep">
-        {{ range .subs2 }}<span class="deep-chip">{{ . }}</span>{{ end }}
-      </div>
-      {{ end }}
 
       <div class="hall-featured">
         {{ if gt $count 0 }}
@@ -152,6 +157,7 @@ html,body{background:var(--bg);color:var(--text);font-family:'Inter',system-ui,s
 .hall-subs{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:5px}
 .sub-chip{font-size:.68rem;color:var(--text);background:var(--panel2);border:1px solid var(--line);border-radius:5px;padding:3px 7px;opacity:.92;transition:border-color .2s,color .2s;cursor:default}
 .sub-chip:hover{border-color:var(--accent);color:var(--accent)}
+.deep-chips{display:flex;flex-wrap:wrap;gap:3px 6px;margin:3px 0 6px 0;width:100%}
 .hall-deep{display:flex;flex-wrap:wrap;gap:3px 8px;margin-bottom:11px;padding-top:4px;border-top:1px solid var(--line)}
 .deep-group{font-size:.63rem;color:var(--accent);font-weight:500;white-space:nowrap}
 .deep-chip{font-size:.6rem;color:var(--muted);border:1px solid var(--line);border-radius:3px;padding:1px 5px;cursor:default;transition:color .2s}
@@ -208,4 +214,6 @@ html,body{background:var(--bg);color:var(--text);font-family:'Inter',system-ui,s
 </script>
 </body>
 </html>
+
+
 
