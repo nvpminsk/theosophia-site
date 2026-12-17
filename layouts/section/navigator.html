@@ -1,0 +1,245 @@
+﻿<!DOCTYPE html>
+<html lang="ru" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Оглавление | ГЕЛИОС</title>
+<meta name="description" content="Карта знаний портала ГЕЛИОС: разделы, подразделы и ключевые материалы">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+<div class="nav-page">
+  <header class="nav-header">
+    <div class="nav-top">
+      <a href="/theosophia-site/" class="back-link">← Обложка</a>
+      <div class="nav-tools">
+        <input type="search" class="nav-search" placeholder="Поиск по материалам...">
+        <button class="theme-toggle" id="themeToggle" title="Сменить тему">🌙</button>
+      </div>
+    </div>
+    <h1 class="nav-title">Оглавление</h1>
+    <p class="nav-sub">Восемь залов портала — от философии к прикладному знанию</p>
+  </header>
+
+  <main class="nav-grid">
+    {{ $sections := slice
+      (dict "slug" "filosofiya" "title" "Духовность, философия, религия" "color" "#8B5CF6" "emoji" "📖"
+        "desc" "Живая Теософия как пространство синтеза: от древних архетипов и гнозиса к динамической недвойственности."
+        "subs" (slice
+          (dict "t" "Древние мифы")
+          (dict "t" "Восточная философия" "d" (slice "Буддизм" "Адвайта" "Шиваизм" "Веды"))
+          (dict "t" "Христианский гнозис" "d" (slice "Основы" "Символы" "Церковь" "Мистерии"))
+          (dict "t" "Теософия и эзотерика")
+          (dict "t" "Западная философия" "d" (slice "Оккам" "Спиноза" "Хайдеггер" "Бодрийяр"))
+          (dict "t" "Сравнительный анализ")
+          (dict "t" "Художественный стиль")
+          (dict "t" "Разные темы")))
+      (dict "slug" "obrazovanie" "title" "Образование и современные технологии" "color" "#EA580C" "emoji" "🎓"
+        "desc" "Как учиться и учить в эпоху нейросетей. Методики, Клуб КЛИО, кризис образования и будущее."
+        "subs" (slice
+          (dict "t" "Клуб КЛИО" "d" (slice "Эйнштейн"))
+          (dict "t" "ИИ и технологии" "d" (slice "Методичка" "Памятка"))
+          (dict "t" "Кризис образования" "d" (slice "Гаджеты" "Молодёжь"))
+          (dict "t" "Будущее и реформы" "d" (slice "Soft skills" "Китай"))))
+      (dict "slug" "nauka" "title" "Наука" "color" "#2563EB" "emoji" "🔬"
+        "desc" "Естественные и точные науки: от биологии до лингвистики."
+        "subs" (slice "Научные конференции" "Математика и синергетика" "Физика и космология" "Биология" "Химия" "Геология" "Экология и ноосфера" "Лингвистика" "Технологии и ИИ" "Эксперименты"))
+      (dict "slug" "fizika-karmy" "title" "Физика Кармы" "color" "#C9A227" "emoji" "⭐"
+        "desc" "Центральная концепция автора: описание кармических закономерностей языком физики, биологии и лингвистики."
+        "subs" (slice "Физика и космология" "Практика" "Биология" "Восток" "Психология" "Социум" "Педагогика" "Технологии"))
+      (dict "slug" "ideologiya-politika-ekonomika" "title" "Идеология, политика, экономика" "color" "#059669" "emoji" "⚖️"
+        "desc" "Идеология как движущая сила, политика как механизм, экономика как база. ERSD-анализ."
+        "subs" (slice "Входящее" "Диалог с авторами" "Регионы: Россия и Беларусь" "Концептуальные работы" "Художественный формат" "ERSD-методология"))
+      (dict "slug" "muzyka-teoriya-estetika-filosofiya" "title" "Музыка: теория, эстетика, философия" "color" "#CA8A04" "emoji" "🎵"
+        "desc" "Философские концепции музыки, эстетика звука, теория гармонии и сакральное измерение музыкального искусства."
+        "subs" (slice
+          (dict "t" "Философия музыки" "d" (slice "Музыка сфер" "ERSD"))
+          (dict "t" "Мантрология и звук")
+          (dict "t" "Западная классика" "d" (slice "Шуман" "Брамс"))
+          (dict "t" "Восточная сакральная музыка")
+          (dict "t" "Практика и импровизации")))
+      (dict "slug" "drevnie-tsivilizatsii" "title" "Древние цивилизации" "color" "#B45309" "emoji" "🏛"
+        "desc" "История как механизм: технологии древних, сакральные центры, наследие Атлантиды."
+        "subs" (slice
+          (dict "t" "Философия древней истории" "url" "/theosophia-site/posts/drevnie-tsivilizatsii/01-filosofiia-istorii/")
+          (dict "t" "Истоки. Веды. Теософия. Хронология" "url" "/theosophia-site/posts/drevnie-tsivilizatsii/02-istoki/" "d" (slice "Веды" "Теософия" "Хронология"))
+          (dict "t" "Древние расы и архетипы" "url" "/theosophia-site/posts/drevnie-tsivilizatsii/03-nasledniki-atlantidy/" "d" (slice "Египет" "Шумеры"))
+          (dict "t" "Сакральные центры. Тибет. Кайлас. Китай" "url" "/theosophia-site/posts/drevnie-tsivilizatsii/04-sakralnye-tsentry/" "d" (slice "Кайлас" "Великая Стена"))
+          (dict "t" "Разные регионы и личности" "url" "/theosophia-site/posts/drevnie-tsivilizatsii/06-raznye-regiony/")
+          (dict "t" "Механизмы и утерянные технологии" "url" "/theosophia-site/posts/drevnie-tsivilizatsii/07-mekhanizmy/")))
+      (dict "slug" "chelovek-psikhologiya" "title" "Человек. Психология" "color" "#DB2777" "emoji" "🧠"
+        "desc" "От духовной психологии к практикам: шесть узлов целостного человека на семеричной лестнице."
+        "subs" (slice "Духовная психология" "Психология ума" "Психология эмоций" "Психология тела" "Отношения с другими" "Практики"))
+    }}
+
+    {{ range $sections }}
+    {{ $sec := $.Site.GetPage (printf "/posts/%s" .slug) }}
+    {{ $count := 0 }}
+    {{ if $sec }}{{ $count = len $sec.RegularPages }}{{ end }}
+    <article class="hall" data-slug="{{ .slug }}" style="--accent:{{ .color }};">
+      <header class="hall-head">
+        <span class="hall-emoji">{{ .emoji }}</span>
+        <h2 class="hall-title"><a href="/theosophia-site/posts/{{ .slug }}/">{{ .title }}</a></h2>
+        {{ if eq $count 0 }}<span class="hall-badge">Наполняется</span>{{ else }}<span class="hall-count">{{ $count }}</span>{{ end }}
+      </header>
+      <p class="hall-desc">{{ .desc }}</p>
+
+      <div class="hall-subs">
+        {{ $first := index .subs 0 }}
+        {{ if reflect.IsMap $first }}
+        {{ range .subs }}
+        {{ if .url }}<a href="{{ .url }}" class="sub-chip">{{ .t }}</a>{{ else }}<span class="sub-chip">{{ .t }}</span>{{ end }}
+        {{ if .d }}<span class="deep-chips">{{ range .d }}<span class="deep-chip">{{ . }}</span>{{ end }}</span>{{ end }}
+        {{ end }}
+        {{ else }}
+        {{ range .subs }}<span class="sub-chip">{{ . }}</span>{{ end }}
+        {{ end }}
+      </div>
+
+      <div class="hall-featured">
+        {{ if gt $count 0 }}
+          {{ range first 3 $sec.RegularPages }}
+          <a href="{{ .RelPermalink }}" class="feat-link">📄 {{ .Title | truncate 58 }}</a>
+          {{ end }}
+        {{ else }}
+          <span class="feat-placeholder">Опорная статья 1</span>
+          <span class="feat-placeholder">Опорная статья 2</span>
+          <span class="feat-placeholder">Опорная статья 3</span>
+        {{ end }}
+      </div>
+
+      <a href="/theosophia-site/posts/{{ .slug }}/" class="hall-more">Весь раздел →</a>
+    </article>
+    {{ end }}
+  </main>
+
+  <section class="nav-bottom">
+    <h2 class="bottom-title">Последние материалы</h2>
+    <div class="latest-list">
+      {{ range first 6 (where .Site.RegularPages "Section" "posts") }}
+      <a href="{{ .RelPermalink }}" class="latest-item">
+        <span class="latest-title">{{ .Title | truncate 70 }}</span>
+        <span class="latest-date">{{ .Date.Format "02.01.2006" }}</span>
+      </a>
+      {{ else }}
+      <p class="latest-empty">Материалы появятся после публикации</p>
+      {{ end }}
+    </div>
+  </section>
+
+  <footer class="nav-footer">
+    <span>© 2026 ГЕЛИОС — Авторский проект Николая Панчишина</span>
+  </footer>
+</div>
+
+<style>
+:root{
+  --bg:#111524; --panel:#161B2E; --panel2:#1B2138;
+  --text:#E5E7EB; --muted:#8B93A7; --line:rgba(255,255,255,.07);
+  --accent-base:#D4A574;
+}
+html[data-theme="light"]{
+  --bg:#F5F2EB; --panel:#FBF9F4; --panel2:#F1ECE0;
+  --text:#2B2620; --muted:#6B6357; --line:rgba(80,60,20,.13);
+  --accent-base:#8A6A3B;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{background:var(--bg);color:var(--text);font-family:'Inter',system-ui,sans-serif;-webkit-font-smoothing:antialiased;transition:background .3s,color .3s}
+.nav-page{max-width:1280px;margin:0 auto;padding:22px 20px 32px}
+
+.nav-header{margin-bottom:20px}
+.nav-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px;gap:12px;flex-wrap:wrap}
+.back-link{color:var(--muted);text-decoration:none;font-size:.82rem;letter-spacing:.5px;transition:color .2s}
+.back-link:hover{color:var(--accent-base)}
+.nav-tools{display:flex;align-items:center;gap:8px}
+.nav-search{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:8px 13px;color:var(--text);font-size:.82rem;width:220px;font-family:inherit;outline:none;transition:border-color .2s}
+.nav-search::placeholder{color:var(--muted)}
+.nav-search:focus{border-color:var(--accent-base)}
+.theme-toggle{background:var(--panel);border:1px solid var(--line);border-radius:8px;width:36px;height:36px;cursor:pointer;font-size:.95rem;line-height:1;transition:border-color .2s}
+.theme-toggle:hover{border-color:var(--accent-base)}
+
+.nav-title{font-family:'Cormorant Garamond',Georgia,serif;font-size:2.3rem;font-weight:700;letter-spacing:.05em;color:var(--accent-base);margin-bottom:2px}
+.nav-sub{color:var(--muted);font-size:.85rem;letter-spacing:.4px}
+
+.nav-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-bottom:26px}
+.hall{background:var(--panel);border:1px solid var(--line);border-top:2px solid var(--accent);border-radius:10px;padding:15px 15px 13px;display:flex;flex-direction:column;transition:border-color .25s,transform .25s,box-shadow .25s}
+.hall:hover{transform:translateY(-2px);box-shadow:0 8px 26px rgba(0,0,0,.13)}
+.hall-head{display:flex;align-items:center;gap:7px;margin-bottom:6px;flex-wrap:wrap}
+.hall-emoji{font-size:1.15rem;line-height:1}
+.hall-title{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.4rem;font-weight:700;line-height:1.2;flex:1;min-width:0}
+.hall-title a{color:var(--text);text-decoration:none;transition:color .2s}
+.hall-title a:hover{color:var(--accent)}
+.hall-badge{font-size:.55rem;text-transform:uppercase;letter-spacing:.8px;color:var(--muted);border:1px solid var(--line);border-radius:20px;padding:2px 6px;white-space:nowrap}
+.hall-count{font-size:.62rem;color:var(--accent);border:1px solid var(--accent);border-radius:20px;padding:1px 6px;opacity:.85}
+.hall-desc{color:var(--muted);font-size:.755rem;line-height:1.5;margin-bottom:5px}
+.hall-subs{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:5px}
+.sub-chip{font-size:.78rem;color:#3D2A1A;background:#F0E8DA;border:1px solid rgba(80,60,40,.1);border-radius:6px;padding:5px 11px;opacity:1;font-weight:500;transition:background .2s,color .2s;text-decoration:none;display:inline-block}
+a.sub-chip{cursor:pointer}
+a.sub-chip:hover{background:#E5D8C4;border-color:var(--accent);color:var(--accent)}
+.deep-chips{display:inline;white-space:normal}
+.hall-deep{display:flex;flex-wrap:wrap;gap:3px 8px;margin-bottom:11px;padding-top:4px;border-top:1px solid var(--line)}
+.deep-group{font-size:.63rem;color:var(--accent);font-weight:500;white-space:nowrap}
+.deep-chip{font-size:.6rem;color:var(--muted);border:1px solid var(--line);border-radius:3px;padding:1px 5px;cursor:default;transition:color .2s}
+.deep-chip:hover{color:var(--accent)}
+.hall-featured{display:flex;flex-direction:column;gap:3px;margin-bottom:10px;margin-top:auto}
+.feat-link{color:var(--muted);font-size:.72rem;text-decoration:none;line-height:1.3;transition:color .2s}
+.feat-link:hover{color:var(--accent)}
+.feat-placeholder{color:var(--muted);font-size:.68rem;font-style:italic;opacity:.4;border-bottom:1px dashed var(--line);padding:2px 0}
+.hall-more{color:var(--accent);font-size:.74rem;text-decoration:none;font-weight:500;letter-spacing:.3px;transition:opacity .2s;margin-top:2px}
+.hall-more:hover{opacity:.7}
+
+.nav-bottom{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px;margin-bottom:18px}
+.bottom-title{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.2rem;font-weight:600;color:var(--accent-base);margin-bottom:10px}
+.latest-list{display:grid;grid-template-columns:repeat(2,1fr);gap:6px 20px}
+.latest-item{display:flex;justify-content:space-between;gap:12px;text-decoration:none;padding:5px 0;border-bottom:1px solid var(--line)}
+.latest-title{color:var(--text);font-size:.78rem;line-height:1.3}
+.latest-item:hover .latest-title{color:var(--accent-base)}
+.latest-date{color:var(--muted);font-size:.68rem;white-space:nowrap}
+.latest-empty{color:var(--muted);font-size:.8rem;font-style:italic}
+
+.nav-footer{text-align:center;color:var(--muted);font-size:.7rem;padding-top:12px;border-top:1px solid var(--line)}
+
+/* Планшет: 2 колонки */
+@media(max-width:1080px){.nav-grid{grid-template-columns:repeat(2,1fr)}}
+/* Телефон: 1 колонка, Наука первой */
+@media(max-width:700px){
+.nav-page{padding:18px 13px 26px}
+.nav-grid{grid-template-columns:1fr;gap:10px}
+.hall{order:3}
+.hall[data-slug="nauka"]{order:1}
+.hall[data-slug="filosofiya"]{order:2}
+.nav-title{font-size:1.9rem}
+.nav-search{width:140px}
+.latest-list{grid-template-columns:1fr}
+.nav-top{gap:8px}
+}
+</style>
+
+<script>
+(function(){
+  var root = document.documentElement;
+  var btn = document.getElementById('themeToggle');
+  var saved = localStorage.getItem('gelios-theme');
+  var theme = saved || 'light';
+  root.dataset.theme = theme;
+  btn.textContent = theme === 'light' ? '🌙' : '☀️';
+  btn.addEventListener('click', function(){
+    var next = root.dataset.theme === 'light' ? 'dark' : 'light';
+    root.dataset.theme = next;
+    btn.textContent = next === 'light' ? '🌙' : '☀️';
+    localStorage.setItem('gelios-theme', next);
+  });
+})();
+</script>
+</body>
+</html>
+
+
+
+
+
+
+
+

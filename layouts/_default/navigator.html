@@ -63,12 +63,12 @@
       (dict "slug" "drevnie-tsivilizatsii" "title" "Древние цивилизации" "color" "#B45309" "emoji" "🏛"
         "desc" "История как механизм: технологии древних, сакральные центры, наследие Атлантиды."
         "subs" (slice
-          (dict "t" "Философия древней истории")
-          (dict "t" "Истоки" "d" (slice "Веды" "Теософия" "Хронология"))
-          (dict "t" "Древние расы и архетипы" "d" (slice "Египет" "Шумеры"))
-          (dict "t" "Сакральные центры" "d" (slice "Кайлас" "Великая Стена"))
-          (dict "t" "Регионы и личности")
-          (dict "t" "Механизмы и технологии")))
+          (dict "t" "Философия древней истории" "url" "/theosophia-site/posts/drevnie-tsivilizatsii/01-filosofiia-istorii/")
+          (dict "t" "Истоки. Веды. Теософия. Хронология" "url" "/theosophia-site/posts/drevnie-tsivilizatsii/02-istoki/" "d" (slice "Веды" "Теософия" "Хронология"))
+          (dict "t" "Древние расы и архетипы" "url" "/theosophia-site/posts/drevnie-tsivilizatsii/03-nasledniki-atlantidy/" "d" (slice "Египет" "Шумеры"))
+          (dict "t" "Сакральные центры. Тибет. Кайлас. Китай" "url" "/theosophia-site/posts/drevnie-tsivilizatsii/04-sakralnye-tsentry/" "d" (slice "Кайлас" "Великая Стена"))
+          (dict "t" "Разные регионы и личности" "url" "/theosophia-site/posts/drevnie-tsivilizatsii/06-raznye-regiony/")
+          (dict "t" "Механизмы и утерянные технологии" "url" "/theosophia-site/posts/drevnie-tsivilizatsii/07-mekhanizmy/")))
       (dict "slug" "chelovek-psikhologiya" "title" "Человек. Психология" "color" "#DB2777" "emoji" "🧠"
         "desc" "От духовной психологии к практикам: шесть узлов целостного человека на семеричной лестнице."
         "subs" (slice "Духовная психология" "Психология ума" "Психология эмоций" "Психология тела" "Отношения с другими" "Практики"))
@@ -90,7 +90,7 @@
         {{ $first := index .subs 0 }}
         {{ if reflect.IsMap $first }}
         {{ range .subs }}
-        <span class="sub-chip">{{ .t }}</span>
+        {{ if .url }}<a href="{{ .url }}" class="sub-chip">{{ .t }}</a>{{ else }}<span class="sub-chip">{{ .t }}</span>{{ end }}
         {{ if .d }}<span class="deep-chips">{{ range .d }}<span class="deep-chip">{{ . }}</span>{{ end }}</span>{{ end }}
         {{ end }}
         {{ else }}
@@ -175,8 +175,9 @@ html,body{background:var(--bg);color:var(--text);font-family:'Inter',system-ui,s
 .hall-count{font-size:.62rem;color:var(--accent);border:1px solid var(--accent);border-radius:20px;padding:1px 6px;opacity:.85}
 .hall-desc{color:var(--muted);font-size:.755rem;line-height:1.5;margin-bottom:5px}
 .hall-subs{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:5px}
-.sub-chip{font-size:.78rem;color:#3D2A1A;background:#F0E8DA;border:1px solid rgba(80,60,40,.1);border-radius:6px;padding:5px 11px;opacity:1;font-weight:500;transition:background .2s,color .2s;cursor:default}
-.sub-chip:hover{border-color:var(--accent);color:var(--accent)}
+.sub-chip{font-size:.78rem;color:#3D2A1A;background:#F0E8DA;border:1px solid rgba(80,60,40,.1);border-radius:6px;padding:5px 11px;opacity:1;font-weight:500;transition:background .2s,color .2s;text-decoration:none;display:inline-block}
+a.sub-chip{cursor:pointer}
+a.sub-chip:hover{background:#E5D8C4;border-color:var(--accent);color:var(--accent)}
 .deep-chips{display:inline;white-space:normal}
 .hall-deep{display:flex;flex-wrap:wrap;gap:3px 8px;margin-bottom:11px;padding-top:4px;border-top:1px solid var(--line)}
 .deep-group{font-size:.63rem;color:var(--accent);font-weight:500;white-space:nowrap}
