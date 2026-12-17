@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="ru-ru" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{ .Title }} | {{ with .Parent }}{{ .Title }} | {{ end }}ГЕЛИОС</title>
+<meta name="description" content="{{ with .Description }}{{ . }}{{ else }}{{ .Summary | plainify | truncate 200 }}{{ end }}">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --font-serif: 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --accent-base: {{ with .Parent }}{{ .Params.accent | default "#B45309" }}{{ else }}#B45309{{ end }};
+  --accent-gold: #D49A3D;
+  --accent-gold-hover: #E5B85A;
+  --radius-card: 14px;
+  --radius-sm: 8px;
+  --transition: 0.22s ease;
+}
+
+html[data-theme="dark"] {
+  --bg: #0D0A08;
+  --bg-elevated: #15100C;
+  --panel: rgba(24, 17, 11, 0.72);
+  --panel-hover: rgba(36, 25, 16, 0.88);
+  --panel-subtle: rgba(255, 250, 240, 0.05);
+  --text: rgba(255, 250, 240, 0.95);
+  --text-muted: rgba(255, 244, 224, 0.68);
+  --border: rgba(212, 154, 61, 0.22);
+  --border-strong: rgba(212, 154, 61, 0.55);
+  --topbar-bg: rgba(16, 11, 7, 0.86);
+  --topbar-text: rgba(255, 250, 240, 0.94);
+  --sidebar-bg: rgba(16, 11, 7, 0.82);
+  --shadow: 0 12px 32px rgba(0, 0, 0, 0.42);
+}
+
+html[data-theme="light"] {
+  --bg: #F6F1E7;
+  --bg-elevated: #EFE8D8;
+  --panel: rgba(255, 252, 246, 0.82);
+  --panel-hover: rgba(255, 255, 255, 0.96);
+  --panel-subtle: rgba(26, 15, 8, 0.05);
+  --text: #1A0F08;
+  --text-muted: rgba(26, 15, 8, 0.72);
+  --border: rgba(180, 83, 9, 0.24);
+  --border-strong: var(--accent-base);
+  --topbar-bg: rgba(246, 241, 231, 0.9);
+  --topbar-text: #1A0F08;
+  --sidebar-bg: rgba(246, 241, 231, 0.88);
+  --shadow: 0 10px 26px rgba(26, 15, 8, 0.08);
+}
+
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--font-sans);background-color:var(--bg);background-image:url(/theosophia-site/images/bg-article-civilizatsii.jpg);background-size:cover;background-attachment:fixed;background-position:center;color:var(--text);line-height:1.7;transition:background-color var(--transition),color var(--transition)}
+a{color:var(--accent-gold);text-decoration:none;transition:color var(--transition)}
+a:hover{color:var(--accent-gold-hover)}
+
+/* ===== ТОП-БАР ===== */
+.topbar{position:sticky;top:0;z-index:50;width:100%;background:var(--topbar-bg);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--border)}
+.topbar-inner{max-width:1440px;margin:0 auto;padding:10px 24px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.topbar-left{display:flex;align-items:center;gap:10px;min-width:0;overflow:hidden}
+.topbar-left a{color:var(--topbar-text);font-size:.85rem;font-weight:600;white-space:nowrap}
+.topbar-left a:hover{color:var(--accent-base)}
+.topbar-left span{font-size:.82rem;color:var(--text-muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.topbar-sep{color:var(--border);font-size:.75rem}
+.topbar-actions{display:flex;align-items:center;gap:10px;flex-shrink:0}
+.theme-toggle{width:34px;height:34px;border-radius:var(--radius-sm);border:1px solid var(--border);background:var(--panel-subtle);color:var(--topbar-text);cursor:pointer;display:grid;place-items:center;font-size:.9rem}
+
+/* ===== ОСНОВНОЙ МАКЕТ ===== */
+.page-layout{max-width:1440px;margin:0 auto;padding:24px;display:grid;grid-template-columns:260px 1fr;gap:28px;align-items:start}
+
+/* ===== ЛЕВАЯ КОЛОНКА (SIDEBAR) ===== */
+.sidebar{position:sticky;top:80px;display:flex;flex-direction:column;gap:14px;background:var(--sidebar-bg);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid var(--border);border-radius:var(--radius-card);padding:18px;max-height:calc(100vh - 100px);overflow-y:auto}
+.sidebar::-webkit-scrollbar{width:4px}
+.sidebar::-webkit-scrollbar-thumb{background:var(--border);border-radius:4px}
+
+.sidebar-block{margin-bottom:4px}
+.sidebar-block-title{font-size:.7rem;font-weight:600;text-transform:uppercase;letter-spacing:.06em;color:var(--accent-gold);margin-bottom:8px;padding-bottom:4px;border-bottom:1px solid var(--border)}
+
+/* Навигация */
+.nav-back{display:flex;flex-direction:column;gap:6px}
+.nav-back a{font-size:.84rem;color:var(--text);font-weight:500;padding:4px 0;display:flex;align-items:center;gap:6px}
+.nav-back a:hover{color:var(--accent-gold)}
+.nav-back .nav-section{font-size:.78rem;color:var(--text-muted);padding-left:18px}
+
+/* Метаданные */
+.meta-list{display:flex;flex-direction:column;gap:6px}
+.meta-item{font-size:.8rem;color:var(--text-muted);display:flex;justify-content:space-between;gap:8px}
+.meta-label{color:var(--text-muted)}.meta-value{color:var(--text);font-weight:500;text-align:right}
+
+/* Содержание (TOC) */
+.toc-list{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:4px}
+.toc-list li{font-size:.78rem;line-height:1.35}
+.toc-list a{color:var(--text-muted);padding:2px 0;display:block;transition:color .2s}
+.toc-list a:hover{color:var(--accent-gold)}
+.toc-list .toc-h2{padding-left:0}
+.toc-list .toc-h3{padding-left:12px;font-size:.74rem}
+
+/* Теги */
+.tag-list{display:flex;flex-wrap:wrap;gap:5px}
+.tag{font-size:.72rem;padding:2px 7px;border-radius:4px;background:var(--panel-subtle);color:var(--text-muted);border:1px solid var(--border)}
+
+/* Форматы */
+.format-list{display:flex;flex-wrap:wrap;gap:6px}
+.format-badge{font-size:.76rem;padding:3px 8px;border-radius:999px;background:var(--panel-subtle);color:var(--text-muted);border:1px solid var(--border)}
+
+/* ===== ОСНОВНАЯ ЧАСТЬ (СТАТЬЯ) ===== */
+.article-main{background:var(--panel);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid var(--border);border-radius:var(--radius-card);padding:32px 40px;min-height:60vh}
+
+.article-header{margin-bottom:28px;padding-bottom:20px;border-bottom:1px solid var(--border)}
+.article-breadcrumbs{font-size:.78rem;color:var(--text-muted);margin-bottom:10px;display:flex;flex-wrap:wrap;gap:5px}
+.article-breadcrumbs a{color:var(--text-muted)}
+.article-breadcrumbs a:hover{color:var(--accent-gold)}
+.article-header h1{margin:0 0 12px;font-family:var(--font-serif);font-size:clamp(1.6rem,2.8vw,2.4rem);font-weight:600;line-height:1.2;color:var(--text)}
+.article-header .meta-row{display:flex;flex-wrap:wrap;gap:16px;font-size:.82rem;color:var(--text-muted)}
+.article-header .meta-row span{display:flex;align-items:center;gap:5px}
+
+.article-body{font-size:1rem;line-height:1.8;color:var(--text)}
+.article-body h2{margin:32px 0 14px;font-family:var(--font-serif);font-size:1.6rem;font-weight:600;color:var(--text);padding-bottom:8px;border-bottom:1px solid var(--border)}
+.article-body h3{margin:24px 0 10px;font-family:var(--font-serif);font-size:1.25rem;font-weight:600;color:var(--text)}
+.article-body p{margin:0 0 14px}
+.article-body a{color:var(--accent-gold);text-decoration:underline;text-underline-offset:2px}
+.article-body a:hover{color:var(--accent-gold-hover)}
+.article-body blockquote{margin:16px 0;padding:12px 16px;border-left:3px solid var(--accent-base);background:var(--panel-subtle);border-radius:0 var(--radius-sm) var(--radius-sm) 0;font-style:italic;color:var(--text-muted)}
+.article-body img{max-width:100%;border-radius:var(--radius-sm);margin:16px 0}
+.article-body pre{background:var(--bg-elevated);border:1px solid var(--border);border-radius:var(--radius-sm);padding:14px;overflow-x:auto;font-size:.88rem}
+.article-body code{font-size:.88rem;background:var(--panel-subtle);padding:2px 5px;border-radius:3px}
+.article-body pre code{background:none;padding:0}
+.article-body ul,.article-body ol{padding-left:20px;margin:0 0 14px}
+.article-body li{margin-bottom:4px}
+.article-body hr{margin:24px 0;border:none;border-top:1px solid var(--border)}
+.article-body table{width:100%;border-collapse:collapse;margin:16px 0}
+.article-body th,.article-body td{padding:8px 12px;border:1px solid var(--border);text-align:left}
+.article-body th{background:var(--panel-subtle);font-weight:600}
+
+/* ===== НАВИГАЦИЯ ВНИЗУ СТАТЬИ ===== */
+.article-footer-nav{margin-top:32px;padding-top:20px;border-top:1px solid var(--border);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.article-footer-nav a{font-size:.88rem;font-weight:500;display:flex;align-items:center;gap:6px}
+.article-footer-nav .prev-link{color:var(--text-muted)}
+.article-footer-nav .next-link{color:var(--accent-gold)}
+
+/* ===== FOOTER ===== */
+.site-footer{border-top:1px solid var(--border);margin-top:24px;padding:24px 0;font-size:.82rem;color:var(--text-muted)}
+.footer-inner{max-width:1440px;margin:0 auto;padding:0 24px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px}
+.footer-links{display:flex;flex-wrap:wrap;gap:16px}
+.footer-links a{color:var(--text-muted)}
+
+@media(max-width:960px){
+  .page-layout{grid-template-columns:1fr;padding:16px}
+  .sidebar{position:static;max-height:none;display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:14px;margin-bottom:16px}
+  .sidebar .sidebar-block{margin-bottom:0}
+  .article-main{padding:20px}
+}
+@media(max-width:600px){
+  .sidebar{grid-template-columns:1fr}
+  .article-main{padding:14px}
+  .article-header h1{font-size:1.35rem}
+}
+</style>
+</head>
+<body>
+
+<!-- ===== ТОП-БАР ===== -->
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="topbar-left">
+      <a href="{{ with .Parent.Parent }}{{ .RelPermalink }}{{ end }}">← {{ with .Parent.Parent }}{{ .Title }}{{ end }}</a>
+      <span class="topbar-sep">/</span>
+      <span>{{ .Title }}</span>
+    </div>
+    <div class="topbar-actions">
+      <button id="themeToggle" class="theme-toggle" type="button" aria-label="Переключить тему">
+        <span id="themeIcon">☀️</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ===== ОСНОВНОЙ МАКЕТ ===== -->
+<div class="page-layout">
+
+  <!-- ===== ЛЕВАЯ КОЛОНКА ===== -->
+  <aside class="sidebar" id="sidebar">
+
+    <!-- Навигация -->
+    <div class="sidebar-block">
+      <div class="sidebar-block-title">🔙 Навигация</div>
+      <div class="nav-back">
+        <a href="{{ with .Parent }}{{ .RelPermalink }}{{ end }}">↑ {{ with .Parent }}{{ .Title }}{{ end }}</a>
+        <a href="{{ with .Parent.Parent }}{{ .RelPermalink }}{{ end }}" class="nav-section">{{ with .Parent.Parent }}{{ .Title }}{{ end }}</a>
+      </div>
+    </div>
+
+    <!-- Метаданные -->
+    <div class="sidebar-block">
+      <div class="sidebar-block-title">📄 О статье</div>
+      <div class="meta-list">
+        {{ with .Parent.Parent }}
+        <div class="meta-item"><span class="meta-label">Раздел</span><span class="meta-value">{{ .Title }}</span></div>
+        {{ end }}
+        {{ with .Parent }}
+        <div class="meta-item"><span class="meta-label">Подраздел</span><span class="meta-value">{{ .Title }}</span></div>
+        {{ end }}
+        <div class="meta-item"><span class="meta-label">Дата</span><span class="meta-value">{{ .Date.Format "02.01.2006" }}</span></div>
+        <div class="meta-item"><span class="meta-label">Чтение</span><span class="meta-value">{{ .ReadingTime }} мин</span></div>
+      </div>
+    </div>
+
+    <!-- Содержание (TOC) -->
+    {{ if .WordCount | gt 300 }}
+    <div class="sidebar-block" id="tocBlock">
+      <div class="sidebar-block-title">📋 Содержание</div>
+      <nav id="toc"></nav>
+    </div>
+    {{ end }}
+
+    <!-- Связанные статьи -->
+    {{ with .Parent }}
+    {{ $current := $.RelPermalink }}
+    {{ $related := where .RegularPages "RelPermalink" "ne" $current }}
+    {{ if $related }}
+    <div class="sidebar-block">
+      <div class="sidebar-block-title">🔗 В этом подразделе</div>
+      <div class="nav-back">
+        {{ range first 3 $related }}
+        <a href="{{ .RelPermalink }}">📄 {{ .Title }}</a>
+        {{ end }}
+      </div>
+    </div>
+    {{ end }}
+    {{ end }}
+
+    <!-- Теги -->
+    {{ with .Params.tags }}
+    <div class="sidebar-block">
+      <div class="sidebar-block-title">🏷 Теги</div>
+      <div class="tag-list">
+        {{ range . }}
+        <span class="tag">{{ . }}</span>
+        {{ end }}
+      </div>
+    </div>
+    {{ end }}
+
+    <!-- Форматы -->
+    <div class="sidebar-block">
+      <div class="sidebar-block-title">🔊 Форматы</div>
+      <div class="format-list">
+        <span class="format-badge">📄 текст</span>
+        {{ if .Params.audio }}<span class="format-badge">🎧 аудио</span>{{ end }}
+        {{ if .Params.video }}<span class="format-badge">🎬 видео</span>{{ end }}
+      </div>
+    </div>
+
+  </aside>
+
+  <!-- ===== ОСНОВНАЯ ЧАСТЬ ===== -->
+  <main class="article-main">
+
+    <header class="article-header">
+      <div class="article-breadcrumbs">
+        <a href="/theosophia-site/">Главная</a>
+        <span>/</span>
+        <a href="/theosophia-site/navigator/">Оглавление</a>
+        <span>/</span>
+        <a href="{{ with .Parent.Parent }}{{ .RelPermalink }}{{ end }}">{{ with .Parent.Parent }}{{ .Title }}{{ end }}</a>
+        <span>/</span>
+        <a href="{{ with .Parent }}{{ .RelPermalink }}{{ end }}">{{ with .Parent }}{{ .Title }}{{ end }}</a>
+        <span>/</span>
+        <span style="color:var(--text)">{{ .Title }}</span>
+      </div>
+      <h1>{{ .Title }}</h1>
+      <div class="meta-row">
+        <span>📅 {{ .Date.Format "2 января 2006" }}</span>
+        <span>⏱ {{ .ReadingTime }} мин чтения</span>
+        <span>📄 {{ .WordCount }} слов</span>
+      </div>
+    </header>
+
+    <div class="article-body">
+      {{ .Content }}
+    </div>
+
+    <!-- Навигация по соседним статьям -->
+    <nav class="article-footer-nav">
+      {{ with .PrevInSection }}
+      <a href="{{ .RelPermalink }}" class="prev-link">← {{ .Title }}</a>
+      {{ else }}
+      <span></span>
+      {{ end }}
+      {{ with .NextInSection }}
+      <a href="{{ .RelPermalink }}" class="next-link">{{ .Title }} →</a>
+      {{ else }}
+      <span></span>
+      {{ end }}
+    </nav>
+
+  </main>
+</div>
+
+<!-- ===== FOOTER ===== -->
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>ГЕЛИОС · Портал интегрального знания Николая Панчишина</div>
+    <div class="footer-links">
+      <a href="/theosophia-site/">Главная</a>
+      <a href="/theosophia-site/navigator/">Навигатор</a>
+      <a href="https://t.me/" target="_blank" rel="noopener noreferrer">Telegram</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  const STORAGE_KEY='helios_theme';
+  const htmlEl=document.documentElement;
+  const toggleBtn=document.getElementById('themeToggle');
+  const themeIcon=document.getElementById('themeIcon');
+
+  function applyTheme(theme){
+    const next=theme==='light'?'light':'dark';
+    htmlEl.setAttribute('data-theme',next);
+    try{localStorage.setItem(STORAGE_KEY,next)}catch(_){}
+    themeIcon.textContent=next==='light'?'🌙':'☀️';
+  }
+
+  let saved='dark';
+  try{saved=localStorage.getItem(STORAGE_KEY)||'dark'}catch(_){}
+  applyTheme(saved);
+
+  toggleBtn.addEventListener('click',function(){
+    const cur=htmlEl.getAttribute('data-theme');
+    applyTheme(cur==='dark'?'light':'dark');
+  });
+
+  // TOC из заголовков h2/h3
+  const body = document.querySelector('.article-body');
+  const toc = document.getElementById('toc');
+  if(body && toc){
+    const headings = body.querySelectorAll('h2,h3');
+    if(headings.length > 1){
+      const ul = document.createElement('ul');
+      ul.className = 'toc-list';
+      headings.forEach(function(h){
+        if(!h.id){
+          h.id = h.textContent.toLowerCase().replace(/[^a-zа-яё0-9]+/g,'-').replace(/(^-|-$)/g,'');
+        }
+        const li = document.createElement('li');
+        li.className = h.tagName === 'H3' ? 'toc-h3' : 'toc-h2';
+        const a = document.createElement('a');
+        a.href = '#' + h.id;
+        a.textContent = h.textContent;
+        li.appendChild(a);
+        ul.appendChild(li);
+      });
+      toc.appendChild(ul);
+    } else {
+      document.getElementById('tocBlock').style.display = 'none';
+    }
+  } else if(toc) {
+    document.getElementById('tocBlock').style.display = 'none';
+  }
+})();
+</script>
+</body>
+</html>
