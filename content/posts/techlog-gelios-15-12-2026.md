@@ -300,8 +300,57 @@ header.article-category,
     <div class="meta">
       <span>📅 17.12.2026</span>
       <span>⏱ Обновлено: 17 декабря 2026, 16:19</span>
+      <span>📊 Прогресс: 44%</span>
     </div>
     <div class="user">Журнал этапов и процесса работы над проектом ГЕЛИОС • Николай Панчишин</div>
+  </div>
+</div>
+
+<!---------------------- ДИАГРАММА ПРОГРЕССА ---------------------->
+<div style="margin: 16px 0 22px; display: flex; align-items: center; gap: 40px; flex-wrap: wrap; background: #f9fafb; border: 3px solid #d1d5db; border-radius: 14px; padding: 20px 28px;">
+  <svg width="280" height="280" viewBox="0 0 280 280">
+    <defs>
+      <!-- Цвета секторов -->
+      <linearGradient id="grad1" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#7C3AED"/><stop offset="100%" stop-color="#A78BFA"/></linearGradient>
+      <linearGradient id="grad2" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#2563EB"/><stop offset="100%" stop-color="#60A5FA"/></linearGradient>
+      <linearGradient id="grad3" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#059669"/><stop offset="100%" stop-color="#34D399"/></linearGradient>
+      <linearGradient id="grad4" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#D97706"/><stop offset="100%" stop-color="#FBBF24"/></linearGradient>
+      <linearGradient id="grad5" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#DC2626"/><stop offset="100%" stop-color="#F87171"/></linearGradient>
+      <linearGradient id="grad6" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#7C3AED"/><stop offset="100%" stop-color="#C084FC"/></linearGradient>
+    </defs>
+    <!-- Фон кольца -->
+    <circle cx="140" cy="140" r="110" fill="none" stroke="#e5e7eb" stroke-width="40"/>
+    
+    <!-- Сектор 1: Аудио 15% — фиолетовый -->
+    <line x1="140" y1="140" x2="140" y2="30" stroke="url(#grad1)" stroke-width="40" stroke-dasharray="9.42 53.38" stroke-dashoffset="0" transform="rotate(-90 140 140)"/>
+    <!-- Сектор 2: Видео 35% — синий -->
+    <line x1="140" y1="140" x2="140" y2="30" stroke="url(#grad2)" stroke-width="40" stroke-dasharray="21.98 41.02" stroke-dashoffset="0" transform="rotate(-30 140 140)"/>
+    <!-- Сектор 3: Информация 30% — зелёный -->
+    <line x1="140" y1="140" x2="140" y2="30" stroke="url(#grad3)" stroke-width="40" stroke-dasharray="18.85 44.15" stroke-dashoffset="0" transform="rotate(30 140 140)"/>
+    <!-- Сектор 4: Радио 5% — жёлтый -->
+    <line x1="140" y1="140" x2="140" y2="30" stroke="url(#grad4)" stroke-width="40" stroke-dasharray="3.14 59.86" stroke-dashoffset="0" transform="rotate(90 140 140)"/>
+    <!-- Сектор 5: Сайт 85% — красный -->
+    <line x1="140" y1="140" x2="140" y2="30" stroke="url(#grad5)" stroke-width="40" stroke-dasharray="53.38 9.62" stroke-dashoffset="0" transform="rotate(150 140 140)"/>
+    <!-- Сектор 6: Управление 95% — пурпурный -->
+    <line x1="140" y1="140" x2="140" y2="30" stroke="url(#grad6)" stroke-width="40" stroke-dasharray="59.66 3.34" stroke-dashoffset="0" transform="rotate(210 140 140)"/>
+    
+    <!-- Центральный текст -->
+    <circle cx="140" cy="140" r="70" fill="white" opacity="0.95"/>
+    <text x="140" y="135" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" font-weight="800" fill="#111">44%</text>
+    <text x="140" y="160" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#6b7280">общий прогресс</text>
+  </svg>
+  
+  <!-- Легенда -->
+  <div style="flex:1; min-width:200px;">
+    <div style="display:grid; grid-template-columns:1fr 1fr; gap:8px 20px; font-size:1rem;">
+      <div><span style="display:inline-block; width:14px; height:14px; border-radius:3px; background:#7C3AED; margin-right:8px;"></span>🎧 Аудио <strong>15%</strong></div>
+      <div><span style="display:inline-block; width:14px; height:14px; border-radius:3px; background:#059669; margin-right:8px;"></span>📄 Информация <strong>30%</strong></div>
+      <div><span style="display:inline-block; width:14px; height:14px; border-radius:3px; background:#2563EB; margin-right:8px;"></span>🎬 Видео <strong>35%</strong></div>
+      <div><span style="display:inline-block; width:14px; height:14px; border-radius:3px; background:#D97706; margin-right:8px;"></span>📻 Радио <strong>5%</strong></div>
+      <div><span style="display:inline-block; width:14px; height:14px; border-radius:3px; background:#DC2626; margin-right:8px;"></span>🌐 Сайт <strong>85%</strong></div>
+      <div><span style="display:inline-block; width:14px; height:14px; border-radius:3px; background:#7C3AED; margin-right:8px;"></span>⚙️ Управление <strong>95%</strong></div>
+    </div>
+    <div style="margin-top:12px; font-size:0.85rem; color:#6b7280;">⏱ Данные на 17.12.2026 • каждый сектор = ⅙ проекта</div>
   </div>
 </div>
 
@@ -310,8 +359,9 @@ header.article-category,
   <div class="banner-col">
     <h3>✅ Сделано за день</h3>
     <ul>
-      <li>🔥 Созданы шаблоны subpage.html и single.html — подразделы и статьи</li>
-      <li>🔥 23 статьи залиты в раздел «Древние цивилизации» (6 подразделов)</li>
+      <li>🔥 Создана круговая диаграмма прогресса — 6 направлений, общий прогресс 44%</li>
+      <li>Созданы шаблоны subpage.html и single.html — подразделы и статьи</li>
+      <li>23 статьи залиты в раздел «Древние цивилизации» (6 подразделов)</li>
       <li>Созданы файлы помощи для нейросетей (Справка, Дизайн, Рецепт)</li>
       <li>Реорганизована структура 04_ФОРМАТЫ на сайте на первом месте</li>
       <li>Собрана таблица ошибок (7 граблей с решениями)</li>
