@@ -308,8 +308,8 @@ header.article-category,
   <div>
     <h1>ГЕЛИОС. Этапы и процесс работы</h1>
     <div class="meta">
-      <span>📅 17.12.2026</span>
-      <span>⏱ Обновлено: 17 декабря 2026, 16:19</span>
+      <span>📅 18.12.2026</span>
+      <span>⏱ Обновлено: 18 декабря 2026, 14:00</span>
       <span>📊 Прогресс: 44% 🔥</span>
     </div>
     <div class="user">Журнал этапов и процесса работы над проектом ГЕЛИОС • Николай Панчишин</div>
@@ -319,27 +319,17 @@ header.article-category,
 <!---------------------- ДИАГРАММА ПРОГРЕССА (PROGRESS BAR) ---------------------->
 
 <div class="chart-wrap" style="margin:16px 0 22px;text-align:center;">
-
 <div style="display:inline-block;text-align:left;width:100%;max-width:700px;">
-
 <div style="margin-bottom:16px;font-size:1.4rem;font-weight:800;color:#111;text-align:center;">📊 Общий прогресс проекта: <span style="color:#7C3AED;">44%</span></div>
-
-<div style="margin-bottom:10px;"><span style="display:inline-block;width:14px;height:14px;border-radius:3px;background:#7C3AED;margin-right:8px;"></span>🎧 Аудио <strong>15%</strong><div style="margin-top:4px;height:18px;background:#e5e7eb;border-radius:9px;overflow:hidden;"><div style="height:100%;width:15%;background:#7C3AED;border-radius:9px;"></div></div></div>
-
-<div style="margin-bottom:10px;"><span style="display:inline-block;width:14px;height:14px;border-radius:3px;background:#2563EB;margin-right:8px;"></span>🎬 Видео <strong>35%</strong><div style="margin-top:4px;height:18px;background:#e5e7eb;border-radius:9px;overflow:hidden;"><div style="height:100%;width:35%;background:#2563EB;border-radius:9px;"></div></div></div>
-
-<div style="margin-bottom:10px;"><span style="display:inline-block;width:14px;height:14px;border-radius:3px;background:#059669;margin-right:8px;"></span>📄 Информация <strong>30%</strong><div style="margin-top:4px;height:18px;background:#e5e7eb;border-radius:9px;overflow:hidden;"><div style="height:100%;width:30%;background:#059669;border-radius:9px;"></div></div></div>
-
-<div style="margin-bottom:10px;"><span style="display:inline-block;width:14px;height:14px;border-radius:3px;background:#D97706;margin-right:8px;"></span>📻 Радио <strong>5%</strong><div style="margin-top:4px;height:18px;background:#e5e7eb;border-radius:9px;overflow:hidden;"><div style="height:100%;width:5%;background:#D97706;border-radius:9px;"></div></div></div>
-
+<div style="margin-bottom:10px;"><span style="display:inline-block;width:14px;height:14px;border-radius:3px;background:#7C3AED;margin-right:8px;"></span>⚙️ Управление проектом <strong>95%</strong><div style="margin-top:4px;height:18px;background:#e5e7eb;border-radius:9px;overflow:hidden;"><div style="height:100%;width:95%;background:#7C3AED;border-radius:9px;"></div></div></div>
 <div style="margin-bottom:10px;"><span style="display:inline-block;width:14px;height:14px;border-radius:3px;background:#DC2626;margin-right:8px;"></span>🌐 Сайт <strong>85%</strong><div style="margin-top:4px;height:18px;background:#e5e7eb;border-radius:9px;overflow:hidden;"><div style="height:100%;width:85%;background:#DC2626;border-radius:9px;"></div></div></div>
-
-<div style="margin-bottom:10px;"><span style="display:inline-block;width:14px;height:14px;border-radius:3px;background:#7C3AED;margin-right:8px;"></span>⚙️ Управление <strong>95%</strong><div style="margin-top:4px;height:18px;background:#e5e7eb;border-radius:9px;overflow:hidden;"><div style="height:100%;width:95%;background:#7C3AED;border-radius:9px;"></div></div></div>
-
-<div style="margin-top:12px;font-size:0.85rem;color:#6b7280;text-align:center;">⏱ 17.12.2026 • данные обновляются при изменении процентов</div>
-
+<div style="margin-bottom:10px;"><span style="display:inline-block;width:14px;height:14px;border-radius:3px;background:#059669;margin-right:8px;"></span>📄 Информация и структура <strong>30%</strong><div style="margin-top:4px;height:18px;background:#e5e7eb;border-radius:9px;overflow:hidden;"><div style="height:100%;width:30%;background:#059669;border-radius:9px;"></div></div></div>
+<div style="margin-bottom:10px;"><span style="display:inline-block;width:14px;height:14px;border-radius:3px;background:#7C3AED;margin-right:8px;"></span>🎧 Аудио <strong>15%</strong><div style="margin-top:4px;height:18px;background:#e5e7eb;border-radius:9px;overflow:hidden;"><div style="height:100%;width:15%;background:#7C3AED;border-radius:9px;"></div></div></div>
+<div style="margin-bottom:10px;"><span style="display:inline-block;width:14px;height:14px;border-radius:3px;background:#D97706;margin-right:8px;"></span>📻 Радио <strong>5%</strong><div style="margin-top:4px;height:18px;background:#e5e7eb;border-radius:9px;overflow:hidden;"><div style="height:100%;width:5%;background:#D97706;border-radius:9px;"></div></div></div>
+<div style="margin-bottom:10px;"><span style="display:inline-block;width:14px;height:14px;border-radius:3px;background:#2563EB;margin-right:8px;"></span>🎬 Видео <strong>35%</strong><div style="margin-top:4px;height:18px;background:#e5e7eb;border-radius:9px;overflow:hidden;"><div style="height:100%;width:35%;background:#2563EB;border-radius:9px;"></div></div></div>
+<div style="margin-bottom:10px;"><span style="display:inline-block;width:14px;height:14px;border-radius:3px;background:#f3f4f6;border:2px solid #d1d5db;margin-right:8px;"></span>📊 PDF и PowerPoint <strong style="color:#9ca3af;">0%</strong><div style="margin-top:4px;height:18px;background:#e5e7eb;border-radius:9px;overflow:hidden;"><div style="height:100%;width:0%;background:#d1d5db;border-radius:9px;"></div></div></div>
+<div style="margin-top:12px;font-size:0.85rem;color:#6b7280;text-align:center;">⏱ 18.12.2026 • данные обновляются при изменении процентов</div>
 </div>
-
 </div>
 
 <!---------------------- БАННЕР ---------------------->
@@ -347,12 +337,9 @@ header.article-category,
   <div class="banner-col">
     <h3>✅ Сделано за день</h3>
     <ul>
-      <li>🔥 Создана круговая диаграмма прогресса — 6 направлений, общий прогресс 44%</li>
-      <li>Созданы шаблоны subpage.html и single.html — подразделы и статьи</li>
-      <li>23 статьи залиты в раздел «Древние цивилизации» (6 подразделов)</li>
-      <li>Созданы файлы помощи для нейросетей (Справка, Дизайн, Рецепт)</li>
-      <li>Реорганизована структура 04_ФОРМАТЫ на сайте на первом месте</li>
-      <li>Собрана таблица ошибок (7 граблей с решениями)</li>
+      <li>🔥 Перестроена страница TechLog: новый порядок блоков, пояснения целей, дата 18.12</li>
+      <li>Создан кастомный layout techlog.html — полный обход темы Stack</li>
+      <li>Прогресс-бары: Управление 95%, Сайт 85%, Информация 30%, Аудио 15%, Радио 5%, Видео 35%, PDF 0%</li>
     </ul>
   </div>
   <div class="banner-col">
@@ -379,291 +366,148 @@ header.article-category,
 <!---------------------- СЕТКА 3×2 ---------------------->
 <div class="grid6">
 
-<!-- 07. Грабли и ошибки -->
+<!-- 01. Управление проектом -->
 <div class="block-card">
   <div class="card-title">
-    <span class="name">⚠️ 07. Грабли, планы, что учесть</span>
+    <span class="name">⚙️ 01. Управление проектом</span>
+    <span class="badge work">В РАБОТЕ</span>
+  </div>
+  <div class="scroll-area">
+    <div class="entry">
+      <span class="date">18.12.2026 • </span>
+      <span class="what">Создан кастомный layout techlog.html — полный обход темы Stack. Страница на всю ширину</span>
+      <div class="chat-ref">📁 чат 00 «Общий обзор»</div>
+    </div>
+    <div class="entry">
+      <span class="date">18.12.2026 • </span>
+      <span class="what">Добавлена круговая диаграмма прогресса (6 направлений, 44%). Порядок блоков перестроен</span>
+      <div class="chat-ref">📁 чат 00 «Общий обзор»</div>
+    </div>
+  </div>
+  <div class="next">Обновлять TechLog при новых чатах</div>
+</div>
+
+<!-- 02. Сайт -->
+<div class="block-card">
+  <div class="card-title">
+    <span class="name">🌐 02. Сайт</span>
     <span class="badge work">В РАБОТЕ</span>
   </div>
   <div class="scroll-area">
     <div class="entry">
       <span class="date">17.12.2026 • </span>
-      <span class="what">📌 Двойной frontmatter: при копировании из Obsidian старый frontmatter оставался в теле файла → выводился как текст статьи. Исправлено: скриптом почистили 15 файлов</span>
+      <span class="what">🔥 Созданы шаблоны subpage.html и single.html. 23 статьи в «Древние цивилизации»</span>
       <div class="chat-ref">📁 чат 07-10-02 «Работа с сайтом»</div>
     </div>
     <div class="entry">
-      <span class="date">17.12.2026 • </span>
-      <span class="what">📌 Отсутствие layout: подразделы без layout="subpage" рендерились в старом шаблоне. Исправлено: добавили во все _index.md</span>
+      <span class="date">16.12.2026 • </span>
+      <span class="what">Созданы разделы: Психология, Музыка, Образование. Редизайн Науки</span>
       <div class="chat-ref">📁 чат 07-10-02 «Работа с сайтом»</div>
     </div>
     <div class="entry">
-      <span class="date">17.12.2026 • </span>
-      <span class="what">📌 Тёмный hero: оверлей 78-92% перекрывал фон, hero-box непрозрачный. Исправлено: уменьшено до 45-55%, hero-box до 0.30</span>
+      <span class="date">15.12.2026 • </span>
+      <span class="what">8 разделов с кастомными шаблонами, обложка, навигатор, CI/CD</span>
       <div class="chat-ref">📁 чат 07-10-02 «Работа с сайтом»</div>
-    </div>
-    <div class="entry">
-      <span class="date">17.12.2026 • </span>
-      <span class="what">📌 Inline-стили: style="color:..." переопределял CSS-классы. Решение: управление только через CSS-переменные</span>
-      <div class="chat-ref">📁 чат 07-10-02 «Работа с сайтом»</div>
-    </div>
-    <div class="entry">
-      <span class="date">17.12.2026 • </span>
-      <span class="what">📌 Слепое копирование: скрипт скопировал 700+ файлов из Obsidian, включая служебные. Исправлено: откатили, скрипт удалили</span>
-      <div class="chat-ref">📁 чат 07-10-02 «Работа с сайтом»</div>
-    </div>
-    <div class="entry">
-      <span class="date">17.12.2026 • </span>
-      <span class="what">📌 Шрифт Literata: экспериментальный шрифт не подошёл. Вернули Merriweather. Оптимальный размер: 0.95rem</span>
-      <div class="chat-ref">📁 чат 07-10-02 «Работа с сайтом»</div>
-    </div>
-    <div class="entry">
-      <span class="date">17.12.2026 • </span>
-      <span class="what">📌 Планы: следующий чат 09-10-04 — наполнение остальных разделов. Учесть: брать из структурированных папок Obsidian, использовать subpage/single шаблоны, маркировка «=», следить за граблями</span>
-      <div class="chat-ref">📁 чат 09-10-04 (планируется)</div>
     </div>
   </div>
-  <div class="next">Следить за новыми ошибками при наполнении разделов. Перед стартом — проверить структуру Obsidian</div>
+  <div class="next">Физика Кармы. Наполнение. Радио. Домен theosophia.ru</div>
 </div>
 
-<!-- 02. Информация и структура -->
+<!-- 03. Информация и структура -->
 <div class="block-card">
   <div class="card-title">
-    <span class="name">📄 02. Информация и структура</span>
-    <span class="badge done">ГОТОВО</span>
+    <span class="name">📄 03. Информация и структура</span>
+    <span class="badge work">В РАБОТЕ</span>
   </div>
   <div class="scroll-area">
     <div class="entry">
       <span class="date">14.12.2026 • </span>
-      <span class="what">Очищены дублирующие файлы, папки приведены к единой структуре</span>
+      <span class="what">Фабрика смыслов: метаданные, метки (=, !, #), сквозная нумерация</span>
       <div class="chat-ref">📁 чат 03-02-01 «Информация (структурирование)»</div>
     </div>
     <div class="entry">
       <span class="date">14.12.2026 • </span>
-      <span class="what">Разработана Фабрика смыслов: метаданные, метки (=, !, #), сквозная нумерация</span>
-      <div class="chat-ref">📁 чат 03-02-01 «Информация (структурирование)»</div>
-    </div>
-    <div class="entry">
-      <span class="date">14.12.2026 • </span>
-      <span class="what">Проведена чистка папки z_Доп. форматы: синхронизация с Obsidian, удаление дублей</span>
+      <span class="what">Чистка z_Доп. форматы, синхронизация с Obsidian, удаление дублей</span>
       <div class="chat-ref">📁 чат 05-02-02 «Обработка папок»</div>
     </div>
     <div class="entry">
       <span class="date">14.12.2026 • </span>
-      <span class="what">Настроен copy_to_site.py: маркировка «=» в Obsidian → публикация на сайт</span>
+      <span class="what">copy_to_site.py настроен: маркировка «=» → публикация на сайт</span>
       <div class="chat-ref">📁 чат 04-10-01 «Создание сайта на GitHub»</div>
     </div>
   </div>
-  <div class="next">При новых файлах — следовать Фабрике смыслов</div>
-</div>
-
-<!-- 03. PDF и PowerPoint -->
-<div class="block-card">
-  <div class="card-title">
-    <span class="name">📊 03. PDF и PowerPoint</span>
-    <span class="badge idle">ПЛАН</span>
-  </div>
-  <div class="scroll-area">
-    <div class="empty">Пока задач нет.</div>
-  </div>
-  <div class="next"></div>
+  <div class="next">Доформатировать файлы, наладить трансфер без ручных правок</div>
 </div>
 
 <!-- 04. Аудио -->
 <div class="block-card">
   <div class="card-title">
-    <span class="name">🎙️ 04. Аудио</span>
+    <span class="name">🎧 04. Аудио</span>
     <span class="badge wait">НА ПАУЗЕ</span>
   </div>
   <div class="scroll-area">
     <div class="entry">
       <span class="date">15.12.2026 • </span>
-      <span class="what">Загружены тестовые аудио на Internet Archive. Возникла блокировка 503 Slow Down — отправлен запрос в support</span>
+      <span class="what">Загружены тестовые аудио на IA. 503 Slow Down — отправлен запрос в support</span>
       <div class="chat-ref">📁 чат 06-03-02 «Аудио файлы. Гелиос радио»</div>
     </div>
     <div class="entry">
       <span class="date">14.12.2026 • </span>
-      <span class="what">12 MP3 готовы к загрузке (тема «Философия»). Написаны скрипты convert_m4a_to_mp3.py и ia_bulk_upload.py</span>
-      <div class="chat-ref">📁 чат 06-03-02 «Аудио файлы. Гелиос радио»</div>
-    </div>
-    <div class="entry">
-      <span class="date">14.12.2026 • </span>
-      <span class="what">Уже на IA: 6 файлов «Древние цивилизации», 2 «Бодрийяр», 1 «Кашмирский шиваизм»</span>
+      <span class="what">12 MP3 готовы к загрузке. Скрипты конвертации написаны. 9 файлов уже на IA</span>
       <div class="chat-ref">📁 чат 06-03-02 «Аудио файлы. Гелиос радио»</div>
     </div>
     <div class="entry">
       <span class="date">13.12.2026 • </span>
-      <span class="what">Выбран инструмент озвучки — NotebookLM (два голоса, диалоги). Проведён обзор TTS-сервисов</span>
-      <div class="chat-ref">📁 чат 02-03-01 «Аудио (обработка и создание)»</div>
-    </div>
-    <div class="entry">
-      <span class="date">13.12.2026 • </span>
-      <span class="what">Написан скилл озвучки статей. Написаны вспомогательные скрипты</span>
+      <span class="what">NotebookLM выбран. Скилл озвучки написан</span>
       <div class="chat-ref">📁 чат 02-03-01 «Аудио (обработка и создание)»</div>
     </div>
   </div>
   <div class="next">Дождаться ответа от IA. Загрузить 12 MP3. Создать /radio/</div>
 </div>
 
-<!-- 05. Видео -->
+<!-- 05. Радио -->
 <div class="block-card">
   <div class="card-title">
-    <span class="name">🎥 05. Видео</span>
+    <span class="name">📻 05. Радио</span>
+    <span class="badge wait">НА ПАУЗЕ</span>
+  </div>
+  <div class="scroll-area">
+    <div class="empty">Ожидает загрузки аудио на IA и создания страницы /radio/ на сайте.</div>
+  </div>
+  <div class="next">После загрузки MP3 — создать страницу /radio/ с плеером</div>
+</div>
+
+<!-- 06. Видео -->
+<div class="block-card">
+  <div class="card-title">
+    <span class="name">🎬 06. Видео</span>
     <span class="badge done">ГОТОВО</span>
   </div>
   <div class="scroll-area">
     <div class="entry">
       <span class="date">14.12.2026 • </span>
-      <span class="what">FFmpeg-пайплайн работает: 1 статичная картинка + аудио → MP4 1080p</span>
+      <span class="what">FFmpeg-пайплайн: 1 картинка + аудио → MP4 1080p, 30-80 МБ</span>
       <div class="chat-ref">📁 чат 01-04-01 «Видео (обработка и создание)»</div>
     </div>
     <div class="entry">
       <span class="date">14.12.2026 • </span>
-      <span class="what">Форматы: JPG/PNG + zoom, 30-80 МБ за 17 мин. GIF забракован (~1000 МБ)</span>
-      <div class="chat-ref">📁 чат 01-04-01 «Видео (обработка и создание)»</div>
-    </div>
-    <div class="entry">
-      <span class="date">14.12.2026 • </span>
-      <span class="what">Написан скилл «Видео из заставки и аудио». Итог отправлен в Telegram</span>
+      <span class="what">GIF забракован (1000 МБ). Скилл написан. Итог в Telegram</span>
       <div class="chat-ref">📁 чат 01-04-01 «Видео (обработка и создание)»</div>
     </div>
   </div>
   <div class="next">YouTube API. Многослайдовые видео (если понадобится)</div>
 </div>
 
-<!-- 06. Сайт -->
+<!-- 07. PDF и PowerPoint -->
 <div class="block-card">
   <div class="card-title">
-    <span class="name">🌐 06. Сайт</span>
-    <span class="badge work">В РАБОТЕ</span>
+    <span class="name">📊 07. PDF и PowerPoint</span>
+    <span class="badge idle">ПЛАН</span>
   </div>
   <div class="scroll-area">
-    <div class="entry">
-      <span class="date">17.12.2026 • </span>
-      <span class="what">🔥 Созданы шаблоны subpage.html (подраздел) и single.html (статья) — кастомные, inline-CSS, две темы, адаптивность. Hugo сборка: 286 страниц, 0 ошибок</span>
-      <div class="chat-ref">📁 чат 07-10-02 «Работа с сайтом»</div>
-    </div>
-    <div class="entry">
-      <span class="date">17.12.2026 • </span>
-      <span class="what">🔥 23 статьи залиты в «Древние цивилизации»: 6 подразделов (Философия истории — 2, Истоки/Веды — 6, Расы — 1, Сакральные центры — 2, Регионы — 10, Механизмы — 2)</span>
-      <div class="chat-ref">📁 чат 07-10-02 «Работа с сайтом»</div>
-    </div>
-    <div class="entry">
-      <span class="date">17.12.2026 • </span>
-      <span class="what">Созданы файлы помощи для нейросетей: _РЕЦЕПТ_ПОДСТРАНИЦЫ.md, 01_СПРАВКА_ГЕЛИОС_САЙТ.md, 01_КОНЦЕПЦИЯ_ГЕЛИОС.md, 02_ДИЗАЙН_ГЕЛИОС.md</span>
-      <div class="chat-ref">📁 чат 07-10-02 «Работа с сайтом»</div>
-    </div>
-    <div class="entry">
-      <span class="date">17.12.2026 • </span>
-      <span class="what">Реорганизована 04_ФОРМАТЫ: =02_Информация/00_САЙТ_ГЕЛИОС (на первом месте), пронумеровано 01-06, _Фабрика_смыслов отдельно</span>
-      <div class="chat-ref">📁 чат 07-10-02 «Работа с сайтом»</div>
-    </div>
-    <div class="entry">
-      <span class="date">17.12.2026 • </span>
-      <span class="what">🔥 Полная переработка навигатора: сетка 4→2 колонки, заголовки увеличены до 1.4rem, sub-chip смягчены (#F0E8DA), deep-чипсы (второй уровень) бледным шрифтом. Все 8 разделов обновлены</span>
-      <div class="chat-ref">📁 чат 07-10-02 «Работа с сайтом»</div>
-    </div>
-    <div class="entry">
-      <span class="date">17.12.2026 • </span>
-      <span class="what">Доработана обложка: акростих над эмблемой, увеличен до 1.15rem, заглавные буквы ярко-золотые. Девиз увеличен до 1.3rem, курсив</span>
-      <div class="chat-ref">📁 чат 07-10-02 «Работа с сайтом»</div>
-    </div>
-    <div class="entry">
-      <span class="date">17.12.2026 • </span>
-      <span class="what">Наведён порядок в 02_САЙТ_ГЕЛИОС: удалены черновики сентября, создана 01_Планы_на_будущее (бэкап, 15 идей развития)</span>
-      <div class="chat-ref">📁 чат 07-10-02 «Работа с сайтом»</div>
-    </div>
-    <div class="entry">
-      <span class="date">16.12.2026 • </span>
-      <span class="what">🔥 Создан раздел «Человек. Психология»: розово-малиновый #DB2777, 6 подразделов (семеричная структура Obsidian), блок оптики «Шесть узлов человека»</span>
-      <div class="chat-ref">📁 чат 07-10-02 «Работа с сайтом»</div>
-    </div>
-    <div class="entry">
-      <span class="date">16.12.2026 • </span>
-      <span class="what">🔥 Создан раздел «Музыка: теория, эстетика, философия»: золотистый #CA8A04, 5 подразделов, метафора «Фрактальный Кристалл»</span>
-      <div class="chat-ref">📁 чат 07-10-02 «Работа с сайтом»</div>
-    </div>
-    <div class="entry">
-      <span class="date">16.12.2026 • </span>
-      <span class="what">🔥 Создан раздел «Образование и современные технологии»: оранжевый #EA580C, 4 подраздела, Клуб КЛИО, ИИ</span>
-      <div class="chat-ref">📁 чат 07-10-02 «Работа с сайтом»</div>
-    </div>
-    <div class="entry">
-      <span class="date">16.12.2026 • </span>
-      <span class="what">Структурирована Obsidian-папка «Человек. Психология»: семеричная структура, 6 новых папок (Духовная психология → Практики), 70+ файлов, удалены старые папки</span>
-      <div class="chat-ref">📁 чат 07-10-02 «Работа с сайтом»</div>
-    </div>
-    <div class="entry">
-      <span class="date">16.12.2026 • </span>
-      <span class="what">Повышено качество изображений: 12 файлов пережаты (-q:v 5), 6 фонов + 6 панелей. Полная ревизия сайта (ссылки, шаблоны, изображения)</span>
-      <div class="chat-ref">📁 чат 07-10-02 «Работа с сайтом»</div>
-    </div>
-    <div class="entry">
-      <span class="date">16.12.2026 • </span>
-      <span class="what">🔥 Завершён раздел «Древние цивилизации»: цвет охра #B45309, фон с пирамидами, топ-бар, матовые плашки, мобильная версия</span>
-      <div class="chat-ref">📁 чат 07-10-02 «Работа с сайтом»</div>
-    </div>
-    <div class="entry">
-      <span class="date">16.12.2026 • </span>
-      <span class="what">🔥 Создан раздел «Идеология, политика, экономика»: изумрудный #059669, макет Gemini, сетка 2×4 (6+2 резерв), блоки авторских циклов. ERSD скрыта (draft:true)</span>
-      <div class="chat-ref">📁 чат 07-10-02 «Работа с сайтом»</div>
-    </div>
-    <div class="entry">
-      <span class="date">16.12.2026 • </span>
-      <span class="what">🔥 Создан раздел «Духовность, философия, религия»: фиолетовый #8B5CF6, метафора Древа знания, 8 подразделов, сетка 2+2</span>
-      <div class="chat-ref">📁 чат 07-10-02 «Работа с сайтом»</div>
-    </div>
-    <div class="entry">
-      <span class="date">16.12.2026 • </span>
-      <span class="what">Кардинальный редизайн «Науки»: бледно-серый → глубокий тёмно-синий, новый фон (147 KB), слайд-панель (222 KB), акцент #3B82F6, hero-text-block</span>
-      <div class="chat-ref">📁 чат 07-10-02 «Работа с сайтом»</div>
-    </div>
-    <div class="entry">
-      <span class="date">16.12.2026 • </span>
-      <span class="what">Создана рабочая папка 02_САЙТ_ГЕЛИОС/00_Рабочая + _СПРАВКА_ГЕЛИОС_САЙТ.md</span>
-      <div class="chat-ref">📁 чат 07-10-02 «Работа с сайтом»</div>
-    </div>
-    <div class="entry">
-      <span class="date">15.12.2026 • </span>
-      <span class="what">🔥 Создан кастомный шаблон для «Древних цивилизаций»: 6 подразделов, фон с пирамидами, золотая гамма (#B45309), сетка 3 колонки, топ-бар, матовое стекло</span>
-      <div class="chat-ref">📁 чат 07-10-02 «Работа с сайтом» (старый чат 04-10-01 в архиве)</div>
-    </div>
-    <div class="entry">
-      <span class="date">15.12.2026 • </span>
-      <span class="what">Обновлён раздел «Наука»: кастомный шаблон с героем, фон с формулами, 10 подразделов, блоки аудио/видео/новости</span>
-      <div class="chat-ref">📁 чат 04-10-01 «Создание сайта на GitHub»</div>
-    </div>
-    <div class="entry">
-      <span class="date">15.12.2026 • </span>
-      <span class="what">«Физика Кармы» вынесена в отдельный раздел (4 слоя: художественный, научно-популярный, эзотерический, строгий научный)</span>
-      <div class="chat-ref">📁 чат 04-10-01 «Создание сайта на GitHub»</div>
-    </div>
-    <div class="entry">
-      <span class="date">15.12.2026 • </span>
-      <span class="what">Навигатор переработан: сетка 4 колонки, 8 разделов, описание + подразделы-плашки + опорные статьи, блок «Последние материалы»</span>
-      <div class="chat-ref">📁 чат 04-10-01 «Создание сайта на GitHub»</div>
-    </div>
-    <div class="entry">
-      <span class="date">15.12.2026 • </span>
-      <span class="what">Обложка: золотое древо Ашваттха (Gemini 4-я версия), эмблема, заголовок Cormorant Garamond, девиз ΓΝΩΘΙΣ ΣΑΥΤΟΝ, акростих, 8 карточек</span>
-      <div class="chat-ref">📁 чат 04-10-01 «Создание сайта на GitHub»</div>
-    </div>
-    <div class="entry">
-      <span class="date">15.12.2026 • </span>
-      <span class="what">Создана страница TechLog (эта) — дашборд состояния проекта</span>
-      <div class="chat-ref">📁 чат 00 «Общий обзор»</div>
-    </div>
-    <div class="entry">
-      <span class="date">14.12.2026 • </span>
-      <span class="what">Настроен CI/CD через GitHub Actions. Адаптивный макет</span>
-      <div class="chat-ref">📁 чат 04-10-01 «Создание сайта на GitHub»</div>
-    </div>
-    <div class="entry">
-      <span class="date">13.12.2026 • </span>
-      <span class="what">Hugo + GitHub Pages: тема Stack, созданы 8 разделов, настроена структура</span>
-      <div class="chat-ref">📁 чат 04-10-01 «Создание сайта на GitHub»</div>
-    </div>
+    <div class="empty">Пока задач нет.</div>
   </div>
-  <div class="next">Физика Кармы (кастомный шаблон). Наполнение контентом. Радио. Домен theosophia.ru</div>
+  <div class="next"></div>
 </div>
 
 </div>
