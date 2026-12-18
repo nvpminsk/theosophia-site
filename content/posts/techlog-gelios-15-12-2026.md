@@ -48,6 +48,8 @@ html, body {
 .wrapper, .main, .container,
 .panel, .panel.main, .panel-content,
 .article-content, article,
+.article-main, .article-body,
+.page-layout,
 body > .container, body > .wrapper,
 .page, .content,
 .row, .col, [class*="col-"],
