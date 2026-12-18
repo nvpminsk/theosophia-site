@@ -7,20 +7,16 @@ aside.sidebar, .sidebar, .left-sidebar, .right-sidebar,
 .site-name, .site-description, .site-logo,
 .logo, .navbar, .page-header,
 header[role="banner"],
-/* Скрываем breadcrumb-ссылку категории "Проект ГЕЛИОС" над заголовком */
 .article-header .article-details .article-category a,
 .article-header .article-details .article-category,
 .article-header .article-details .series-label,
-/* Скрываем теги в футере статьи */
 .article-footer .article-tags,
 .article-footer .article-tags li,
 .article-footer .article-tags a,
-/* Скрываем любые ссылки на категории над заголовком */
 .article-header [class*="category"],
 .article-header [class*="breadcrumb"],
 .article-header nav,
 .article-header .container &gt; a:first-child,
-/* Сам article-header целиком — убираем со всем местом */
 header.article-header,
 .article-header.article-header,
 .article-details,
@@ -31,22 +27,33 @@ header.article-header,
  padding: 0 !important;
  margin: 0 !important;
 }
-.main, .container, .content-wrap,
-.panel, .panel.main, .panel-content,
-.article-content,
-article, .wrapper &gt; *,
-body &gt; .container,
-body &gt; .wrapper,
-.page, .content {
+
+/* Жёсткое растягивание на всю ширину */
+html, body {
  max-width: 100% !important;
  width: 100% !important;
+ margin: 0 !important;
+ padding: 0 !important;
+ overflow-x: hidden !important;
+}
+.wrapper, .main, .container,
+.panel, .panel.main, .panel-content,
+.article-content, article,
+body &gt; .container, body &gt; .wrapper,
+.page, .content,
+.row, .col, [class*="col-"],
+#content, .inner, .wrap {
+ max-width: 100% !important;
+ width: 100% !important;
+ min-width: 100% !important;
  padding-left: 0 !important;
  padding-right: 0 !important;
- margin-left: auto !important;
- margin-right: auto !important;
+ margin-left: 0 !important;
+ margin-right: 0 !important;
  float: none !important;
  background: #ffffff !important;
  color: #1a1a1a !important;
+ box-sizing: border-box !important;
 }
 
 /* Скрываем дублирующие заголовки темы Stack */
@@ -289,25 +296,14 @@ header.article-category,
  &lt;div class="meta"&gt;
  &lt;span&gt;📅 17.12.2026&lt;/span&gt;
  &lt;span&gt;⏱ Обновлено: 17 декабря 2026, 16:19&lt;/span&gt;
- &lt;span&gt;📊 Прогресс: 44%&lt;/span&gt;
+ &lt;span&gt;📊 Прогресс: 44% 🔥&lt;/span&gt;
  &lt;/div&gt;
  &lt;div class="user"&gt;Журнал этапов и процесса работы над проектом ГЕЛИОС • Николай Панчишин&lt;/div&gt;
  &lt;/div&gt;
 &lt;/div&gt;
 &lt;!---------------------- ДИАГРАММА ПРОГРЕССА ----------------------&gt;
-&lt;div style="margin: 16px auto 22px; display: flex; align-items: center; justify-content: center; gap: 40px; flex-wrap: wrap; background: #f9fafb; border: 3px solid #d1d5db; border-radius: 14px; padding: 20px 28px; max-width: 900px;"&gt;
- &lt;img src="https://nvpminsk.github.io/theosophia-site/images/techlog-chart.svg" alt="Диаграмма прогресса" style="width:260px; height:260px;"&gt;
- &lt;div style="flex:1; min-width:200px;"&gt;
- &lt;div style="display:grid; grid-template-columns:1fr 1fr; gap:6px 20px; font-size:1rem;"&gt;
- &lt;div&gt;&lt;span style="display:inline-block; width:14px; height:14px; border-radius:3px; background:#7C3AED; margin-right:8px;"&gt;&lt;/span&gt;🎧 Аудио &lt;strong&gt;15%&lt;/strong&gt;&lt;/div&gt;
- &lt;div&gt;&lt;span style="display:inline-block; width:14px; height:14px; border-radius:3px; background:#059669; margin-right:8px;"&gt;&lt;/span&gt;📄 Информация &lt;strong&gt;30%&lt;/strong&gt;&lt;/div&gt;
- &lt;div&gt;&lt;span style="display:inline-block; width:14px; height:14px; border-radius:3px; background:#2563EB; margin-right:8px;"&gt;&lt;/span&gt;🎬 Видео &lt;strong&gt;35%&lt;/strong&gt;&lt;/div&gt;
- &lt;div&gt;&lt;span style="display:inline-block; width:14px; height:14px; border-radius:3px; background:#D97706; margin-right:8px;"&gt;&lt;/span&gt;📻 Радио &lt;strong&gt;5%&lt;/strong&gt;&lt;/div&gt;
- &lt;div&gt;&lt;span style="display:inline-block; width:14px; height:14px; border-radius:3px; background:#DC2626; margin-right:8px;"&gt;&lt;/span&gt;🌐 Сайт &lt;strong&gt;85%&lt;/strong&gt;&lt;/div&gt;
- &lt;div&gt;&lt;span style="display:inline-block; width:14px; height:14px; border-radius:3px; background:#7C3AED; margin-right:8px;"&gt;&lt;/span&gt;⚙️ Управление &lt;strong&gt;95%&lt;/strong&gt;&lt;/div&gt;
- &lt;/div&gt;
- &lt;div style="margin-top:12px; font-size:0.85rem; color:#6b7280;"&gt;⏱ 17.12.2026 • каждый сектор = ⅙ проекта • общий прогресс 44%&lt;/div&gt;
- &lt;/div&gt;
+&lt;div style="margin: 16px auto 22px; display: flex; align-items: center; justify-content: center; background: #f9fafb; border: 3px solid #d1d5db; border-radius: 14px; padding: 16px;"&gt;
+ &lt;img src="https://nvpminsk.github.io/theosophia-site/images/techlog-chart.svg" alt="Диаграмма прогресса проекта ГЕЛИОС" style="width:100%; max-width:700px; height:auto;"&gt;
 &lt;/div&gt;
 &lt;!---------------------- БАННЕР ----------------------&gt;
 &lt;div class="banner"&gt;
