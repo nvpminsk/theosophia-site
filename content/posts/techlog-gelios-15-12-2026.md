@@ -307,42 +307,18 @@ header.article-category,
 </div>
 
 <!---------------------- ДИАГРАММА ПРОГРЕССА ---------------------->
-<div style="margin: 16px 0 22px; display: flex; align-items: center; gap: 40px; flex-wrap: wrap; background: #f9fafb; border: 3px solid #d1d5db; border-radius: 14px; padding: 20px 28px;">
-  <svg width="280" height="280" viewBox="0 0 280 280">
-    <defs>
-      <!-- Цвета секторов -->
-      <linearGradient id="grad1" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#7C3AED"/><stop offset="100%" stop-color="#A78BFA"/></linearGradient>
-      <linearGradient id="grad2" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#2563EB"/><stop offset="100%" stop-color="#60A5FA"/></linearGradient>
-      <linearGradient id="grad3" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#059669"/><stop offset="100%" stop-color="#34D399"/></linearGradient>
-      <linearGradient id="grad4" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#D97706"/><stop offset="100%" stop-color="#FBBF24"/></linearGradient>
-      <linearGradient id="grad5" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#DC2626"/><stop offset="100%" stop-color="#F87171"/></linearGradient>
-      <linearGradient id="grad6" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#7C3AED"/><stop offset="100%" stop-color="#C084FC"/></linearGradient>
-    </defs>
-    <!-- Фон кольца -->
-    <circle cx="140" cy="140" r="110" fill="none" stroke="#e5e7eb" stroke-width="40"/>
-    
-    <!-- Сектор 1: Аудио 15% — фиолетовый -->
-    <line x1="140" y1="140" x2="140" y2="30" stroke="url(#grad1)" stroke-width="40" stroke-dasharray="9.42 53.38" stroke-dashoffset="0" transform="rotate(-90 140 140)"/>
-    <!-- Сектор 2: Видео 35% — синий -->
-    <line x1="140" y1="140" x2="140" y2="30" stroke="url(#grad2)" stroke-width="40" stroke-dasharray="21.98 41.02" stroke-dashoffset="0" transform="rotate(-30 140 140)"/>
-    <!-- Сектор 3: Информация 30% — зелёный -->
-    <line x1="140" y1="140" x2="140" y2="30" stroke="url(#grad3)" stroke-width="40" stroke-dasharray="18.85 44.15" stroke-dashoffset="0" transform="rotate(30 140 140)"/>
-    <!-- Сектор 4: Радио 5% — жёлтый -->
-    <line x1="140" y1="140" x2="140" y2="30" stroke="url(#grad4)" stroke-width="40" stroke-dasharray="3.14 59.86" stroke-dashoffset="0" transform="rotate(90 140 140)"/>
-    <!-- Сектор 5: Сайт 85% — красный -->
-    <line x1="140" y1="140" x2="140" y2="30" stroke="url(#grad5)" stroke-width="40" stroke-dasharray="53.38 9.62" stroke-dashoffset="0" transform="rotate(150 140 140)"/>
-    <!-- Сектор 6: Управление 95% — пурпурный -->
-    <line x1="140" y1="140" x2="140" y2="30" stroke="url(#grad6)" stroke-width="40" stroke-dasharray="59.66 3.34" stroke-dashoffset="0" transform="rotate(210 140 140)"/>
-    
-    <!-- Центральный текст -->
-    <circle cx="140" cy="140" r="70" fill="white" opacity="0.95"/>
-    <text x="140" y="135" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" font-weight="800" fill="#111">44%</text>
-    <text x="140" y="160" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#6b7280">общий прогресс</text>
-  </svg>
+<div style="margin: 16px auto 22px; display: flex; align-items: center; justify-content: center; gap: 40px; flex-wrap: wrap; background: #f9fafb; border: 3px solid #d1d5db; border-radius: 14px; padding: 20px 28px; max-width: 850px;">
+  <!-- Круговая диаграмма через conic-gradient -->
+  <div style="position:relative; width:260px; height:260px; border-radius:50%; background: conic-gradient(#7C3AED 0deg 54deg, #e5e7eb 54deg 60deg, #2563EB 60deg 114deg, #e5e7eb 114deg 120deg, #059669 120deg 168deg, #e5e7eb 168deg 180deg, #D97706 180deg 183deg, #e5e7eb 183deg 240deg, #DC2626 240deg 306deg, #e5e7eb 306deg 360deg); flex-shrink:0;">
+    <div style="position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); width:160px; height:160px; border-radius:50%; background:#ffffff; display:flex; flex-direction:column; align-items:center; justify-content:center;">
+      <span style="font-size:2.4rem; font-weight:800; color:#111; line-height:1;">44%</span>
+      <span style="font-size:0.85rem; color:#6b7280;">общий прогресс</span>
+    </div>
+  </div>
   
   <!-- Легенда -->
   <div style="flex:1; min-width:200px;">
-    <div style="display:grid; grid-template-columns:1fr 1fr; gap:8px 20px; font-size:1rem;">
+    <div style="display:grid; grid-template-columns:1fr 1fr; gap:6px 20px; font-size:1rem;">
       <div><span style="display:inline-block; width:14px; height:14px; border-radius:3px; background:#7C3AED; margin-right:8px;"></span>🎧 Аудио <strong>15%</strong></div>
       <div><span style="display:inline-block; width:14px; height:14px; border-radius:3px; background:#059669; margin-right:8px;"></span>📄 Информация <strong>30%</strong></div>
       <div><span style="display:inline-block; width:14px; height:14px; border-radius:3px; background:#2563EB; margin-right:8px;"></span>🎬 Видео <strong>35%</strong></div>
@@ -350,7 +326,7 @@ header.article-category,
       <div><span style="display:inline-block; width:14px; height:14px; border-radius:3px; background:#DC2626; margin-right:8px;"></span>🌐 Сайт <strong>85%</strong></div>
       <div><span style="display:inline-block; width:14px; height:14px; border-radius:3px; background:#7C3AED; margin-right:8px;"></span>⚙️ Управление <strong>95%</strong></div>
     </div>
-    <div style="margin-top:12px; font-size:0.85rem; color:#6b7280;">⏱ Данные на 17.12.2026 • каждый сектор = ⅙ проекта</div>
+    <div style="margin-top:12px; font-size:0.85rem; color:#6b7280;">⏱ 17.12.2026 • каждый сектор = ⅙ проекта</div>
   </div>
 </div>
 
