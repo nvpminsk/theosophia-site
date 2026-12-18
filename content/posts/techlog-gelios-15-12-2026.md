@@ -332,6 +332,54 @@ header.article-category,
 </div>
 </div>
 
+<div style="margin:16px 0 22px;background:#f9fafb;border:3px solid #d1d5db;border-radius:14px;padding:20px 28px;">
+<h2 style="font-size:1.6rem;font-weight:800;margin:0 0 16px;color:#111;">📋 Что означает каждое направление</h2>
+
+<div style="margin-bottom:16px;">
+<h3 style="font-size:1.3rem;font-weight:700;margin:0 0 4px;color:#7C3AED;">⚙️ 01. Управление проектом</h3>
+<p style="font-size:1.1rem;color:#333;margin:0 0 4px;line-height:1.5;"><strong>Что входит:</strong> TechLog, файлы задач и закладок, скрипты (copy_to_site.py, telegram_summary.py), Фабрика смыслов, грабли и уроки, отслеживание прогресса, настройка конвейеров.</p>
+<p style="font-size:1.1rem;color:#333;margin:0;line-height:1.5;"><strong>Техническая инфраструктура:</strong> Hugo, Git, GitHub Actions, Python-скрипты, Internet Archive CLI — всё, что обеспечивает автоматизацию и бесперебойную работу конвейеров проекта.</p>
+<p style="font-size:1.1rem;color:#b8860b;margin:4px 0 0;font-weight:600;">🎯 Цель: Полная прозрачность проекта — чтобы ты открыл страницу и сразу видел, что сделано, что в работе, что дальше, без необходимости вспоминать и искать по чатам.</p>
+</div>
+
+<div style="margin-bottom:16px;">
+<h3 style="font-size:1.3rem;font-weight:700;margin:0 0 4px;color:#DC2626;">🌐 02. Сайт</h3>
+<p style="font-size:1.1rem;color:#333;margin:0 0 4px;line-height:1.5;"><strong>Что входит:</strong> Работа над внутренним наполнением структуры — кастомные шаблоны (nauka.html, civilizatsii.html, chelovek.html и др.), обложка, навигатор, вёрстка и адаптивность, отладка взаимосвязей между разделами, качество изображений, CI/CD, домен theosophia.ru.</p>
+<p style="font-size:1.1rem;color:#b8860b;margin:4px 0 0;font-weight:600;">🎯 Цель: Все 8 разделов с кастомными шаблонами, наполненные контентом, с поиском и своим доменом. Единая красивая витрина проекта.</p>
+</div>
+
+<div style="margin-bottom:16px;">
+<h3 style="font-size:1.3rem;font-weight:700;margin:0 0 4px;color:#059669;">📄 03. Информация и структура</h3>
+<p style="font-size:1.1rem;color:#333;margin:0 0 4px;line-height:1.5;"><strong>Что входит:</strong> Настройка структуры файлов внутри папок, чистка дизайна каждого файла, корреляция файлов между собой, настройка тегов, гиперссылок, метаданных. Фабрика смыслов, метки (=, !, #), сквозная нумерация, чистка дублей, copy_to_site.py.</p>
+<p style="font-size:1.1rem;color:#b8860b;margin:4px 0 0;font-weight:600;">🎯 Цель: Всё, что должно быть в папке до трансфера на сайт — идеальный порядок, форматирование и связи. Любой файл из Obsidian одной командой попадает на сайт без ручных правок.</p>
+</div>
+
+<div style="margin-bottom:16px;">
+<h3 style="font-size:1.3rem;font-weight:700;margin:0 0 4px;color:#7C3AED;">🎧 04. Аудио</h3>
+<p style="font-size:1.1rem;color:#333;margin:0 0 4px;line-height:1.5;"><strong>Что входит:</strong> Выбор TTS (NotebookLM, edge-tts), скилл озвучки статей, скрипты генерации аудио, хостинг на Internet Archive.</p>
+<p style="font-size:1.1rem;color:#b8860b;margin:4px 0 0;font-weight:600;">🎯 Цель: Появилась статья → появилось аудио → аудио на хостинге → плеер на сайте. Полностью автоматический конвейер.</p>
+</div>
+
+<div style="margin-bottom:16px;">
+<h3 style="font-size:1.3rem;font-weight:700;margin:0 0 4px;color:#D97706;">📻 05. Радио</h3>
+<p style="font-size:1.1rem;color:#333;margin:0 0 4px;line-height:1.5;"><strong>Что входит:</strong> Загрузка MP3 на Internet Archive, создание страницы /radio/ с плеером, плейлист по темам.</p>
+<p style="font-size:1.1rem;color:#b8860b;margin:4px 0 0;font-weight:600;">🎯 Цель: Страница /radio/ на сайте, где можно слушать все аудиоматериалы проекта в удобном плеере.</p>
+</div>
+
+<div style="margin-bottom:16px;">
+<h3 style="font-size:1.3rem;font-weight:700;margin:0 0 4px;color:#2563EB;">🎬 06. Видео</h3>
+<p style="font-size:1.1rem;color:#333;margin:0 0 4px;line-height:1.5;"><strong>Что входит:</strong> FFmpeg-пайплайн (картинка + аудио → MP4), скилл сборки видео, YouTube-канал.</p>
+<p style="font-size:1.1rem;color:#b8860b;margin:4px 0 0;font-weight:600;">🎯 Цель: Быстрая публикация видео на YouTube: надиктовал аудио, подобрал картинку → скрипт собрал MP4 → авто-загрузка на канал.</p>
+</div>
+
+<div style="margin-bottom:0;">
+<h3 style="font-size:1.3rem;font-weight:700;margin:0 0 4px;color:#6b7280;">📊 07. PDF и PowerPoint</h3>
+<p style="font-size:1.1rem;color:#333;margin:0 0 4px;line-height:1.5;"><strong>Что входит:</strong> Пока не ведутся.</p>
+<p style="font-size:1.1rem;color:#b8860b;margin:4px 0 0;font-weight:600;">🎯 Цель: На сайте — страница с PDF и PowerPoint в каждом разделе и в каждой статье. Настроен трансфер презентаций на сайт, продумано размещение. Презентации листаются и отображаются параллельно с текстом статьи.</p>
+</div>
+
+</div>
+
 <!---------------------- БАННЕР ---------------------->
 <div class="banner">
   <div class="banner-col">
