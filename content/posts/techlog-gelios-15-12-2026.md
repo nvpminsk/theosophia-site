@@ -303,7 +303,7 @@ header.article-category,
 
 <div class="techlog-header">
   <div>
-    <h1>ГЕЛИОС [ТЕСТ]. Этапы и процесс работы</h1>
+    <h1>ГЕЛИОС. Этапы и процесс работы</h1>
     <div class="meta">
       <span>📅 17.12.2026</span>
       <span>⏱ Обновлено: 17 декабря 2026, 16:19</span>
@@ -314,8 +314,26 @@ header.article-category,
 </div>
 
 <!---------------------- ДИАГРАММА ПРОГРЕССА ---------------------->
-<div style="margin: 16px auto 22px; display: flex; align-items: center; justify-content: center; background: #f9fafb; border: 3px solid #d1d5db; border-radius: 14px; padding: 16px;">
-  <img src="/theosophia-site/images/techlog-chart.svg" alt="Диаграмма прогресса проекта ГЕЛИОС" style="width:100%; max-width:700px; height:auto;">
+<div class="chart-wrap">
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="auto" viewBox="0 0 500 500" style="max-width:600px;display:block;margin:0 auto;">
+  <rect width="500" height="500" fill="#f9fafb" rx="14"/>
+  <circle cx="250" cy="250" r="180" fill="none" stroke="#e5e7eb" stroke-width="60"/>
+  <circle cx="250" cy="250" r="180" fill="none" stroke="#7C3AED" stroke-width="60" stroke-dasharray="28.27 160.23" stroke-dashoffset="0" transform="rotate(-90 250 250)"/>
+  <circle cx="250" cy="250" r="180" fill="none" stroke="#2563EB" stroke-width="60" stroke-dasharray="65.97 122.53" stroke-dashoffset="0" transform="rotate(-30 250 250)"/>
+  <circle cx="250" cy="250" r="180" fill="none" stroke="#059669" stroke-width="60" stroke-dasharray="56.55 131.95" stroke-dashoffset="0" transform="rotate(30 250 250)"/>
+  <circle cx="250" cy="250" r="180" fill="none" stroke="#D97706" stroke-width="60" stroke-dasharray="9.42 179.08" stroke-dashoffset="0" transform="rotate(90 250 250)"/>
+  <circle cx="250" cy="250" r="180" fill="none" stroke="#DC2626" stroke-width="60" stroke-dasharray="160.22 28.28" stroke-dashoffset="0" transform="rotate(150 250 250)"/>
+  <circle cx="250" cy="250" r="180" fill="none" stroke="#7C3AED" stroke-width="60" stroke-dasharray="179.07 9.43" stroke-dashoffset="0" transform="rotate(210 250 250)"/>
+  <circle cx="250" cy="250" r="85" fill="white" stroke="#e5e7eb" stroke-width="2"/>
+  <text x="250" y="240" text-anchor="middle" font-family="Arial,sans-serif" font-size="54" font-weight="800" fill="#111">44%</text>
+  <text x="250" y="278" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" fill="#6b7280">общий прогресс</text>
+  <text x="250" y="50" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#7C3AED">🎧 Аудио 15%</text>
+  <text x="405" y="140" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#2563EB">🎬 Видео 35%</text>
+  <text x="440" y="250" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#059669">📄 Информация 30%</text>
+  <text x="400" y="430" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#D97706">📻 Радио 5%</text>
+  <text x="75" y="440" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#DC2626">🌐 Сайт 85%</text>
+  <text x="30" y="180" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#7C3AED">⚙️ Управление 95%</text>
+</svg>
 </div>
 
 <!---------------------- БАННЕР ---------------------->
