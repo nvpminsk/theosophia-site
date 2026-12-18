@@ -315,27 +315,30 @@ header.article-category,
   </div>
 </div>
 
-<!---------------------- ДИАГРАММА ПРОГРЕССА ---------------------->
-<div class="chart-wrap">
-<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="auto" viewBox="0 0 500 500" style="max-width:600px;display:block;margin:0 auto;">
-  <rect width="500" height="500" fill="#f9fafb" rx="14"/>
-  <circle cx="250" cy="250" r="180" fill="none" stroke="#e5e7eb" stroke-width="60"/>
-  <circle cx="250" cy="250" r="180" fill="none" stroke="#7C3AED" stroke-width="60" stroke-dasharray="28.27 160.23" stroke-dashoffset="0" transform="rotate(-90 250 250)"/>
-  <circle cx="250" cy="250" r="180" fill="none" stroke="#2563EB" stroke-width="60" stroke-dasharray="65.97 122.53" stroke-dashoffset="0" transform="rotate(-30 250 250)"/>
-  <circle cx="250" cy="250" r="180" fill="none" stroke="#059669" stroke-width="60" stroke-dasharray="56.55 131.95" stroke-dashoffset="0" transform="rotate(30 250 250)"/>
-  <circle cx="250" cy="250" r="180" fill="none" stroke="#D97706" stroke-width="60" stroke-dasharray="9.42 179.08" stroke-dashoffset="0" transform="rotate(90 250 250)"/>
-  <circle cx="250" cy="250" r="180" fill="none" stroke="#DC2626" stroke-width="60" stroke-dasharray="160.22 28.28" stroke-dashoffset="0" transform="rotate(150 250 250)"/>
-  <circle cx="250" cy="250" r="180" fill="none" stroke="#7C3AED" stroke-width="60" stroke-dasharray="179.07 9.43" stroke-dashoffset="0" transform="rotate(210 250 250)"/>
-  <circle cx="250" cy="250" r="85" fill="white" stroke="#e5e7eb" stroke-width="2"/>
-  <text x="250" y="240" text-anchor="middle" font-family="Arial,sans-serif" font-size="54" font-weight="800" fill="#111">44%</text>
-  <text x="250" y="278" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" fill="#6b7280">общий прогресс</text>
-  <text x="250" y="50" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#7C3AED">🎧 Аудио 15%</text>
-  <text x="405" y="140" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#2563EB">🎬 Видео 35%</text>
-  <text x="440" y="250" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#059669">📄 Информация 30%</text>
-  <text x="400" y="430" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#D97706">📻 Радио 5%</text>
-  <text x="75" y="440" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#DC2626">🌐 Сайт 85%</text>
-  <text x="30" y="180" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#7C3AED">⚙️ Управление 95%</text>
-</svg>
+<!---------------------- ДИАГРАММА ПРОГРЕССА (PROGRESS BAR) ---------------------->
+
+<div class="chart-wrap" style="margin:16px 0 22px;text-align:center;">
+
+<div style="display:inline-block;text-align:left;width:100%;max-width:700px;">
+
+<div style="margin-bottom:16px;font-size:1.4rem;font-weight:800;color:#111;text-align:center;">📊 Общий прогресс проекта: <span style="color:#7C3AED;">44%</span></div>
+
+<div style="margin-bottom:10px;"><span style="display:inline-block;width:14px;height:14px;border-radius:3px;background:#7C3AED;margin-right:8px;"></span>🎧 Аудио <strong>15%</strong><div style="margin-top:4px;height:18px;background:#e5e7eb;border-radius:9px;overflow:hidden;"><div style="height:100%;width:15%;background:#7C3AED;border-radius:9px;"></div></div></div>
+
+<div style="margin-bottom:10px;"><span style="display:inline-block;width:14px;height:14px;border-radius:3px;background:#2563EB;margin-right:8px;"></span>🎬 Видео <strong>35%</strong><div style="margin-top:4px;height:18px;background:#e5e7eb;border-radius:9px;overflow:hidden;"><div style="height:100%;width:35%;background:#2563EB;border-radius:9px;"></div></div></div>
+
+<div style="margin-bottom:10px;"><span style="display:inline-block;width:14px;height:14px;border-radius:3px;background:#059669;margin-right:8px;"></span>📄 Информация <strong>30%</strong><div style="margin-top:4px;height:18px;background:#e5e7eb;border-radius:9px;overflow:hidden;"><div style="height:100%;width:30%;background:#059669;border-radius:9px;"></div></div></div>
+
+<div style="margin-bottom:10px;"><span style="display:inline-block;width:14px;height:14px;border-radius:3px;background:#D97706;margin-right:8px;"></span>📻 Радио <strong>5%</strong><div style="margin-top:4px;height:18px;background:#e5e7eb;border-radius:9px;overflow:hidden;"><div style="height:100%;width:5%;background:#D97706;border-radius:9px;"></div></div></div>
+
+<div style="margin-bottom:10px;"><span style="display:inline-block;width:14px;height:14px;border-radius:3px;background:#DC2626;margin-right:8px;"></span>🌐 Сайт <strong>85%</strong><div style="margin-top:4px;height:18px;background:#e5e7eb;border-radius:9px;overflow:hidden;"><div style="height:100%;width:85%;background:#DC2626;border-radius:9px;"></div></div></div>
+
+<div style="margin-bottom:10px;"><span style="display:inline-block;width:14px;height:14px;border-radius:3px;background:#7C3AED;margin-right:8px;"></span>⚙️ Управление <strong>95%</strong><div style="margin-top:4px;height:18px;background:#e5e7eb;border-radius:9px;overflow:hidden;"><div style="height:100%;width:95%;background:#7C3AED;border-radius:9px;"></div></div></div>
+
+<div style="margin-top:12px;font-size:0.85rem;color:#6b7280;text-align:center;">⏱ 17.12.2026 • данные обновляются при изменении процентов</div>
+
+</div>
+
 </div>
 
 <!---------------------- БАННЕР ---------------------->
