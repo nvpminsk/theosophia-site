@@ -307,7 +307,7 @@ header.article-category,
     <div class="meta">
       <span>📅 17.12.2026</span>
       <span>⏱ Обновлено: 17 декабря 2026, 16:19</span>
-      <span>📊 Прогресс: 44%</span>
+      <span>📊 Прогресс: 44% 🔥</span>
     </div>
     <div class="user">Журнал этапов и процесса работы над проектом ГЕЛИОС • Николай Панчишин</div>
   </div>
