@@ -307,16 +307,8 @@ header.article-category,
 </div>
 
 <!---------------------- ДИАГРАММА ПРОГРЕССА ---------------------->
-<div style="margin: 16px auto 22px; display: flex; align-items: center; justify-content: center; gap: 40px; flex-wrap: wrap; background: #f9fafb; border: 3px solid #d1d5db; border-radius: 14px; padding: 20px 28px; max-width: 850px;">
-  <!-- Круговая диаграмма через conic-gradient -->
-  <div style="position:relative; width:260px; height:260px; border-radius:50%; background: conic-gradient(#7C3AED 0deg 54deg, #e5e7eb 54deg 60deg, #2563EB 60deg 114deg, #e5e7eb 114deg 120deg, #059669 120deg 168deg, #e5e7eb 168deg 180deg, #D97706 180deg 183deg, #e5e7eb 183deg 240deg, #DC2626 240deg 306deg, #e5e7eb 306deg 360deg); flex-shrink:0;">
-    <div style="position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); width:160px; height:160px; border-radius:50%; background:#ffffff; display:flex; flex-direction:column; align-items:center; justify-content:center;">
-      <span style="font-size:2.4rem; font-weight:800; color:#111; line-height:1;">44%</span>
-      <span style="font-size:0.85rem; color:#6b7280;">общий прогресс</span>
-    </div>
-  </div>
-  
-  <!-- Легенда -->
+<div style="margin: 16px auto 22px; display: flex; align-items: center; justify-content: center; gap: 40px; flex-wrap: wrap; background: #f9fafb; border: 3px solid #d1d5db; border-radius: 14px; padding: 20px 28px; max-width: 900px;">
+  <img src="/theosophia-site/images/techlog-chart.svg" alt="Диаграмма прогресса" style="width:260px; height:260px;">
   <div style="flex:1; min-width:200px;">
     <div style="display:grid; grid-template-columns:1fr 1fr; gap:6px 20px; font-size:1rem;">
       <div><span style="display:inline-block; width:14px; height:14px; border-radius:3px; background:#7C3AED; margin-right:8px;"></span>🎧 Аудио <strong>15%</strong></div>
@@ -326,7 +318,7 @@ header.article-category,
       <div><span style="display:inline-block; width:14px; height:14px; border-radius:3px; background:#DC2626; margin-right:8px;"></span>🌐 Сайт <strong>85%</strong></div>
       <div><span style="display:inline-block; width:14px; height:14px; border-radius:3px; background:#7C3AED; margin-right:8px;"></span>⚙️ Управление <strong>95%</strong></div>
     </div>
-    <div style="margin-top:12px; font-size:0.85rem; color:#6b7280;">⏱ 17.12.2026 • каждый сектор = ⅙ проекта</div>
+    <div style="margin-top:12px; font-size:0.85rem; color:#6b7280;">⏱ 17.12.2026 • каждый сектор = ⅙ проекта • общий прогресс 44%</div>
   </div>
 </div>
 
