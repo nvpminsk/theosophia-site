@@ -5,6 +5,7 @@ draft: false
 categories: ["Проект ГЕЛИОС"]
 tags: ["techlog", "статус"]
 description: "Журнал этапов и процесса работы над проектом ГЕЛИОС"
+layout: "techlog"
 ---
 
 <style>
