@@ -39,6 +39,8 @@ html, body {
 .wrapper, .main, .container,
 .panel, .panel.main, .panel-content,
 .article-content, article,
+.article-main, .article-body,
+.page-layout,
 body &gt; .container, body &gt; .wrapper,
 .page, .content,
 .row, .col, [class*="col-"],
