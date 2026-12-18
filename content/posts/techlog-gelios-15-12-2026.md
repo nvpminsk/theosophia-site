@@ -303,7 +303,7 @@ header.article-category,
 
 <div class="techlog-header">
   <div>
-    <h1>ГЕЛИОС. Этапы и процесс работы</h1>
+    <h1>ГЕЛИОС [ТЕСТ]. Этапы и процесс работы</h1>
     <div class="meta">
       <span>📅 17.12.2026</span>
       <span>⏱ Обновлено: 17 декабря 2026, 16:19</span>
