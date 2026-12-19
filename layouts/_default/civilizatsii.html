@@ -84,10 +84,10 @@
 {{/* 1. FILOSOFIYA */}}
 {{ $filosofiyaSections := where .Sections "Title" "in" (slice "Теория эволюции и синтез") }}
 <div class="civ-branch">
-  <details class="civ-node">
+  <details class="civ-node" open>
     <summary class="civ-summary">
       <span><span class="civ-num">01</span> Философия древней истории</span>
-      <span class="civ-meta">{{ range $filosofiyaSections }}{{ len .RegularPages }}{{ end }} materialov</span>
+      <span class="civ-meta">6 statej</span>
     </summary>
     <div class="civ-children">
       {{ range where .Sections "Title" "Теория эволюции и синтез" }}
@@ -108,7 +108,7 @@
   <details class="civ-node" open>
     <summary class="civ-summary">
       <span><span class="civ-num">02</span> Истоки. Теософия. Веды. Наука</span>
-      <span class="civ-meta">{{ $count := 0 }}{{ range $istokiSections }}{{ $count = add $count (len .RegularPages) }}{{ end }}{{ $count }} materialov</span>
+      <span class="civ-meta">{{ $count := 0 }}{{ range $istokiSections }}{{ $count = add $count (len .RegularPages) }}{{ end }}{{ $count }} statej</span>
     </summary>
     <div class="civ-children">
       {{ range $istokiSections }}
@@ -126,10 +126,10 @@
 {{/* 3. NASLEDNIKI */}}
 {{ $naslednikiSections := where .Sections "Title" "Шумеры" }}
 <div class="civ-branch">
-  <details class="civ-node">
+  <details class="civ-node" open>
     <summary class="civ-summary">
       <span><span class="civ-num">03</span> Наследники Атлантиды</span>
-      <span class="civ-meta">{{ range $naslednikiSections }}{{ len .RegularPages }}{{ end }} material</span>
+      <span class="civ-meta">{{ range $naslednikiSections }}{{ len .RegularPages }}{{ end }} statja</span>
     </summary>
     <div class="civ-children">
       {{ range $naslednikiSections }}
@@ -147,10 +147,10 @@
 {{/* 4. SAKRALNYE CENTRY */}}
 {{ $sakrSections := where .Sections "Title" "in" (slice "Великая Китайская Стена" "Шангри Ла") }}
 <div class="civ-branch">
-  <details class="civ-node">
+  <details class="civ-node" open>
     <summary class="civ-summary">
       <span><span class="civ-num">04</span> Сакральные центры. Тибет. Кайлас. Китай</span>
-      <span class="civ-meta">{{ $count := 0 }}{{ range $sakrSections }}{{ $count = add $count (len .RegularPages) }}{{ end }}{{ $count }} materiala</span>
+      <span class="civ-meta">{{ $count := 0 }}{{ range $sakrSections }}{{ $count = add $count (len .RegularPages) }}{{ end }}{{ $count }} statji</span>
     </summary>
     <div class="civ-children">
       {{ range $sakrSections }}
@@ -168,10 +168,10 @@
 {{/* 5. RAZNYE REGIONY */}}
 {{ $regionSections := where .Sections "Title" "in" (slice "Эвенки, чукчи и др. народы Севера" "Отопление в Средние Века в Европе" "Как были построены готически соборы" "На каком языке говорили в ВКЛ" "Америка" "Граф Сен-Жермен. Вне времени и истории") }}
 <div class="civ-branch">
-  <details class="civ-node">
+  <details class="civ-node" open>
     <summary class="civ-summary">
       <span><span class="civ-num">05</span> Разные регионы и личности</span>
-      <span class="civ-meta">{{ $count := 0 }}{{ range $regionSections }}{{ $count = add $count (len .RegularPages) }}{{ end }}{{ $count }} materialov</span>
+      <span class="civ-meta">{{ $count := 0 }}{{ range $regionSections }}{{ $count = add $count (len .RegularPages) }}{{ end }}{{ $count }} statej</span>
     </summary>
     <div class="civ-children">
       {{ range $regionSections }}
@@ -188,10 +188,10 @@
 
 {{/* 6. MEKHANIZMY */}}
 <div class="civ-branch">
-  <details class="civ-node">
+  <details class="civ-node" open>
     <summary class="civ-summary">
       <span><span class="civ-num">06</span> Механизмы. Технологии</span>
-      <span class="civ-meta">2 materiala</span>
+      <span class="civ-meta">2 statji</span>
     </summary>
     <div class="civ-children">
       {{ range where .Pages "Section" "drevnie-tsivilizatsii" }}
