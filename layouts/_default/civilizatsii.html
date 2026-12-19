@@ -163,217 +163,279 @@
 </div>
 </div>
 
-<!-- TREE: Schema razdelov po originale Obsidiana -->
-<div class="tree-section">
-  <div class="container">
-    <div class="tree-glass">
-      <h2 class="tree-title">🗺 Структура раздела</h2>
-      <div class="tree-root">
-        <div class="tree-root-node">
-          <span class="tree-root-icon">🏛</span>
-          <span class="tree-root-name">Древние цивилизации</span>
-          <span class="tree-root-count">{{ len .Sections }} podrazdelov</span>
-        </div>
-        <div class="tree-branches">
+<!-- ATLAS DEREVO: stil Gemini -->
+<div class="civ-atlas">
+  <div class="civ-header">
+    <div class="civ-title">📁 Структура раздела</div>
+    <div class="civ-badge">{{ len .Sections }} podrazdelov</div>
+  </div>
+  <div class="civ-tree">
 
 {{/* 1. FILOSOFIYA */}}
 {{ $filosofiyaSections := where .Sections "Title" "in" (slice "Теория эволюции и синтез") }}
-<div class="tree-branch">
-  <div class="tree-branch-header">
-    <span class="tree-branch-line">├</span>
-    <span class="tree-branch-icon">📁</span>
-    <span class="tree-branch-name" style="cursor:default">01. Философия древней истории</span>
-    <span class="tree-branch-count">{{ range $filosofiyaSections }}{{ add (len .RegularPages) 0 }}{{ end }}</span>
-  </div>
-  <div class="tree-leaves">
-    {{ range where .Sections "Title" "Теория эволюции и синтез" }}
-    <div class="tree-subfolder">
-      <span class="tree-leaf-line">│</span>
-      <span class="tree-branch-icon">📁</span>
-      <a href="{{ .RelPermalink }}" class="tree-branch-name">{{ .Title }}</a>
-    </div>
-    <div class="tree-leaves" style="padding-left:36px">
-      {{ range .RegularPages }}
-      <div class="tree-leaf">
-        <span class="tree-leaf-line">│</span>
-        <span class="tree-leaf-dot">●</span>
-        <a href="{{ .RelPermalink }}" class="tree-leaf-name">{{ .Title }}</a>
+<div class="civ-branch">
+  <details class="civ-node">
+    <summary class="civ-summary">
+      <span><span class="civ-num">01</span> Философия древней истории</span>
+      <span class="civ-meta">{{ range $filosofiyaSections }}{{ len .RegularPages }}{{ end }} materialov</span>
+    </summary>
+    <div class="civ-children">
+      {{ range where .Sections "Title" "Теория эволюции и синтез" }}
+      <div class="civ-sub">
+        <span class="civ-sub-title">📁 <a href="{{ .RelPermalink }}">{{ .Title }}</a></span>
+        {{ range .RegularPages }}
+        <div class="civ-leaf"><a href="{{ .RelPermalink }}">{{ .Title }}</a></div>
+        {{ end }}
       </div>
       {{ end }}
     </div>
-    {{ end }}
-  </div>
+  </details>
 </div>
 
 {{/* 2. ISTOKI */}}
 {{ $istokiSections := where .Sections "Title" "in" (slice "Луна - мать Земли" "II. Теософские концепции" "III. Научные концепции") }}
-<div class="tree-branch">
-  <div class="tree-branch-header">
-    <span class="tree-branch-line">├</span>
-    <span class="tree-branch-icon">📁</span>
-    <span class="tree-branch-name" style="cursor:default">02. Истоки. Теософия. Веды. Наука</span>
-    <span class="tree-branch-count">{{ $count := 0 }}{{ range $istokiSections }}{{ $count = add $count (len .RegularPages) }}{{ end }}{{ $count }}</span>
-  </div>
-  <div class="tree-leaves">
-    {{ range $istokiSections }}
-    <div class="tree-subfolder">
-      <span class="tree-leaf-line">│</span>
-      <span class="tree-branch-icon">📁</span>
-      <a href="{{ .RelPermalink }}" class="tree-branch-name">{{ .Title }}</a>
-      <span class="tree-branch-count">{{ len .RegularPages }}</span>
-    </div>
-    <div class="tree-leaves" style="padding-left:36px">
-      {{ range .RegularPages }}
-      <div class="tree-leaf">
-        <span class="tree-leaf-line">│</span>
-        <span class="tree-leaf-dot">●</span>
-        <a href="{{ .RelPermalink }}" class="tree-leaf-name">{{ .Title }}</a>
+<div class="civ-branch">
+  <details class="civ-node" open>
+    <summary class="civ-summary">
+      <span><span class="civ-num">02</span> Истоки. Теософия. Веды. Наука</span>
+      <span class="civ-meta">{{ $count := 0 }}{{ range $istokiSections }}{{ $count = add $count (len .RegularPages) }}{{ end }}{{ $count }} materialov</span>
+    </summary>
+    <div class="civ-children">
+      {{ range $istokiSections }}
+      <div class="civ-sub">
+        <span class="civ-sub-title">📁 <a href="{{ .RelPermalink }}">{{ .Title }}</a></span>
+        {{ range .RegularPages }}
+        <div class="civ-leaf"><a href="{{ .RelPermalink }}">{{ .Title }}</a></div>
+        {{ end }}
       </div>
       {{ end }}
     </div>
-    {{ end }}
-  </div>
+  </details>
 </div>
 
 {{/* 3. NASLEDNIKI */}}
 {{ $naslednikiSections := where .Sections "Title" "Шумеры" }}
-<div class="tree-branch">
-  <div class="tree-branch-header">
-    <span class="tree-branch-line">├</span>
-    <span class="tree-branch-icon">📁</span>
-    <span class="tree-branch-name" style="cursor:default">03. Наследники Атлантиды</span>
-    <span class="tree-branch-count">{{ range $naslednikiSections }}{{ len .RegularPages }}{{ end }}</span>
-  </div>
-  <div class="tree-leaves">
-    {{ range $naslednikiSections }}
-    <div class="tree-subfolder">
-      <span class="tree-leaf-line">│</span>
-      <span class="tree-branch-icon">📁</span>
-      <a href="{{ .RelPermalink }}" class="tree-branch-name">{{ .Title }}</a>
-    </div>
-    <div class="tree-leaves" style="padding-left:36px">
-      {{ range .RegularPages }}
-      <div class="tree-leaf">
-        <span class="tree-leaf-line">│</span>
-        <span class="tree-leaf-dot">●</span>
-        <a href="{{ .RelPermalink }}" class="tree-leaf-name">{{ .Title }}</a>
+<div class="civ-branch">
+  <details class="civ-node">
+    <summary class="civ-summary">
+      <span><span class="civ-num">03</span> Наследники Атлантиды</span>
+      <span class="civ-meta">{{ range $naslednikiSections }}{{ len .RegularPages }}{{ end }} material</span>
+    </summary>
+    <div class="civ-children">
+      {{ range $naslednikiSections }}
+      <div class="civ-sub">
+        <span class="civ-sub-title">📁 <a href="{{ .RelPermalink }}">{{ .Title }}</a></span>
+        {{ range .RegularPages }}
+        <div class="civ-leaf"><a href="{{ .RelPermalink }}">{{ .Title }}</a></div>
+        {{ end }}
       </div>
       {{ end }}
     </div>
-    {{ end }}
-  </div>
+  </details>
 </div>
 
 {{/* 4. SAKRALNYE CENTRY */}}
 {{ $sakrSections := where .Sections "Title" "in" (slice "Великая Китайская Стена" "Шангри Ла") }}
-<div class="tree-branch">
-  <div class="tree-branch-header">
-    <span class="tree-branch-line">├</span>
-    <span class="tree-branch-icon">📁</span>
-    <span class="tree-branch-name" style="cursor:default">04. Сакральные центры. Тибет. Кайлас. Китай</span>
-    <span class="tree-branch-count">{{ $count := 0 }}{{ range $sakrSections }}{{ $count = add $count (len .RegularPages) }}{{ end }}{{ $count }}</span>
-  </div>
-  <div class="tree-leaves">
-    {{ range $sakrSections }}
-    <div class="tree-subfolder">
-      <span class="tree-leaf-line">│</span>
-      <span class="tree-branch-icon">📁</span>
-      <a href="{{ .RelPermalink }}" class="tree-branch-name">{{ .Title }}</a>
-    </div>
-    <div class="tree-leaves" style="padding-left:36px">
-      {{ range .RegularPages }}
-      <div class="tree-leaf">
-        <span class="tree-leaf-line">│</span>
-        <span class="tree-leaf-dot">●</span>
-        <a href="{{ .RelPermalink }}" class="tree-leaf-name">{{ .Title }}</a>
+<div class="civ-branch">
+  <details class="civ-node">
+    <summary class="civ-summary">
+      <span><span class="civ-num">04</span> Сакральные центры. Тибет. Кайлас. Китай</span>
+      <span class="civ-meta">{{ $count := 0 }}{{ range $sakrSections }}{{ $count = add $count (len .RegularPages) }}{{ end }}{{ $count }} materiala</span>
+    </summary>
+    <div class="civ-children">
+      {{ range $sakrSections }}
+      <div class="civ-sub">
+        <span class="civ-sub-title">📁 <a href="{{ .RelPermalink }}">{{ .Title }}</a></span>
+        {{ range .RegularPages }}
+        <div class="civ-leaf"><a href="{{ .RelPermalink }}">{{ .Title }}</a></div>
+        {{ end }}
       </div>
       {{ end }}
     </div>
-    {{ end }}
-  </div>
+  </details>
 </div>
 
 {{/* 5. RAZNYE REGIONY */}}
 {{ $regionSections := where .Sections "Title" "in" (slice "Эвенки, чукчи и др. народы Севера" "Отопление в Средние Века в Европе" "Как были построены готически соборы" "На каком языке говорили в ВКЛ" "Америка" "Граф Сен-Жермен. Вне времени и истории") }}
-<div class="tree-branch">
-  <div class="tree-branch-header">
-    <span class="tree-branch-line">├</span>
-    <span class="tree-branch-icon">📁</span>
-    <span class="tree-branch-name" style="cursor:default">05. Разные регионы и личности</span>
-    <span class="tree-branch-count">{{ $count := 0 }}{{ range $regionSections }}{{ $count = add $count (len .RegularPages) }}{{ end }}{{ $count }}</span>
-  </div>
-  <div class="tree-leaves">
-    {{ range $regionSections }}
-    <div class="tree-subfolder">
-      <span class="tree-leaf-line">│</span>
-      <span class="tree-branch-icon">📁</span>
-      <a href="{{ .RelPermalink }}" class="tree-branch-name">{{ .Title }}</a>
-      <span class="tree-branch-count">{{ len .RegularPages }}</span>
-    </div>
-    <div class="tree-leaves" style="padding-left:36px">
-      {{ range .RegularPages }}
-      <div class="tree-leaf">
-        <span class="tree-leaf-line">│</span>
-        <span class="tree-leaf-dot">●</span>
-        <a href="{{ .RelPermalink }}" class="tree-leaf-name">{{ .Title }}</a>
+<div class="civ-branch">
+  <details class="civ-node">
+    <summary class="civ-summary">
+      <span><span class="civ-num">05</span> Разные регионы и личности</span>
+      <span class="civ-meta">{{ $count := 0 }}{{ range $regionSections }}{{ $count = add $count (len .RegularPages) }}{{ end }}{{ $count }} materialov</span>
+    </summary>
+    <div class="civ-children">
+      {{ range $regionSections }}
+      <div class="civ-sub">
+        <span class="civ-sub-title">📁 <a href="{{ .RelPermalink }}">{{ .Title }}</a></span>
+        {{ range .RegularPages }}
+        <div class="civ-leaf"><a href="{{ .RelPermalink }}">{{ .Title }}</a></div>
+        {{ end }}
       </div>
       {{ end }}
     </div>
-    {{ end }}
-  </div>
+  </details>
 </div>
 
 {{/* 6. MEKHANIZMY */}}
-{{ $mechSections := where .Sections "Title" "in" (slice "III. Научные концепции") }}{{/* placeholder */}}
-<div class="tree-branch">
-  <div class="tree-branch-header">
-    <span class="tree-branch-line">├</span>
-    <span class="tree-branch-icon">📁</span>
-    <span class="tree-branch-name" style="cursor:default">06. Механизмы. Технологии</span>
-    <span class="tree-branch-count">2</span>
-  </div>
-  <div class="tree-leaves" style="padding-left:24px">
-    {{ range where .RegularPages "Section" "drevnie-tsivilizatsii" }}
-    <div class="tree-leaf">
-      <span class="tree-leaf-line">│</span>
-      <span class="tree-leaf-dot">●</span>
-      <a href="{{ .RelPermalink }}" class="tree-leaf-name">{{ .Title }}</a>
+<div class="civ-branch">
+  <details class="civ-node">
+    <summary class="civ-summary">
+      <span><span class="civ-num">06</span> Механизмы. Технологии</span>
+      <span class="civ-meta">2 materiala</span>
+    </summary>
+    <div class="civ-children">
+      {{ range where .Pages "Section" "drevnie-tsivilizatsii" }}
+      {{ if eq .Kind "page" }}
+      <div class="civ-leaf"><a href="{{ .RelPermalink }}">{{ .Title }}</a></div>
+      {{ end }}
+      {{ end }}
     </div>
-    {{ end }}
-  </div>
+  </details>
 </div>
 
-        </div>
-      </div>
-    </div>
   </div>
 </div>
 
 <style>
-.tree-section{padding:10px 0}
-.tree-glass{background:rgba(0,0,0,.15);border:1px solid var(--line);border-radius:14px;padding:20px 24px;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
-.tree-title{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.1rem;font-weight:600;color:var(--text);margin-bottom:16px}
-.tree-root{margin-bottom:4px}
-.tree-root-node{display:flex;align-items:center;gap:8px;padding:8px 12px;background:rgba(180,83,9,.12);border:1px solid rgba(180,83,9,.25);border-radius:8px;margin-bottom:12px}
-.tree-root-icon{font-size:1.2rem}
-.tree-root-name{font-size:.95rem;font-weight:700;color:var(--text)}
-.tree-root-count{font-size:.72rem;color:var(--muted);margin-left:auto}
-.tree-branches{display:flex;flex-direction:column;gap:2px}
-.tree-branch{display:flex;flex-direction:column}
-.tree-branch-header{display:flex;align-items:center;gap:6px;padding:5px 8px;border-radius:6px;transition:background .2s}
-.tree-branch-header:hover{background:rgba(180,83,9,.08)}
-.tree-branch-line{font-size:.72rem;color:var(--muted);width:12px;font-family:monospace}
-.tree-branch-icon{font-size:.85rem}
-.tree-branch-name{font-size:.82rem;font-weight:600;color:var(--text);text-decoration:none}
-.tree-branch-name:hover{color:var(--accent-base)}
-.tree-branch-count{font-size:.68rem;color:var(--muted);margin-left:auto}
-.tree-leaves{padding-left:24px}
-.tree-leaf{display:flex;align-items:center;gap:6px;padding:2px 8px;border-radius:4px}
-.tree-leaf:hover{background:rgba(180,83,9,.06)}
-.tree-leaf-line{font-size:.65rem;color:var(--muted);width:12px;font-family:monospace}
-.tree-leaf-dot{font-size:.5rem;color:var(--accent-base)}
-.tree-leaf-name{font-size:.75rem;color:var(--text);text-decoration:none;opacity:.85}
-.tree-leaf-name:hover{color:var(--accent-base);opacity:1}
+.civ-atlas {
+  --civ-bg: rgba(12, 9, 6, 0.75);
+  --civ-card: rgba(28, 23, 17, 0.86);
+  --civ-line: rgba(214, 176, 112, 0.55);
+  --civ-gold: #e3be7a;
+  --civ-text: #f3ead8;
+  --civ-muted: #b9aa8e;
+  font-family: system-ui, -apple-system, sans-serif;
+  color: var(--civ-text);
+  background: var(--civ-bg);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  padding: 20px 24px;
+  border-radius: 18px;
+  border: 1px solid rgba(214, 176, 112, 0.2);
+  margin: 14px 0;
+}
+.civ-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid rgba(214, 176, 112, 0.15);
+  margin-bottom: 6px;
+}
+.civ-title { font-size: 18px; font-weight: 700; letter-spacing: 0.02em; }
+.civ-badge {
+  font-size: 11px;
+  color: var(--civ-gold);
+  border: 1px solid rgba(214, 176, 112, 0.35);
+  padding: 3px 10px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+.civ-tree {
+  position: relative;
+  margin-top: 14px;
+  padding-left: 28px;
+}
+.civ-tree::before {
+  content: "";
+  position: absolute;
+  left: 8px;
+  top: 4px;
+  bottom: 10px;
+  width: 2px;
+  background: linear-gradient(to bottom, var(--civ-gold), rgba(214, 176, 112, 0.1));
+}
+.civ-branch {
+  position: relative;
+  margin-bottom: 10px;
+}
+.civ-branch::before {
+  content: "";
+  position: absolute;
+  left: -20px;
+  top: 18px;
+  width: 14px;
+  height: 2px;
+  background: var(--civ-line);
+}
+.civ-branch::after {
+  content: "";
+  position: absolute;
+  left: -9px;
+  top: 11px;
+  width: 6px;
+  height: 6px;
+  border-right: 2px solid var(--civ-gold);
+  border-bottom: 2px solid var(--civ-gold);
+  transform: rotate(-45deg);
+}
+details.civ-node {
+  background: var(--civ-card);
+  border: 1px solid rgba(214, 176, 112, 0.18);
+  border-radius: 10px;
+  overflow: hidden;
+  transition: border-color 0.2s ease;
+}
+details.civ-node[open] {
+  border-color: rgba(227, 190, 122, 0.5);
+}
+summary.civ-summary {
+  list-style: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 14px;
+  font-size: 14px;
+  font-weight: 600;
+}
+summary.civ-summary::-webkit-details-marker { display: none; }
+summary.civ-summary:hover { background: rgba(214, 176, 112, 0.05); }
+.civ-num {
+  color: var(--civ-gold);
+  font-variant-numeric: tabular-nums;
+  margin-right: 6px;
+  font-size: 13px;
+}
+.civ-meta {
+  font-size: 11px;
+  color: var(--civ-muted);
+  white-space: nowrap;
+}
+.civ-children {
+  padding: 6px 14px 12px 28px;
+  border-top: 1px dashed rgba(214, 176, 112, 0.15);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.civ-sub { margin-bottom: 2px; }
+.civ-sub-title { font-size: 13px; color: var(--civ-text); display: block; margin-bottom: 2px; }
+.civ-sub-title a { color: var(--civ-text); text-decoration: none; }
+.civ-sub-title a:hover { color: var(--civ-gold); }
+.civ-leaf {
+  position: relative;
+  font-size: 13px;
+  padding: 2px 0 2px 16px;
+  color: var(--civ-muted);
+}
+.civ-leaf::before {
+  content: "\2192";
+  position: absolute;
+  left: 0;
+  color: var(--civ-gold);
+  font-size: 12px;
+}
+.civ-leaf a { color: var(--civ-muted); text-decoration: none; }
+.civ-leaf a:hover { color: var(--civ-gold); }
+@media(max-width:600px){
+  .civ-atlas{padding:14px 16px}
+  .civ-tree{padding-left:20px}
+  .civ-title{font-size:16px}
+  summary.civ-summary{font-size:13px;padding:8px 12px}
+}
 </style>
 
 <footer class="page-footer">
