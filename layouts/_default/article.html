@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="ru-ru" data-theme="light">
 <head>
 <meta charset="utf-8">
@@ -448,9 +448,9 @@ a:hover{color:var(--accent-gold-hover)}
     <!-- ===== УВЕДОМЛЕНИЕ О ЧУЖОМ МАТЕРИАЛЕ ===== -->
     {{ if eq .Params.format "foreign" }}
     <div class="foreign-notice">
-      <strong>📎 Внешний источник</strong>
-      Этот материал не является авторским. Источник: <a href="{{ .Params.source_url | default "#" }}" target="_blank" rel="noopener">{{ .Params.source_name | default "не указан" }}</a>
-      {{ with .Params.source_date }} · Опубликовано: {{ . }}{{ end }}
+      <strong>📎 Внешний материал</strong>
+      <span>Источник: <a href="{{ .Params.source_url | default "#" }}" target="_blank" rel="noopener" style="color:var(--accent-gold);text-decoration:underline">{{ .Params.source_name | default "не указан" }}</a>{{ with .Params.source_date }} · {{ . }}{{ end }}</span>
+      {{ if .Params.video }}<span style="display:block;margin-top:6px;font-size:.78rem">🎬 Статья сопровождается видео. Смотрите ниже или переходите к тексту.</span>{{ end }}
     </div>
     {{ end }}
 
