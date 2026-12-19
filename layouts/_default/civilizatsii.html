@@ -180,6 +180,14 @@
         {{ range .RegularPages }}
         <div class="civ-leaf"><a href="{{ .RelPermalink }}">{{ .Title }}</a></div>
         {{ end }}
+        {{ range .Sections }}
+        <div class="civ-sub-sub">
+          <span class="civ-sub-title">◇ <a href="{{ .RelPermalink }}">{{ .Title }}</a></span>
+          {{ range .RegularPages }}
+          <div class="civ-leaf"><a href="{{ .RelPermalink }}">{{ .Title }}</a></div>
+          {{ end }}
+        </div>
+        {{ end }}
       </div>
       {{ end }}
     </div>
@@ -350,6 +358,7 @@ summary.civ-summary:hover { background: rgba(214, 176, 112, 0.05); }
   gap: 6px;
 }
 .civ-sub { margin-bottom: 2px; }
+.civ-sub-sub { padding-left: 16px; margin-bottom: 2px; }
 .civ-sub-title { font-size: 13px; color: var(--civ-text); display: block; margin-bottom: 2px; }
 .civ-sub-title a { color: var(--civ-text); text-decoration: none; }
 .civ-sub-title a:hover { color: var(--civ-gold); }
