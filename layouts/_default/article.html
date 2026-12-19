@@ -348,12 +348,12 @@ a:hover{color:var(--accent-gold-hover)}
     {{ end }}
 
     <!-- Содержание (TOC) — генерируется JS -->
-    {{ if .WordCount | gt 300 }}
+    {{ $showToc := true }}
     <div class="sidebar-block" id="tocBlock">
       <div class="sidebar-block-title">📋 Содержание</div>
       <nav id="toc"></nav>
     </div>
-    {{ end }}
+    
 
     <!-- Связанные статьи -->
     {{ with .Parent }}
@@ -377,7 +377,7 @@ a:hover{color:var(--accent-gold-hover)}
       <div class="sidebar-block-title">🏷 Теги</div>
       <div class="tag-list">
         {{ range . }}
-        <span class="tag">{{ . }}</span>
+        <a href="{{ "/tags/" | relLangURL }}{{ . | urlize }}/" class="tag">{{ . }}</a>
         {{ end }}
       </div>
     </div>
