@@ -44,9 +44,23 @@
 </a>
 <h1 class="hero-title" style="color:#B45309">ДРЕВНИЕ ЦИВИЛИЗАЦИИ</h1>
 </div>
-<div class="hero-text-block">
-<p class="hero-slogan">Исследование скрытых механизмов истории, сакральной географии и утерянных знаний человечества</p>
-<p class="hero-desc">От палимпсеста древних традиций к целостной картине планетарного развития. Синтез теософии, ведической хронологии, научных данных и духовного опыта для вскрытия истинных механизмов эволюции цивилизаций.</p>
+<div class="hero-icons">
+  <a href="#" class="hero-icon" data-filter="simvolizm" title="Символизм, циклы, сакральные знаки">
+    <span class="hero-icon-symbol">⟳</span>
+    <span class="hero-icon-label">Символизм</span>
+  </a>
+  <a href="#" class="hero-icon" data-filter="filosofiya" title="Философия, теософия, синтез учений">
+    <span class="hero-icon-symbol">⎔</span>
+    <span class="hero-icon-label">Философия</span>
+  </a>
+  <a href="#" class="hero-icon" data-filter="zagadki" title="Загадки, аномалии, белые пятна истории">
+    <span class="hero-icon-symbol">◐</span>
+    <span class="hero-icon-label">Загадки</span>
+  </a>
+  <a href="#" class="hero-icon" data-filter="tekhnologii" title="Технологии древних, механизмы, инженерия">
+    <span class="hero-icon-symbol">⚙</span>
+    <span class="hero-icon-label">Технологии</span>
+  </a>
 </div>
 </div>
 
@@ -404,6 +418,19 @@ summary.civ-summary:hover { background: rgba(214, 176, 112, 0.05); }
 
 
 <!-- Блок методологии (оптика) -->
+<!-- BRONZE PLATE -->
+<div class="bronze-plate">
+  <div class="bronze-plate-content">
+    <div class="bronze-plate-text">Исследование скрытых механизмов истории, сакральной географии и утерянных знаний человечества. От палимпсеста древних традиций к целостной картине планетарного развития. Синтез теософии, ведической хронологии, научных данных и духовного опыта для вскрытия истинных механизмов эволюции цивилизаций.</div>
+  </div>
+</div>
+
+<style>
+.bronze-plate{margin:14px 0 10px 0}
+.bronze-plate-content{background:rgba(180,83,9,.08);border:1px solid rgba(214,176,112,.15);border-radius:10px;padding:14px 18px;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.bronze-plate-text{font-size:13px;color:#b9aa8e;line-height:1.5;font-style:italic}
+</style>
+
 <!-- PLASHKI -->
 <div class="civ-cards">
   <div class="civ-card">
@@ -682,6 +709,14 @@ html,body{color:var(--text);transition:color .3s}
 .media-card{padding:10px}
 .sub-grid-3{grid-template-columns:1fr}
 }
+
+.hero-icons{display:flex;gap:12px;flex-wrap:wrap;margin-top:8px}
+.hero-icon{display:flex;flex-direction:column;align-items:center;gap:4px;padding:10px 14px;background:rgba(255,255,255,.15);border:1px solid rgba(80,50,20,.1);border-radius:10px;text-decoration:none;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);transition:all .2s;min-width:80px}
+.hero-icon:hover{background:rgba(255,255,255,.25);transform:translateY(-2px)}
+.hero-icon-symbol{font-size:24px;color:#1A0F08;line-height:1}
+.hero-icon-label{font-size:10px;color:#3D2A1A;font-weight:600;letter-spacing:.3px;text-transform:uppercase}
+@media(max-width:600px){.hero-icons{gap:8px}.hero-icon{min-width:60px;padding:8px 10px}.hero-icon-symbol{font-size:20px}}
+
 </style>
 <script>
 (function(){var r=document.documentElement;var b=document.getElementById('themeToggle');var s=localStorage.getItem('gelios-theme');var t=s||'light';r.dataset.theme=t;b.textContent=t==='light'?'☀️':'🌙';b.addEventListener('click',function(){var n=r.dataset.theme==='light'?'dark':'light';r.dataset.theme=n;b.textContent=n==='light'?'☀️':'🌙';localStorage.setItem('gelios-theme',n)})})();
