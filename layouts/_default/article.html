@@ -465,25 +465,25 @@ a:hover{color:var(--accent-gold-hover)}
     (function(){
       const body = document.querySelector('.article-body.dialogue-format');
       if(!body) return;
-      // Оборачиваем блоки с **Speaker:** в структуру диалога
+      // Оборачиваем блоки с <strong>Speaker:</strong> в структуру диалога
       const paragraphs = body.querySelectorAll('p');
       paragraphs.forEach(p => {
-        const text = p.textContent.trim();
-        const nickMatch = text.match(/^\*\*Николай:\*\*/);
-        const aiMatch = text.match(/^\*\*DeepSeek[^:]*:\*\*/);
-        if(nickMatch || aiMatch){
-          const isNick = !!nickMatch;
-          const div = document.createElement('div');
-          div.className = 'dialogue-turn ' + (isNick ? 'nick' : 'ai');
-          const speaker = document.createElement('div');
-          speaker.className = 'speaker ' + (isNick ? 'nick' : 'ai');
-          speaker.textContent = isNick ? '🧑 Николай' : '🤖 DeepSeek';
-          div.appendChild(speaker);
-          const content = document.createElement('div');
-          content.innerHTML = p.innerHTML.replace(/^\*\*Николай:\*\* */,'').replace(/^\*\*DeepSeek[^:]*:\*\* */,'');
-          div.appendChild(content);
-          p.replaceWith(div);
-        }
+        const strong = p.querySelector('strong');
+        if(!strong) return;
+        const strongText = strong.textContent.trim();
+        const isNick = strongText.startsWith('Николай');
+        const isAi = strongText.startsWith('DeepSeek');
+        if(!isNick && !isAi) return;
+        const div = document.createElement('div');
+        div.className = 'dialogue-turn ' + (isNick ? 'nick' : 'ai');
+        const speaker = document.createElement('div');
+        speaker.className = 'speaker ' + (isNick ? 'nick' : 'ai');
+        speaker.textContent = isNick ? '🧑 Николай' : '🤖 DeepSeek';
+        div.appendChild(speaker);
+        const content = document.createElement('div');
+        content.innerHTML = p.innerHTML.replace(strong.outerHTML, '').trim();
+        div.appendChild(content);
+        p.replaceWith(div);
       });
     })();
     </script>
