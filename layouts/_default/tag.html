@@ -3,7 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{{ if eq .Kind "taxonomy" }}{{ .Title }}{{ else }}Теги{{ end }} | ГЕЛИОС</title>
+<title>{{ if eq .Kind "taxonomy" }}Тег: {{ .Title }}{{ else }}Все теги{{ end }} | ГЕЛИОС</title>
+<meta name="description" content="Статьи по тегу {{ .Title }} на портале ГЕЛИОС">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -17,19 +18,25 @@ a{color:#D49A3D;text-decoration:none}
 a:hover{color:#E5B85A}
 .container{max-width:1000px;margin:0 auto;padding:24px}
 h1{font-family:var(--font-serif);font-size:2rem;color:#B45309;margin:0 0 24px}
-.tag-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px}
-.tag-card{background:var(--panel);border:1px solid var(--border);border-radius:var(--radius-sm);padding:14px 16px;transition:border-color var(--transition)}
-.tag-card:hover{border-color:#D49A3D}
-.tag-card .count{font-size:.78rem;color:var(--text-muted)}
-.tag-card a{font-size:.92rem;font-weight:600;display:block;color:var(--text)}
-.tag-card a:hover{color:#D49A3D}
-.article-list{margin-top:16px}
-.article-item{padding:8px 0;border-bottom:1px solid var(--border)}
-.article-item a{font-size:.92rem;color:var(--text)}
-.article-item a:hover{color:#D49A3D}
 .breadcrumbs{font-size:.82rem;color:var(--text-muted);margin-bottom:16px}
 .breadcrumbs a{color:var(--text-muted)}
 .breadcrumbs a:hover{color:#D49A3D}
+
+/* Список тегов на /tags/ */
+.tag-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px;margin-top:16px}
+.tag-card{background:var(--panel);border:1px solid var(--border);border-radius:var(--radius-sm);padding:14px 16px;transition:border-color var(--transition)}
+.tag-card:hover{border-color:#D49A3D}
+.tag-card .count{font-size:.78rem;color:var(--text-muted);margin-top:4px}
+.tag-card a{font-size:.92rem;font-weight:600;display:block;color:var(--text)}
+.tag-card a:hover{color:#D49A3D}
+
+/* Список статей на /tags/тег/ */
+.article-list{margin-top:16px;display:flex;flex-direction:column;gap:8px}
+.article-item{background:var(--panel);border:1px solid var(--border);border-radius:var(--radius-sm);padding:12px 16px;transition:border-color var(--transition)}
+.article-item:hover{border-color:#D49A3D}
+.article-item a{font-size:.92rem;font-weight:500;color:var(--text);display:block}
+.article-item a:hover{color:#D49A3D}
+.article-item .meta{font-size:.78rem;color:var(--text-muted);margin-top:4px}
 </style>
 </head>
 <body>
@@ -37,21 +44,30 @@ h1{font-family:var(--font-serif);font-size:2rem;color:#B45309;margin:0 0 24px}
   <div class="breadcrumbs">
     <a href="/">Главная</a> / 
     <a href="/navigator/">Оглавление</a> / 
-    {{ if eq .Kind "taxonomy" }}Тег: {{ .Title }}{{ else }}Все теги{{ end }}
+    {{ if eq .Kind "taxonomy" }}<a href="/tags/">Теги</a> / {{ .Title }}{{ else }}Все теги{{ end }}
   </div>
   <h1>{{ if eq .Kind "taxonomy" }}🏷 {{ .Title }}{{ else }}🏷 Все теги{{ end }}</h1>
+
   {{ if eq .Kind "taxonomy" }}
+    {{/* Страница конкретного тега: /tags/тег/ */}}
     <div class="article-list">
     {{ range .Pages }}
-      <div class="article-item"><a href="{{ .RelPermalink }}">{{ .Title }}</a></div>
+      <div class="article-item">
+        <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+        <div class="meta">{{ .ReadingTime }} мин · {{ .WordCount }} слов</div>
+      </div>
+    {{ else }}
+      <p>Нет статей с этим тегом.</p>
     {{ end }}
     </div>
   {{ else }}
+    {{/* Страница всех тегов: /tags/ */}}
+    {{ $tags := .Site.Taxonomies.tags }}
     <div class="tag-grid">
-    {{ range .Pages.ByTitle }}
+    {{ range $name, $taxonomy := $tags.Alphabetical }}
       <div class="tag-card">
-        <a href="{{ .RelPermalink }}">{{ .Title }}</a>
-        <div class="count">{{ len .Pages }} статей</div>
+        <a href="{{ $taxonomy.Page.RelPermalink }}">{{ $taxonomy.Page.Title }}</a>
+        <div class="count">{{ $taxonomy.Count }} статей</div>
       </div>
     {{ end }}
     </div>
