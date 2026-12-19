@@ -163,7 +163,7 @@
 </div>
 </div>
 
-<!-- TREE: Schema razdelov -->
+<!-- TREE: Schema razdelov po originale Obsidiana -->
 <div class="tree-section">
   <div class="container">
     <div class="tree-glass">
@@ -172,30 +172,177 @@
         <div class="tree-root-node">
           <span class="tree-root-icon">🏛</span>
           <span class="tree-root-name">Drevnie civilizacii</span>
-          <span class="tree-root-count">{{ len .Sections }} tem</span>
+          <span class="tree-root-count">{{ len .Sections }} podrazdelov</span>
         </div>
         <div class="tree-branches">
-          {{ range .Sections }}
-          <div class="tree-branch">
-            <div class="tree-branch-header">
-              <span class="tree-branch-line">├</span>
-              <span class="tree-branch-icon">📁</span>
-              <a href="{{ .RelPermalink }}" class="tree-branch-name">{{ .Title }}</a>
-              <span class="tree-branch-count">{{ len .RegularPages }} st</span>
-            </div>
-            {{ if .RegularPages }}
-            <div class="tree-leaves">
-              {{ range .RegularPages }}
-              <div class="tree-leaf">
-                <span class="tree-leaf-line">│</span>
-                <span class="tree-leaf-dot">●</span>
-                <a href="{{ .RelPermalink }}" class="tree-leaf-name">{{ .Title }}</a>
-              </div>
-              {{ end }}
-            </div>
-            {{ end }}
-          </div>
-          {{ end }}
+
+{{/* 1. FILOSOFIYA */}}
+{{ $filosofiyaSections := where .Sections "Title" "in" (slice "Теория эволюции и синтез") }}
+<div class="tree-branch">
+  <div class="tree-branch-header">
+    <span class="tree-branch-line">├</span>
+    <span class="tree-branch-icon">📁</span>
+    <span class="tree-branch-name" style="cursor:default">01. Filosofiya drevnej istorii</span>
+    <span class="tree-branch-count">{{ range $filosofiyaSections }}{{ add (len .RegularPages) 0 }}{{ end }}</span>
+  </div>
+  <div class="tree-leaves">
+    {{ range where .Sections "Title" "Теория эволюции и синтез" }}
+    <div class="tree-subfolder">
+      <span class="tree-leaf-line">│</span>
+      <span class="tree-branch-icon">📁</span>
+      <a href="{{ .RelPermalink }}" class="tree-branch-name">Teoriya evolyucii i sintez</a>
+    </div>
+    <div class="tree-leaves" style="padding-left:36px">
+      {{ range .RegularPages }}
+      <div class="tree-leaf">
+        <span class="tree-leaf-line">│</span>
+        <span class="tree-leaf-dot">●</span>
+        <a href="{{ .RelPermalink }}" class="tree-leaf-name">{{ .Title }}</a>
+      </div>
+      {{ end }}
+    </div>
+    {{ end }}
+  </div>
+</div>
+
+{{/* 2. ISTOKI */}}
+{{ $istokiSections := where .Sections "Title" "in" (slice "Луна - мать Земли" "II. Теософские концепции" "III. Научные концепции") }}
+<div class="tree-branch">
+  <div class="tree-branch-header">
+    <span class="tree-branch-line">├</span>
+    <span class="tree-branch-icon">📁</span>
+    <span class="tree-branch-name" style="cursor:default">02. Istoki. Teosofiya. Vedy. Nauka</span>
+    <span class="tree-branch-count">{{ $count := 0 }}{{ range $istokiSections }}{{ $count = add $count (len .RegularPages) }}{{ end }}{{ $count }}</span>
+  </div>
+  <div class="tree-leaves">
+    {{ range $istokiSections }}
+    <div class="tree-subfolder">
+      <span class="tree-leaf-line">│</span>
+      <span class="tree-branch-icon">📁</span>
+      <a href="{{ .RelPermalink }}" class="tree-branch-name">{{ .Title }}</a>
+      <span class="tree-branch-count">{{ len .RegularPages }}</span>
+    </div>
+    <div class="tree-leaves" style="padding-left:36px">
+      {{ range .RegularPages }}
+      <div class="tree-leaf">
+        <span class="tree-leaf-line">│</span>
+        <span class="tree-leaf-dot">●</span>
+        <a href="{{ .RelPermalink }}" class="tree-leaf-name">{{ .Title }}</a>
+      </div>
+      {{ end }}
+    </div>
+    {{ end }}
+  </div>
+</div>
+
+{{/* 3. NASLEDNIKI */}}
+{{ $naslednikiSections := where .Sections "Title" "Шумеры" }}
+<div class="tree-branch">
+  <div class="tree-branch-header">
+    <span class="tree-branch-line">├</span>
+    <span class="tree-branch-icon">📁</span>
+    <span class="tree-branch-name" style="cursor:default">03. Nasledniki Atlantidy</span>
+    <span class="tree-branch-count">{{ range $naslednikiSections }}{{ len .RegularPages }}{{ end }}</span>
+  </div>
+  <div class="tree-leaves">
+    {{ range $naslednikiSections }}
+    <div class="tree-subfolder">
+      <span class="tree-leaf-line">│</span>
+      <span class="tree-branch-icon">📁</span>
+      <a href="{{ .RelPermalink }}" class="tree-branch-name">{{ .Title }}</a>
+    </div>
+    <div class="tree-leaves" style="padding-left:36px">
+      {{ range .RegularPages }}
+      <div class="tree-leaf">
+        <span class="tree-leaf-line">│</span>
+        <span class="tree-leaf-dot">●</span>
+        <a href="{{ .RelPermalink }}" class="tree-leaf-name">{{ .Title }}</a>
+      </div>
+      {{ end }}
+    </div>
+    {{ end }}
+  </div>
+</div>
+
+{{/* 4. SAKRALNYE CENTRY */}}
+{{ $sakrSections := where .Sections "Title" "in" (slice "Великая Китайская Стена" "Шангри Ла") }}
+<div class="tree-branch">
+  <div class="tree-branch-header">
+    <span class="tree-branch-line">├</span>
+    <span class="tree-branch-icon">📁</span>
+    <span class="tree-branch-name" style="cursor:default">04. Sakralnye centry. Tibet. Kajlas. Kitaj</span>
+    <span class="tree-branch-count">{{ $count := 0 }}{{ range $sakrSections }}{{ $count = add $count (len .RegularPages) }}{{ end }}{{ $count }}</span>
+  </div>
+  <div class="tree-leaves">
+    {{ range $sakrSections }}
+    <div class="tree-subfolder">
+      <span class="tree-leaf-line">│</span>
+      <span class="tree-branch-icon">📁</span>
+      <a href="{{ .RelPermalink }}" class="tree-branch-name">{{ .Title }}</a>
+    </div>
+    <div class="tree-leaves" style="padding-left:36px">
+      {{ range .RegularPages }}
+      <div class="tree-leaf">
+        <span class="tree-leaf-line">│</span>
+        <span class="tree-leaf-dot">●</span>
+        <a href="{{ .RelPermalink }}" class="tree-leaf-name">{{ .Title }}</a>
+      </div>
+      {{ end }}
+    </div>
+    {{ end }}
+  </div>
+</div>
+
+{{/* 5. RAZNYE REGIONY */}}
+{{ $regionSections := where .Sections "Title" "in" (slice "Эвенки, чукчи и др. народы Севера" "Отопление в Средние Века в Европе" "Как были построены готически соборы" "На каком языке говорили в ВКЛ" "Америка" "Граф Сен-Жермен. Вне времени и истории") }}
+<div class="tree-branch">
+  <div class="tree-branch-header">
+    <span class="tree-branch-line">├</span>
+    <span class="tree-branch-icon">📁</span>
+    <span class="tree-branch-name" style="cursor:default">05. Raznye regiony i lichnosti</span>
+    <span class="tree-branch-count">{{ $count := 0 }}{{ range $regionSections }}{{ $count = add $count (len .RegularPages) }}{{ end }}{{ $count }}</span>
+  </div>
+  <div class="tree-leaves">
+    {{ range $regionSections }}
+    <div class="tree-subfolder">
+      <span class="tree-leaf-line">│</span>
+      <span class="tree-branch-icon">📁</span>
+      <a href="{{ .RelPermalink }}" class="tree-branch-name">{{ .Title }}</a>
+      <span class="tree-branch-count">{{ len .RegularPages }}</span>
+    </div>
+    <div class="tree-leaves" style="padding-left:36px">
+      {{ range .RegularPages }}
+      <div class="tree-leaf">
+        <span class="tree-leaf-line">│</span>
+        <span class="tree-leaf-dot">●</span>
+        <a href="{{ .RelPermalink }}" class="tree-leaf-name">{{ .Title }}</a>
+      </div>
+      {{ end }}
+    </div>
+    {{ end }}
+  </div>
+</div>
+
+{{/* 6. MEKHANIZMY */}}
+{{ $mechSections := where .Sections "Title" "in" (slice "III. Научные концепции") }}{{/* placeholder */}}
+<div class="tree-branch">
+  <div class="tree-branch-header">
+    <span class="tree-branch-line">├</span>
+    <span class="tree-branch-icon">📁</span>
+    <span class="tree-branch-name" style="cursor:default">06. Mekhanizmy. Tekhnologii</span>
+    <span class="tree-branch-count">2</span>
+  </div>
+  <div class="tree-leaves" style="padding-left:24px">
+    {{ range where .RegularPages "Section" "drevnie-tsivilizatsii" }}
+    <div class="tree-leaf">
+      <span class="tree-leaf-line">│</span>
+      <span class="tree-leaf-dot">●</span>
+      <a href="{{ .RelPermalink }}" class="tree-leaf-name">{{ .Title }}</a>
+    </div>
+    {{ end }}
+  </div>
+</div>
+
         </div>
       </div>
     </div>
