@@ -97,7 +97,6 @@
       </div>
       <div class="civ-badge">{{ len .Sections }} razdelov · 26 statej</div>
     </div>
-    <p class="civ-hero-desc">Исследование скрытых механизмов истории, сакральной географии и утерянных знаний человечества. От палимпсеста древних традиций к целостной картине планетарного развития. Синтез теософии, ведической хронологии, научных данных и духовного опыта для вскрытия истинных механизмов эволюции цивилизаций.</p>
     <div style="font-size:11px;color:var(--civ-muted);margin-top:4px;">Нажмите на заголовок, чтобы развернуть все разделы →</div>
   </div>
   <div class="civ-tree">
@@ -424,7 +423,10 @@ summary.civ-summary:hover { background: rgba(214, 176, 112, 0.05); }
 
 
 
-<!-- Блок методологии (оптика) -->
+  <!-- BOTTOM DESC -->
+  <div class="civ-bottom-desc">
+    <div class="civ-bottom-text">Исследование скрытых механизмов истории, сакральной географии и утерянных знаний человечества. От палимпсеста древних традиций к целостной картине планетарного развития. Синтез теософии, ведической хронологии, научных данных и духовного опыта для вскрытия истинных механизмов эволюции цивилизаций.</div>
+  </div>
 
 <!-- PLASHKI -->
 <div class="civ-cards">
@@ -483,31 +485,6 @@ summary.civ-summary:hover { background: rgba(214, 176, 112, 0.05); }
 @media(max-width:700px){.civ-cards{grid-template-columns:1fr}}
 </style>
 
-<div class="section-wrap" id="methodology">
-<div class="section-content">
-<div class="methodology-block">
-<div class="methodology-header">
-<span class="methodology-star">★</span>
-<span class="methodology-badge">ОПТИКА И МЕТОДОЛОГИЯ РАЗДЕЛА</span>
-</div>
-<p class="methodology-desc">Палимпсест: наложение культурных слоёв • Энтропийная бритва: отсечение мифов • Выравнивание хронологических шкал и резонанс артефактов. Поиск внутренних закономерностей и механизмов эволюции человечества и сознания через синтез теософии, ведической традиции, науки и метаистории.</p>
-<a href="#" class="methodology-link">Подробнее о методе исследования →</a>
-</div>
-
-<!-- Сетка подразделов: 3 колонки -->
-<div class="sub-grid sub-grid-3" id="directions">
-{{ $subs := sort .Sections ".Params.weight" "asc" }}
-{{ range $subs }}
-<a href="{{ .RelPermalink }}" class="sub-card" style="border-color:#B45309">
-<span class="sub-number">{{ .Title }}</span>
-<span class="sub-status">{{ if gt (len .RegularPages) 0 }}{{ len .RegularPages }} статей{{ else }}{{ end }}</span>
-</a>
-{{ end }}
-</div>
-</div>
-</div>
-
-<!-- Флагманские узлы и книги -->
 <div class="bottom-triad" id="books">
 <div class="triad-col col-concepts">
 <h2 class="triad-heading">📚 ФЛАГМАНСКИЕ УЗЛЫ И КНИГИ В РАБОТЕ</h2>
@@ -638,15 +615,15 @@ html,body{color:var(--text);transition:color .3s}
 .media-icon-big{font-size:1.8rem;color:#3D2A1A;text-align:center;margin:4px 0}
 .media-lib-link{font-size:.72rem;color:#6B4423;text-decoration:none}
 
-.section-wrap{padding:20px 0}
+
 .section-content{display:flex;flex-direction:column;gap:14px}
-.methodology-block{background:rgba(20,10,5,.6);border:1px solid rgba(180,83,9,.15);border-radius:12px;padding:16px 20px;backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px)}
-.methodology-header{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:8px}
-.methodology-star{font-size:1rem;color:rgba(255,250,240,.95)}
-.methodology-badge{font-weight:700;font-size:1rem;letter-spacing:.5px;color:rgba(255,250,240,.95)}
-.methodology-desc{font-size:.9rem;color:rgba(255,250,240,.8);line-height:1.5}
-.methodology-link{font-size:.85rem;color:#D49A3D;text-decoration:none;font-weight:500;display:inline-block;margin-top:8px;transition:color .2s}
-.methodology-link:hover{color:#E5B85A}
+
+
+
+
+
+
+
 .sub-grid{display:grid;gap:12px}
 .sub-grid-3{grid-template-columns:repeat(3,1fr)}
 .sub-card{display:flex;flex-direction:column;align-items:center;justify-content:center;padding:22px 14px;min-height:95px;background:rgba(0,0,0,.2);border:1px solid;border-radius:12px;text-decoration:none;color:var(--text);text-align:center;line-height:1.25;font-weight:500;transition:all .3s;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
@@ -712,6 +689,10 @@ html,body{color:var(--text);transition:color .3s}
 .hero-icon:hover .hero-icon-img{opacity:1;transform:scale(1.1)}
 .hero-icon-label{font-size:10px;color:#5A3A1A;font-weight:600;letter-spacing:.4px;text-transform:uppercase;margin-top:2px}
 @media(max-width:600px){.hero-icons{gap:10px}.hero-icon{min-width:80px;padding:10px 14px}.hero-icon-img{width:70px;height:70px}}
+
+
+.civ-bottom-desc{margin:10px 0 8px 0;padding:14px 20px;background:rgba(180,83,9,.06);border:1px solid rgba(214,176,112,.12);border-radius:12px;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.civ-bottom-text{font-size:13px;color:#b9aa8e;line-height:1.6;text-align:center;font-style:italic;max-width:800px;margin:0 auto}
 
 </style>
 <script>
