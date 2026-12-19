@@ -84,7 +84,7 @@
 {{/* 1. FILOSOFIYA */}}
 {{ $filosofiyaSections := where .Sections "Title" "in" (slice "Теория эволюции и синтез") }}
 <div class="civ-branch">
-  <details class="civ-node" open>
+  <details class="civ-node">
     <summary class="civ-summary">
       <span><span class="civ-num">01</span> Философия древней истории</span>
       <span class="civ-meta">6 statej</span>
@@ -105,7 +105,7 @@
 {{/* 2. ISTOKI */}}
 {{ $istokiSections := where .Sections "Title" "in" (slice "Луна - мать Земли" "II. Теософские концепции" "III. Научные концепции") }}
 <div class="civ-branch">
-  <details class="civ-node" open>
+  <details class="civ-node">
     <summary class="civ-summary">
       <span><span class="civ-num">02</span> Истоки. Теософия. Веды. Наука</span>
       <span class="civ-meta">{{ $count := 0 }}{{ range $istokiSections }}{{ $count = add $count (len .RegularPages) }}{{ end }}{{ $count }} statej</span>
@@ -126,7 +126,7 @@
 {{/* 3. NASLEDNIKI */}}
 {{ $naslednikiSections := where .Sections "Title" "Шумеры" }}
 <div class="civ-branch">
-  <details class="civ-node" open>
+  <details class="civ-node">
     <summary class="civ-summary">
       <span><span class="civ-num">03</span> Наследники Атлантиды</span>
       <span class="civ-meta">{{ range $naslednikiSections }}{{ len .RegularPages }}{{ end }} statja</span>
@@ -147,7 +147,7 @@
 {{/* 4. SAKRALNYE CENTRY */}}
 {{ $sakrSections := where .Sections "Title" "in" (slice "Великая Китайская Стена" "Шангри Ла") }}
 <div class="civ-branch">
-  <details class="civ-node" open>
+  <details class="civ-node">
     <summary class="civ-summary">
       <span><span class="civ-num">04</span> Сакральные центры. Тибет. Кайлас. Китай</span>
       <span class="civ-meta">{{ $count := 0 }}{{ range $sakrSections }}{{ $count = add $count (len .RegularPages) }}{{ end }}{{ $count }} statji</span>
@@ -168,7 +168,7 @@
 {{/* 5. RAZNYE REGIONY */}}
 {{ $regionSections := where .Sections "Title" "in" (slice "Эвенки, чукчи и др. народы Севера" "Отопление в Средние Века в Европе" "Как были построены готически соборы" "На каком языке говорили в ВКЛ" "Америка" "Граф Сен-Жермен. Вне времени и истории") }}
 <div class="civ-branch">
-  <details class="civ-node" open>
+  <details class="civ-node">
     <summary class="civ-summary">
       <span><span class="civ-num">05</span> Разные регионы и личности</span>
       <span class="civ-meta">{{ $count := 0 }}{{ range $regionSections }}{{ $count = add $count (len .RegularPages) }}{{ end }}{{ $count }} statej</span>
@@ -188,7 +188,7 @@
 
 {{/* 6. MEKHANIZMY */}}
 <div class="civ-branch">
-  <details class="civ-node" open>
+  <details class="civ-node">
     <summary class="civ-summary">
       <span><span class="civ-num">06</span> Механизмы. Технологии</span>
       <span class="civ-meta">2 statji</span>
@@ -204,6 +204,28 @@
 </div>
 
   </div>
+
+<script>
+(function(){
+  var toggle = document.getElementById('civToggle');
+  var icon = document.getElementById('civToggleIcon');
+  if (!toggle) return;
+  var allDetails = toggle.parentElement.querySelectorAll('details.civ-node');
+  var expanded = false;
+  
+  toggle.addEventListener('click', function(){
+    expanded = !expanded;
+    allDetails.forEach(function(d){
+      if (expanded) {
+        d.setAttribute('open', '');
+      } else {
+        d.removeAttribute('open');
+      }
+    });
+    icon.style.transform = expanded ? 'rotate(90deg)' : 'rotate(0deg)';
+  });
+})();
+</script>
 </div>
 
 <style>
@@ -229,9 +251,15 @@
   justify-content: space-between;
   align-items: center;
   gap: 12px;
-  padding-bottom: 14px;
-  border-bottom: 1px solid rgba(214, 176, 112, 0.15);
-  margin-bottom: 6px;
+  padding: 12px 16px;
+  background: rgba(180, 83, 9, 0.12);
+  border: 1px solid rgba(214, 176, 112, 0.2);
+  border-radius: 10px;
+  margin-bottom: 12px;
+  transition: background 0.2s;
+}
+.civ-header:hover {
+  background: rgba(180, 83, 9, 0.2);
 }
 .civ-title { font-size: 18px; font-weight: 700; letter-spacing: 0.02em; }
 .civ-badge {
@@ -258,24 +286,24 @@
 }
 .civ-branch {
   position: relative;
-  margin-bottom: 10px;
+  margin-bottom: 12px;
 }
 .civ-branch::before {
   content: "";
   position: absolute;
-  left: -28px;
+  left: -34px;
   top: 18px;
-  width: 22px;
+  width: 28px;
   height: 2px;
   background: var(--civ-line);
 }
 .civ-branch::after {
   content: "";
   position: absolute;
-  left: -16px;
-  top: 10px;
-  width: 8px;
-  height: 8px;
+  left: -22px;
+  top: 9px;
+  width: 10px;
+  height: 10px;
   border-right: 2px solid var(--civ-gold);
   border-bottom: 2px solid var(--civ-gold);
   transform: rotate(-45deg);
