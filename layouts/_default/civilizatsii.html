@@ -89,9 +89,16 @@
 
 <!-- ATLAS DEREVO: stil Gemini -->
 <div class="civ-atlas">
-  <div class="civ-header">
-    <div class="civ-title">◆ Структура раздела</div>
-    <div class="civ-badge">{{ len .Sections }} razdelov · 26 statej</div>
+  <div class="civ-hero">
+    <div class="civ-hero-top">
+      <div class="civ-hero-title" id="civToggle" style="cursor:pointer;">
+        <span id="civToggleIcon" style="font-size:14px;transition:transform .3s;display:inline-block;">▶</span>
+        🏛 Древние цивилизации
+      </div>
+      <div class="civ-badge">{{ len .Sections }} razdelov · 26 statej</div>
+    </div>
+    <p class="civ-hero-desc">Исследование скрытых механизмов истории, сакральной географии и утерянных знаний человечества. От палимпсеста древних традиций к целостной картине планетарного развития. Синтез теософии, ведической хронологии, научных данных и духовного опыта для вскрытия истинных механизмов эволюции цивилизаций.</p>
+    <div style="font-size:11px;color:var(--civ-muted);margin-top:4px;">Нажмите на заголовок, чтобы развернуть все разделы →</div>
   </div>
   <div class="civ-tree">
 
@@ -418,18 +425,6 @@ summary.civ-summary:hover { background: rgba(214, 176, 112, 0.05); }
 
 
 <!-- Блок методологии (оптика) -->
-<!-- BRONZE PLATE -->
-<div class="bronze-plate">
-  <div class="bronze-plate-content">
-    <div class="bronze-plate-text">Исследование скрытых механизмов истории, сакральной географии и утерянных знаний человечества. От палимпсеста древних традиций к целостной картине планетарного развития. Синтез теософии, ведической хронологии, научных данных и духовного опыта для вскрытия истинных механизмов эволюции цивилизаций.</div>
-  </div>
-</div>
-
-<style>
-.bronze-plate{margin:14px 0 10px 0}
-.bronze-plate-content{background:rgba(180,83,9,.08);border:1px solid rgba(214,176,112,.15);border-radius:10px;padding:14px 18px;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
-.bronze-plate-text{font-size:13px;color:#b9aa8e;line-height:1.5;font-style:italic}
-</style>
 
 <!-- PLASHKI -->
 <div class="civ-cards">
