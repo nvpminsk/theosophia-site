@@ -163,21 +163,71 @@
 </div>
 </div>
 
-<!-- TREE: Vse materialy razdela -->
-<div class="section-wrap">
+<!-- TREE: Schema razdelov -->
+<div class="tree-section">
   <div class="container">
-    <h2 class="triad-heading">🗺 Karta razdelov</h2>
-    <div class="sub-grid sub-grid-3">
-      {{ $pages := .Pages }}
-      {{ range .Sections }}
-      <a href="{{ .RelPermalink }}" class="sub-card" style="border-color:var(--line);">
-        <span class="sub-number">{{ len .RegularPages }}</span>
-        <span>{{ .Title }}</span>
-      </a>
-      {{ end }}
+    <div class="tree-glass">
+      <h2 class="tree-title">🗺 Struktura razdela</h2>
+      <div class="tree-root">
+        <div class="tree-root-node">
+          <span class="tree-root-icon">🏛</span>
+          <span class="tree-root-name">Drevnie civilizacii</span>
+          <span class="tree-root-count">{{ len .Sections }} tem</span>
+        </div>
+        <div class="tree-branches">
+          {{ range .Sections }}
+          <div class="tree-branch">
+            <div class="tree-branch-header">
+              <span class="tree-branch-line">├</span>
+              <span class="tree-branch-icon">📁</span>
+              <a href="{{ .RelPermalink }}" class="tree-branch-name">{{ .Title }}</a>
+              <span class="tree-branch-count">{{ len .RegularPages }} st</span>
+            </div>
+            {{ if .RegularPages }}
+            <div class="tree-leaves">
+              {{ range .RegularPages }}
+              <div class="tree-leaf">
+                <span class="tree-leaf-line">│</span>
+                <span class="tree-leaf-dot">●</span>
+                <a href="{{ .RelPermalink }}" class="tree-leaf-name">{{ .Title }}</a>
+              </div>
+              {{ end }}
+            </div>
+            {{ end }}
+          </div>
+          {{ end }}
+        </div>
+      </div>
     </div>
   </div>
 </div>
+
+<style>
+.tree-section{padding:10px 0}
+.tree-glass{background:rgba(0,0,0,.15);border:1px solid var(--line);border-radius:14px;padding:20px 24px;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.tree-title{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.1rem;font-weight:600;color:var(--text);margin-bottom:16px}
+.tree-root{margin-bottom:4px}
+.tree-root-node{display:flex;align-items:center;gap:8px;padding:8px 12px;background:rgba(180,83,9,.12);border:1px solid rgba(180,83,9,.25);border-radius:8px;margin-bottom:12px}
+.tree-root-icon{font-size:1.2rem}
+.tree-root-name{font-size:.95rem;font-weight:700;color:var(--text)}
+.tree-root-count{font-size:.72rem;color:var(--muted);margin-left:auto}
+.tree-branches{display:flex;flex-direction:column;gap:2px}
+.tree-branch{display:flex;flex-direction:column}
+.tree-branch-header{display:flex;align-items:center;gap:6px;padding:5px 8px;border-radius:6px;transition:background .2s}
+.tree-branch-header:hover{background:rgba(180,83,9,.08)}
+.tree-branch-line{font-size:.72rem;color:var(--muted);width:12px;font-family:monospace}
+.tree-branch-icon{font-size:.85rem}
+.tree-branch-name{font-size:.82rem;font-weight:600;color:var(--text);text-decoration:none}
+.tree-branch-name:hover{color:var(--accent-base)}
+.tree-branch-count{font-size:.68rem;color:var(--muted);margin-left:auto}
+.tree-leaves{padding-left:24px}
+.tree-leaf{display:flex;align-items:center;gap:6px;padding:2px 8px;border-radius:4px}
+.tree-leaf:hover{background:rgba(180,83,9,.06)}
+.tree-leaf-line{font-size:.65rem;color:var(--muted);width:12px;font-family:monospace}
+.tree-leaf-dot{font-size:.5rem;color:var(--accent-base)}
+.tree-leaf-name{font-size:.75rem;color:var(--text);text-decoration:none;opacity:.85}
+.tree-leaf-name:hover{color:var(--accent-base);opacity:1}
+</style>
 
 <footer class="page-footer">
 <p>© 2026 ГЕЛИОС — Авторский научно-исследовательский проект Николая Панчишина · Раздел: Древние цивилизации · Hugo & GitHub Pages</p>
