@@ -163,6 +163,22 @@
 </div>
 </div>
 
+<!-- TREE: Vse materialy razdela -->
+<div class="section-wrap">
+  <div class="container">
+    <h2 class="triad-heading">🗺 Karta razdelov</h2>
+    <div class="sub-grid sub-grid-3">
+      {{ $pages := .Pages }}
+      {{ range .Sections }}
+      <a href="{{ .RelPermalink }}" class="sub-card" style="border-color:var(--line);">
+        <span class="sub-number">{{ len .RegularPages }}</span>
+        <span>{{ .Title }}</span>
+      </a>
+      {{ end }}
+    </div>
+  </div>
+</div>
+
 <footer class="page-footer">
 <p>© 2026 ГЕЛИОС — Авторский научно-исследовательский проект Николая Панчишина · Раздел: Древние цивилизации · Hugo & GitHub Pages</p>
 </footer>
