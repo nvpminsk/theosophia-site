@@ -217,7 +217,7 @@ a:hover{color:var(--accent-gold-hover)}
     </div>
 
     <div class="card-grid">
-      {{ range .RegularPages }}
+      {{ range .RegularPagesRecursive }}
       <!-- Карточка статьи -->
       <article class="card">
         <div class="card-top">
@@ -275,6 +275,25 @@ a:hover{color:var(--accent-gold-hover)}
     </div>
   </div>
 </main>
+
+{{ if .Sections }}
+<!-- ===== ЗОНА 3.5. ВЛОЖЕННЫЕ ПОДРАЗДЕЛЫ ===== -->
+<section class="sub-nav-section" aria-label="Вложенные подразделы">
+  <div class="container">
+    <div class="section-heading-row">
+      <h2 class="section-title">Подразделы</h2>
+    </div>
+    <div class="sub-grid">
+      {{ range .Sections }}
+      <a class="sub-room-card" href="{{ .RelPermalink }}">
+        <h3 class="sub-room-title">{{ .Title }}</h3>
+        <span style="font-size:.82rem;color:var(--text-muted)">{{ len .RegularPages }} {{ if eq (len .RegularPages) 1 }}статья{{ else }}статей{{ end }}</span>
+      </a>
+      {{ end }}
+    </div>
+  </div>
+</section>
+{{ end }}
 
 <!-- ===== ЗОНА 4. НАВИГАЦИЯ ПО ПОДРАЗДЕЛАМ ===== -->
 <section class="sub-nav-section" aria-label="Подразделы зала">
