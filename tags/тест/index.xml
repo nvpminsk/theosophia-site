@@ -78,16 +78,4 @@
 &lt;/h3&gt;&lt;p&gt;&lt;img alt="Тестовое изображение" class="gallery-image" data-flex-basis="480px" data-flex-grow="200" height="450" loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="https://picsum.photos/seed/helios-test/900/450" srcset="https://nvpminsk.github.io/theosophia-site/265-900x450_7976765145872212722_hu_7228dda02d018ff5.jpg 800w, https://picsum.photos/seed/helios-test/900/450 900w" width="900"&gt;&lt;/p&gt;
 &lt;p&gt;&lt;em&gt;Подпись: тестовое изображение для проверки стилей figure/figcaption&lt;/em&gt;&lt;/p&gt;
 &lt;h2 id="выводы"&gt;Выводы
-&lt;/h2&gt;&lt;p&gt;Новый шаблон готов к использованию. После утверждения дизайна пишем промт для массовой конвертации файлов из Obsidian в сайт.&lt;/p&gt;</description></item><item><title>Тестовая статья: Запуск конвейера ГЕЛИОС</title><link>https://nvpminsk.github.io/theosophia-site/posts/2026-12-14-test-konvejera-gelios/</link><pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate><guid>https://nvpminsk.github.io/theosophia-site/posts/2026-12-14-test-konvejera-gelios/</guid><description>&lt;h1 id="тестовая-статья-запуск-конвейера-гелиос"&gt;Тестовая статья: Запуск конвейера ГЕЛИОС
-&lt;/h1&gt;&lt;p&gt;Это тестовая статья для проверки конвейера &lt;strong&gt;Obsidian → copy_to_site.py → Hugo → GitHub&lt;/strong&gt;.&lt;/p&gt;
-&lt;h2 id="что-проверяем"&gt;Что проверяем
-&lt;/h2&gt;&lt;ol&gt;
-&lt;li&gt;Скрипт копирует .md файл из &lt;code&gt;_publish&lt;/code&gt; в Hugo&lt;/li&gt;
-&lt;li&gt;Транслитерирует имя файла&lt;/li&gt;
-&lt;li&gt;Конвертирует &lt;a class="link" href="https://nvpminsk.github.io/theosophia-site/wiki-ssylki/" &gt;wiki-ссылки&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;Чистит YAML&lt;/li&gt;
-&lt;/ol&gt;
-&lt;h2 id="ссылка-на-другую-статью"&gt;Ссылка на другую статью
-&lt;/h2&gt;&lt;p&gt;Подробнее о проекте читай в &lt;a class="link" href="https://nvpminsk.github.io/theosophia-site/shumery-i-primordialnaia-traditsiia/" &gt;Шумеры и примордиальная традиция&lt;/a&gt;.&lt;/p&gt;
-&lt;hr&gt;
-&lt;p&gt;&lt;em&gt;Дата: 14 декабря 2026&lt;/em&gt;&lt;/p&gt;</description></item></channel></rss>
+&lt;/h2&gt;&lt;p&gt;Новый шаблон готов к использованию. После утверждения дизайна пишем промт для массовой конвертации файлов из Obsidian в сайт.&lt;/p&gt;</description></item></channel></rss>
