@@ -258,15 +258,21 @@
 
 <style>
 .civ-atlas {
-
-
-
---civ-bg: rgba(12, 9, 6, 0.75);
+  --civ-bg: rgba(12, 9, 6, 0.75);
   --civ-card: rgba(28, 23, 17, 0.86);
   --civ-line: rgba(214, 176, 112, 0.55);
   --civ-gold: #e3be7a;
   --civ-text: #f3ead8;
   --civ-muted: #b9aa8e;
+  font-family: system-ui, -apple-system, sans-serif;
+  color: var(--civ-text);
+  background: var(--civ-bg);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  padding: 20px 24px;
+  border-radius: 18px;
+  border: 1px solid rgba(214, 176, 112, 0.2);
+  margin: 14px 0;
 }
 
 .civ-hero {
