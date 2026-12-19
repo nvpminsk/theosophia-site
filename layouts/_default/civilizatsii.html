@@ -609,8 +609,8 @@ html,body{color:var(--text);transition:color .3s}
 .hero-desc{font-size:.88rem;line-height:1.6;color:rgba(255,250,240,.8)}
 .hero-text-block{background:rgba(20,10,5,.6);border-radius:8px;padding:10px 14px;margin-top:6px;backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px)}
 
-.hero-media{display:grid;grid-template-columns:1fr 1.3fr 1fr;gap:12px}
-.media-card{background:rgba(255,255,255,.3);border:1px solid rgba(80,50,20,.08);border-radius:10px;padding:14px;display:flex;flex-direction:column;gap:6px;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.hero-media{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;max-width:680px;margin:0 auto}
+.media-card{background:rgba(255,255,255,.3);border:1px solid rgba(80,50,20,.08);border-radius:10px;padding:16px 14px;display:flex;flex-direction:column;gap:8px;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);min-height:130px}
 .media-badge{font-size:.72rem;color:#1A0F08;font-weight:600}
 .media-label{font-size:.68rem;color:#3D2A1A;line-height:1.2}
 .media-dur{font-size:.62rem;color:#5A3A1A;margin-top:auto}
@@ -672,7 +672,7 @@ html,body{color:var(--text);transition:color .3s}
 .page-footer{text-align:center;padding:18px 0;color:var(--muted);font-size:.7rem;border-top:1px solid var(--line);margin-top:10px;background:rgba(0,0,0,.1)}
 
 @media(max-width:960px){
-.hero-media{grid-template-columns:1fr}
+.hero-media{grid-template-columns:1fr;max-width:400px}
 .hero-inner{grid-template-columns:1fr;padding:26px 18px;gap:16px}
 .hero-title{font-size:2.2rem}
 .hero-text-block{word-break:break-word;hyphens:auto}
