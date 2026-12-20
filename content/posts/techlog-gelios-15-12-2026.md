@@ -308,9 +308,9 @@ header.article-category,
   <div>
     <h1>ГЕЛИОС. Этапы и процесс работы</h1>
     <div class="meta">
-      <span>📅 18.12.2026</span>
-      <span>⏱ Обновлено: 18 декабря 2026, 14:00</span>
-      <span>📊 Прогресс: 44% 🔥</span>
+      <span>📅 20.12.2026</span>
+      <span>⏱ Обновлено: 20 декабря 2026, 23:06</span>
+      <span>📊 Прогресс: 47% 🔥</span>
     </div>
     <div class="user">Журнал этапов и процесса работы над проектом ГЕЛИОС • Николай Панчишин</div>
   </div>
@@ -320,9 +320,9 @@ header.article-category,
 
 <div class="chart-wrap" style="margin:16px 0 22px;text-align:center;">
 <div style="display:inline-block;text-align:left;width:100%;max-width:700px;">
-<div style="margin-bottom:16px;font-size:1.4rem;font-weight:800;color:#111;text-align:center;">📊 Общий прогресс проекта: <span style="color:#7C3AED;">44%</span></div>
+<div style="margin-bottom:16px;font-size:1.4rem;font-weight:800;color:#111;text-align:center;">📊 Общий прогресс проекта: <span style="color:#7C3AED;">46%</span></div>
 <div style="margin-bottom:10px;"><span style="display:inline-block;width:14px;height:14px;border-radius:3px;background:#7C3AED;margin-right:8px;"></span>⚙️ Управление проектом <strong>95%</strong><div style="margin-top:4px;height:18px;background:#e5e7eb;border-radius:9px;overflow:hidden;"><div style="height:100%;width:95%;background:#7C3AED;border-radius:9px;"></div></div></div>
-<div style="margin-bottom:10px;"><span style="display:inline-block;width:14px;height:14px;border-radius:3px;background:#DC2626;margin-right:8px;"></span>🌐 Сайт <strong>85%</strong><div style="margin-top:4px;height:18px;background:#e5e7eb;border-radius:9px;overflow:hidden;"><div style="height:100%;width:85%;background:#DC2626;border-radius:9px;"></div></div></div>
+<div style="margin-bottom:10px;"><span style="display:inline-block;width:14px;height:14px;border-radius:3px;background:#DC2626;margin-right:8px;"></span>🌐 Сайт <strong>90%</strong><div style="margin-top:4px;height:18px;background:#e5e7eb;border-radius:9px;overflow:hidden;"><div style="height:100%;width:90%;background:#DC2626;border-radius:9px;"></div></div></div>
 <div style="margin-bottom:10px;"><span style="display:inline-block;width:14px;height:14px;border-radius:3px;background:#059669;margin-right:8px;"></span>📄 Информация и структура <strong>30%</strong><div style="margin-top:4px;height:18px;background:#e5e7eb;border-radius:9px;overflow:hidden;"><div style="height:100%;width:30%;background:#059669;border-radius:9px;"></div></div></div>
 <div style="margin-bottom:10px;"><span style="display:inline-block;width:14px;height:14px;border-radius:3px;background:#7C3AED;margin-right:8px;"></span>🎧 Аудио <strong>15%</strong><div style="margin-top:4px;height:18px;background:#e5e7eb;border-radius:9px;overflow:hidden;"><div style="height:100%;width:15%;background:#7C3AED;border-radius:9px;"></div></div></div>
 <div style="margin-bottom:10px;"><span style="display:inline-block;width:14px;height:14px;border-radius:3px;background:#D97706;margin-right:8px;"></span>📻 Радио <strong>5%</strong><div style="margin-top:4px;height:18px;background:#e5e7eb;border-radius:9px;overflow:hidden;"><div style="height:100%;width:5%;background:#D97706;border-radius:9px;"></div></div></div>
@@ -385,9 +385,9 @@ header.article-category,
   <div class="banner-col">
     <h3>✅ Сделано за день</h3>
     <ul>
-      <li>🔥 Перестроена страница TechLog: новый порядок блоков, пояснения целей, дата 18.12</li>
-      <li>Создан кастомный layout techlog.html — полный обход темы Stack</li>
-      <li>Прогресс-бары: Управление 95%, Сайт 85%, Информация 30%, Аудио 15%, Радио 5%, Видео 35%, PDF 0%</li>
+      <li>🔥 Переработана страница «Древние цивилизации»: CSS-ошибки, дерево разделов, левая колонка статей</li>
+      <li>🔥 Создана МЕТОДИКА_ПОДДЕРЖАНИЯ_СТРУКТУРЫ.md, удалены 44 временных скрипта</li>
+      <li>Техническая уборка: iframe видео, плашки→ссылки, иконки→теги</li>
     </ul>
   </div>
   <div class="banner-col">
@@ -422,6 +422,11 @@ header.article-category,
   </div>
   <div class="scroll-area">
     <div class="entry">
+      <span class="date">20.12.2026 • </span>
+      <span class="what">Создан файл 06_МЕТОДИКА_ПОДДЕРЖАНИЯ_СТРУКТУРЫ.md — правила работы с шаблонами. Удалены 44 временных скрипта отладки. Полезные перенесены в 03_СКРИПТЫ и zz_Scripts_10</span>
+      <div class="chat-ref">📁 чат 07-10-02 «Работа с сайтом»</div>
+    </div>
+    <div class="entry">
       <span class="date">18.12.2026 • </span>
       <span class="what">Создан кастомный layout techlog.html — полный обход темы Stack. Страница на всю ширину</span>
       <div class="chat-ref">📁 чат 00 «Общий обзор»</div>
@@ -443,6 +448,31 @@ header.article-category,
   </div>
   <div class="scroll-area">
     <div class="entry">
+      <span class="date">20.12.2026 • </span>
+      <span class="what">🔥 Исправлен civilizatsii.html: 3 скрытые CSS-ошибки, шаблон переписан, дубликаты удалены</span>
+      <div class="chat-ref">📁 чат 07-10-02 «Работа с сайтом»</div>
+    </div>
+    <div class="entry">
+      <span class="date">20.12.2026 • </span>
+      <span class="what">Дерево разделов: исправлена Hugo-логика, расставлены weight, золотая полоса 8px со свечением и шарами</span>
+      <div class="chat-ref">📁 чат 07-10-02 «Работа с сайтом»</div>
+    </div>
+    <div class="entry">
+      <span class="date">20.12.2026 • </span>
+      <span class="what">Левая колонка статей полностью переработана: дерево подраздела, блоки сворачиваемые (&lt;details&gt;), мобильная кнопка «📋 Меню статьи»</span>
+      <div class="chat-ref">📁 чат 07-10-02 «Работа с сайтом»</div>
+    </div>
+    <div class="entry">
+      <span class="date">20.12.2026 • </span>
+      <span class="what">iframe видео исправлены (aspect-ratio, shorts→embed). 44 временных скрипта отладки удалены. Создана МЕТОДИКА_ПОДДЕРЖАНИЯ_СТРУКТУРЫ.md</span>
+      <div class="chat-ref">📁 чат 07-10-02 «Работа с сайтом»</div>
+    </div>
+    <div class="entry">
+      <span class="date">20.12.2026 • </span>
+      <span class="what">7 плашек-карточек → ссылки на разделы. Иконки hero → ссылки на теги. Нижний текст — внутрь .civ-atlas</span>
+      <div class="chat-ref">📁 чат 07-10-02 «Работа с сайтом»</div>
+    </div>
+    <div class="entry">
       <span class="date">17.12.2026 • </span>
       <span class="what">🔥 Созданы шаблоны subpage.html и single.html. 23 статьи в «Древние цивилизации»</span>
       <div class="chat-ref">📁 чат 07-10-02 «Работа с сайтом»</div>
@@ -458,7 +488,7 @@ header.article-category,
       <div class="chat-ref">📁 чат 07-10-02 «Работа с сайтом»</div>
     </div>
   </div>
-  <div class="next">Физика Кармы. Наполнение. Радио. Домен theosophia.ru</div>
+  <div class="next">Блок «О чём эта статья?» (summary). Фильтр форматов. Prev/Next. Поиск. Домен theosophia.ru</div>
 </div>
 
 <!-- 03. Информация и структура -->
