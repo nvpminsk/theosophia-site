@@ -79,8 +79,30 @@ a:hover{color:var(--accent-gold-hover)}
 .sidebar::-webkit-scrollbar{width:4px}
 .sidebar::-webkit-scrollbar-thumb{background:var(--border);border-radius:4px}
 
-.sidebar-block{margin-bottom:4px}
+/* Мобильный переключатель */
+.sidebar-toggle{display:none}
+
+/* Контент колонки */
+.sidebar-content{display:flex;flex-direction:column;gap:14px}
+
+.sidebar-block{margin-bottom:0}
 .sidebar-block-title{font-size:.7rem;font-weight:600;text-transform:uppercase;letter-spacing:.06em;color:var(--accent-gold);margin-bottom:8px;padding-bottom:4px;border-bottom:1px solid var(--border)}
+
+/* Сворачиваемые блоки (<details>) */
+.sidebar-collapse{margin-bottom:0;border-bottom:1px solid var(--border);padding-bottom:2px}
+.sidebar-collapse[open]{border-bottom-color:transparent;padding-bottom:8px}
+.sidebar-collapse summary{cursor:pointer;font-size:.7rem;font-weight:600;text-transform:uppercase;letter-spacing:.06em;color:var(--accent-gold);padding:8px 0;list-style:none;display:flex;align-items:center;justify-content:space-between;user-select:none}
+.sidebar-collapse summary::-webkit-details-marker{display:none}
+.sidebar-collapse summary::after{content:"▾";font-size:.6rem;transition:transform .25s;color:var(--text-muted)}
+.sidebar-collapse[open] summary::after{transform:rotate(180deg)}
+.sidebar-collapse .collapse-content{padding-top:6px}
+
+/* Кнопка «ещё» для тегов */
+.tag-more{font-size:.72rem;color:var(--text-muted);padding:2px 7px;border-radius:4px;background:var(--panel-subtle);border:1px dashed var(--border)}
+
+/* Нижняя панель */
+.sidebar-bottom{margin-top:auto;padding-top:8px;border-top:1px solid var(--border);font-size:.78rem}
+.sidebar-bottom a{color:var(--accent-gold)}
 
 /* Навигация */
 .nav-back{display:flex;flex-direction:column;gap:6px}
@@ -241,8 +263,12 @@ a:hover{color:var(--accent-gold-hover)}
 /* ===== АДАПТИВНОСТЬ ===== */
 @media(max-width:960px){
   .page-layout{grid-template-columns:1fr;padding:16px}
-  .sidebar{position:static;max-height:none;display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:14px;margin-bottom:16px;overflow-y:visible}
-  .sidebar .sidebar-block{margin-bottom:0}
+  .sidebar{position:static;max-height:none;padding:14px;margin-bottom:16px;overflow-y:visible}
+  .sidebar-content{display:flex;flex-direction:column;gap:12px}
+  .sidebar.collapsed .sidebar-content{display:none}
+  .sidebar-toggle{display:flex;width:100%;padding:10px 14px;background:var(--panel-subtle);border:1px solid var(--border);border-radius:8px;cursor:pointer;font-size:.82rem;color:var(--accent-gold);font-weight:600;align-items:center;gap:8px;justify-content:space-between}
+  .sidebar-toggle::after{content:"▾";font-size:.7rem;transition:transform .25s}
+  .sidebar-toggle.open::after{transform:rotate(180deg)}
   .article-main{padding:20px;overflow-x:hidden}
   .article-body table{display:block;overflow-x:auto;white-space:nowrap}
   .article-body pre{word-break:break-word;white-space:pre-wrap}
@@ -288,6 +314,8 @@ a:hover{color:var(--accent-gold-hover)}
 
   <!-- ===== ЛЕВАЯ КОЛОНКА ===== -->
   <aside class="sidebar" id="sidebar">
+    <button class="sidebar-toggle" id="sidebarToggle" type="button">📋 Меню статьи</button>
+    <div class="sidebar-content" id="sidebarContent">
 
     <!-- Навигация -->
     <div class="sidebar-block">
@@ -307,19 +335,6 @@ a:hover{color:var(--accent-gold-hover)}
       {{ end }}
     </div>
 
-    <!-- Медиа-индикаторы -->
-    {{ if or .Params.audio .Params.video .Params.presentation }}
-    <div class="sidebar-block">
-      <div class="sidebar-block-title">🔊 Форматы</div>
-      <div class="format-list">
-        <span class="format-badge {{ if not (or .Params.audio .Params.video .Params.presentation) }}active{{ end }}">📄 текст</span>
-        {{ if .Params.audio }}<span class="format-badge active">🎧 аудио</span>{{ end }}
-        {{ if .Params.video }}<span class="format-badge active">🎬 видео</span>{{ end }}
-        {{ if .Params.presentation }}<span class="format-badge active">📊 презентация</span>{{ end }}
-      </div>
-    </div>
-    {{ end }}
-
     <!-- Метаданные -->
     <div class="sidebar-block">
       <div class="sidebar-block-title">📄 О материале</div>
@@ -336,53 +351,104 @@ a:hover{color:var(--accent-gold-hover)}
       </div>
     </div>
 
-    <!-- Цикл статей -->
-    {{ if .Params.series }}
-    <div class="sidebar-block">
-      <div class="sidebar-block-title">📚 Цикл</div>
-      <div class="series-info">
-        <div class="series-label">{{ .Params.series }}</div>
-        <div>{{ .Params.series_part | default 1 }} из {{ .Params.series_total | default "?" }}</div>
+    <!-- Содержание (TOC) — развёрнут по умолчанию -->
+    <details class="sidebar-collapse" open>
+      <summary>📋 Содержание</summary>
+      <div class="collapse-content">
+        <nav id="toc"></nav>
       </div>
-    </div>
+    </details>
+
+    <!-- Медиа к статье — свёрнут -->
+    {{ if or .Params.audio .Params.video .Params.presentation }}
+    <details class="sidebar-collapse">
+      <summary>🔊 Медиа к статье
+        {{- if .Params.audio }} 🎧{{ end }}
+        {{- if .Params.video }} 🎬{{ end }}
+        {{- if .Params.presentation }} 📊{{ end }}
+      </summary>
+      <div class="collapse-content">
+        <div class="media-chips">
+          {{ if .Params.audio }}
+          <a href="{{ .Params.audio }}" class="media-chip" target="_blank" rel="noopener">
+            <span class="chip-icon">🎧</span>
+            <span>Аудиоверсия</span>
+          </a>
+          {{ end }}
+          {{ if .Params.video }}
+          <a href="{{ .Params.video }}" class="media-chip" target="_blank" rel="noopener">
+            <span class="chip-icon">🎬</span>
+            <span>Видео</span>
+          </a>
+          {{ end }}
+          {{ if .Params.presentation }}
+          <a href="{{ .Params.presentation }}" class="media-chip" target="_blank" rel="noopener">
+            <span class="chip-icon">📊</span>
+            <span>Презентация</span>
+          </a>
+          {{ end }}
+        </div>
+      </div>
+    </details>
     {{ end }}
 
-    <!-- Содержание (TOC) — генерируется JS -->
-    {{ $showToc := true }}
-    <div class="sidebar-block" id="tocBlock">
-      <div class="sidebar-block-title">📋 Содержание</div>
-      <nav id="toc"></nav>
-    </div>
-    
-
-    <!-- Связанные статьи -->
+    <!-- Связанные статьи — свёрнут -->
     {{ with .Parent }}
     {{ $current := $.RelPermalink }}
     {{ $related := where .RegularPages "RelPermalink" "ne" $current }}
     {{ if $related }}
-    <div class="sidebar-block">
-      <div class="sidebar-block-title">🔗 В подразделе</div>
-      <div class="nav-back">
-        {{ range first 3 $related }}
-        <a href="{{ .RelPermalink }}">📄 {{ .Title }}</a>
-        {{ end }}
+    <details class="sidebar-collapse">
+      <summary>🔗 В подразделе ({{ len $related }})</summary>
+      <div class="collapse-content">
+        <div class="nav-back">
+          {{ range $related }}
+          <a href="{{ .RelPermalink }}">📄 {{ .Title }}</a>
+          {{ end }}
+        </div>
       </div>
-    </div>
+    </details>
     {{ end }}
     {{ end }}
 
-    <!-- Теги -->
+    <!-- Цикл — свёрнут -->
+    {{ if .Params.series }}
+    <details class="sidebar-collapse">
+      <summary>📚 Цикл</summary>
+      <div class="collapse-content">
+        <div class="series-info">
+          <div class="series-label">{{ .Params.series }}</div>
+          <div>{{ .Params.series_part | default 1 }} из {{ .Params.series_total | default "?" }}</div>
+        </div>
+      </div>
+    </details>
+    {{ end }}
+
+    <!-- Теги — свёрнут, первые 5 + «ещё» -->
     {{ with .Params.tags }}
-    <div class="sidebar-block">
-      <div class="sidebar-block-title">🏷 Теги</div>
-      <div class="tag-list">
-        {{ range . }}
-        <a href="{{ $.Site.BaseURL }}tags/{{ . | urlize }}/" class="tag">{{ . }}</a>
-        {{ end }}
+    {{ $allTags := . }}
+    {{ $showTags := first 5 $allTags }}
+    {{ $rest := after 5 $allTags }}
+    <details class="sidebar-collapse">
+      <summary>🏷 Теги ({{ len $allTags }})</summary>
+      <div class="collapse-content">
+        <div class="tag-list">
+          {{ range $showTags }}
+          <a href="{{ $.Site.BaseURL }}tags/{{ . | urlize }}/" class="tag">{{ . }}</a>
+          {{ end }}
+          {{ if $rest }}
+          <span class="tag-more">+ {{ len $rest }} ещё</span>
+          {{ end }}
+        </div>
       </div>
-    </div>
+    </details>
     {{ end }}
 
+    <!-- Нижняя панель -->
+    <div class="sidebar-bottom">
+      <a href="https://raw.githubusercontent.com/nvpminsk/theosophia-site/main/content/{{ .File.Path }}" target="_blank" rel="noopener noreferrer">⬇ Скачать Markdown</a>
+    </div>
+
+    </div>
   </aside>
 
   <!-- ===== ОСНОВНАЯ ЧАСТЬ ===== -->
@@ -595,11 +661,21 @@ a:hover{color:var(--accent-gold-hover)}
         ul.appendChild(li);
       });
       toc.appendChild(ul);
-    } else {
-      document.getElementById('tocBlock').style.display = 'none';
     }
-  } else if(toc) {
-    document.getElementById('tocBlock').style.display = 'none';
+  }
+
+  // Mobile sidebar toggle
+  var sidebarToggle = document.getElementById('sidebarToggle');
+  var sidebar = document.getElementById('sidebar');
+  if (sidebarToggle && sidebar) {
+    sidebarToggle.addEventListener('click', function(){
+      sidebar.classList.toggle('collapsed');
+      sidebarToggle.classList.toggle('open');
+    });
+    // On mobile, start collapsed only if screen is small
+    if (window.innerWidth <= 960) {
+      sidebar.classList.add('collapsed');
+    }
   }
 })();
 </script>
