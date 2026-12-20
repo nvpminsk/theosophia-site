@@ -126,7 +126,7 @@ summary.civ-summary:hover{background:rgba(214,176,112,.05)}
 .civ-card-desc{font-size:12px;color:#b9aa8e;line-height:1.45}
 
 /* ========== BOTTOM DESC ========== */
-.civ-bottom-text{font-size:13px;color:#b9aa8e;line-height:1.6;text-align:center;font-style:italic;max-width:800px;margin:14px auto 0;padding:12px 20px;border-top:1px solid rgba(214,176,112,.15)}
+.civ-bottom-text{font-size:13px;color:#b9aa8e;line-height:1.6;text-align:left;font-style:italic;max-width:800px;margin:14px auto 0;padding:12px 20px;border-top:1px solid rgba(214,176,112,.15)}
 
 /* ========== BOTTOM TRIAD ========== */
 .bottom-triad{display:grid;grid-template-columns:1.15fr 1fr 1fr;gap:16px;padding:18px 0;align-items:start}
@@ -289,16 +289,16 @@ summary.civ-summary:hover{background:rgba(214,176,112,.05)}
   </div>
   <div class="civ-tree">
 
-{{/* 1. FILOSOFIYA */}}
-{{ $filosofiyaSections := where .Sections "Title" "in" (slice "Теория эволюции и синтез") }}
+{{ range $i, $s := .Sections }}
+{{ if le $i 5 }}
 <div class="civ-branch">
   <details class="civ-node">
     <summary class="civ-summary">
-      <span><span class="civ-num">01</span> Философия древней истории</span>
-      <span class="civ-meta">6 statej</span>
+      <span><span class="civ-num">{{ printf "%02d" (add $i 1) }}</span> {{ $s.Title }}</span>
+      <span class="civ-meta">{{ add (len $s.RegularPages) (len $s.Sections) }} statej</span>
     </summary>
     <div class="civ-children">
-      {{ range where .Sections "Title" "Теория эволюции и синтез" }}
+      {{ range $s.Sections }}
       <div class="civ-sub">
         <span class="civ-sub-title">◆ <a href="{{ .RelPermalink }}">{{ .Title }}</a></span>
         {{ range .RegularPages }}
@@ -309,115 +309,8 @@ summary.civ-summary:hover{background:rgba(214,176,112,.05)}
     </div>
   </details>
 </div>
-
-{{/* 2. ISTOKI */}}
-{{ $istokiSections := where .Sections "Title" "in" (slice "Луна - мать Земли" "II. Теософские концепции" "III. Научные концепции") }}
-<div class="civ-branch">
-  <details class="civ-node">
-    <summary class="civ-summary">
-      <span><span class="civ-num">02</span> Истоки. Теософия. Веды. Наука</span>
-      <span class="civ-meta">{{ $count := 0 }}{{ range $istokiSections }}{{ $count = add $count (len .RegularPages) }}{{ end }}{{ $count }} statej</span>
-    </summary>
-    <div class="civ-children">
-      {{ range $istokiSections }}
-      <div class="civ-sub">
-        <span class="civ-sub-title">◆ <a href="{{ .RelPermalink }}">{{ .Title }}</a></span>
-        {{ range .RegularPages }}
-        <div class="civ-leaf"><a href="{{ .RelPermalink }}">{{ .Title }}</a></div>
-        {{ end }}
-      </div>
-      {{ end }}
-    </div>
-  </details>
-</div>
-
-{{/* 3. NASLEDNIKI */}}
-{{ $naslednikiSections := where .Sections "Title" "Шумеры" }}
-<div class="civ-branch">
-  <details class="civ-node">
-    <summary class="civ-summary">
-      <span><span class="civ-num">03</span> Наследники Атлантиды</span>
-      <span class="civ-meta">{{ range $naslednikiSections }}{{ len .RegularPages }}{{ end }} statja</span>
-    </summary>
-    <div class="civ-children">
-      {{ range $naslednikiSections }}
-      <div class="civ-sub">
-        <span class="civ-sub-title">◆ <a href="{{ .RelPermalink }}">{{ .Title }}</a></span>
-        {{ range .RegularPages }}
-        <div class="civ-leaf"><a href="{{ .RelPermalink }}">{{ .Title }}</a></div>
-        {{ end }}
-      </div>
-      {{ end }}
-    </div>
-  </details>
-</div>
-
-{{/* 4. SAKRALNYE CENTRY */}}
-{{ $sakrSections := where .Sections "Title" "in" (slice "Великая Китайская Стена" "Шангри Ла") }}
-<div class="civ-branch">
-  <details class="civ-node">
-    <summary class="civ-summary">
-      <span><span class="civ-num">04</span> Сакральные центры. Тибет. Кайлас. Китай</span>
-      <span class="civ-meta">{{ $count := 0 }}{{ range $sakrSections }}{{ $count = add $count (len .RegularPages) }}{{ end }}{{ $count }} statji</span>
-    </summary>
-    <div class="civ-children">
-      {{ range $sakrSections }}
-      <div class="civ-sub">
-        <span class="civ-sub-title">◆ <a href="{{ .RelPermalink }}">{{ .Title }}</a></span>
-        {{ range .RegularPages }}
-        <div class="civ-leaf"><a href="{{ .RelPermalink }}">{{ .Title }}</a></div>
-        {{ end }}
-      </div>
-      {{ end }}
-    </div>
-  </details>
-</div>
-
-{{/* 5. RAZNYE REGIONY */}}
-{{ $regionSections := where .Sections "Title" "in" (slice "Эвенки, чукчи и др. народы Севера" "Отопление в Средние Века в Европе" "Как были построены готически соборы" "На каком языке говорили в ВКЛ" "Америка" "Граф Сен-Жермен. Вне времени и истории") }}
-<div class="civ-branch">
-  <details class="civ-node">
-    <summary class="civ-summary">
-      <span><span class="civ-num">05</span> Разные регионы и личности</span>
-      <span class="civ-meta">{{ $count := 0 }}{{ range $regionSections }}{{ $count = add $count (len .RegularPages) }}{{ end }}{{ $count }} statej</span>
-    </summary>
-    <div class="civ-children">
-      {{ range $regionSections }}
-      <div class="civ-sub">
-        <span class="civ-sub-title">◆ <a href="{{ .RelPermalink }}">{{ .Title }}</a></span>
-        {{ range .RegularPages }}
-        <div class="civ-leaf"><a href="{{ .RelPermalink }}">{{ .Title }}</a></div>
-        {{ end }}
-        {{ range .Sections }}
-        <div class="civ-sub-sub">
-          <span class="civ-sub-title">◇ <a href="{{ .RelPermalink }}">{{ .Title }}</a></span>
-          {{ range .RegularPages }}
-          <div class="civ-leaf"><a href="{{ .RelPermalink }}">{{ .Title }}</a></div>
-          {{ end }}
-        </div>
-        {{ end }}
-      </div>
-      {{ end }}
-    </div>
-  </details>
-</div>
-
-{{/* 6. MEKHANIZMY */}}
-<div class="civ-branch">
-  <details class="civ-node">
-    <summary class="civ-summary">
-      <span><span class="civ-num">06</span> Механизмы. Технологии</span>
-      <span class="civ-meta">2 statji</span>
-    </summary>
-    <div class="civ-children">
-      {{ range where .Pages "Section" "drevnie-tsivilizatsii" }}
-      {{ if eq .Kind "page" }}
-      <div class="civ-leaf"><a href="{{ .RelPermalink }}">{{ .Title }}</a></div>
-      {{ end }}
-      {{ end }}
-    </div>
-  </details>
-</div>
+{{ end }}
+{{ end }}
 
   </div>
 
