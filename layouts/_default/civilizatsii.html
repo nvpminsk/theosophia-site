@@ -90,7 +90,7 @@ html,body{color:var(--text);transition:color .3s}
 .civ-hero-top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:8px}
 .civ-hero-title{font-size:20px;font-weight:700;letter-spacing:.02em;color:#f3ead8;display:flex;align-items:center;gap:10px}
 .civ-hero-title:hover{color:#e3be7a}
-.civ-hero-desc{font-size:13px;color:#b9aa8e;line-height:1.5;margin:0}
+.civ-hero-desc{font-size:13px;color:#b9aa8e;line-height:1.5;margin:8px 0 0 0}
 .civ-title{font-size:18px;font-weight:700;letter-spacing:.02em}
 .civ-badge{font-size:11px;color:var(--civ-gold);border:1px solid rgba(214,176,112,.35);padding:3px 10px;border-radius:999px;white-space:nowrap}
 .civ-tree{position:relative;margin-top:14px;padding-left:28px}
@@ -286,6 +286,7 @@ summary.civ-summary:hover{background:rgba(214,176,112,.05)}
       <div class="civ-badge">{{ len .Sections }} razdelov · 26 statej</div>
     </div>
     <div style="font-size:11px;color:var(--civ-muted);margin-top:4px;">Нажмите на заголовок, чтобы развернуть все разделы →</div>
+    <p class="civ-hero-desc">Исследование скрытых механизмов истории, сакральной географии и утерянных знаний человечества. От палимпсеста древних традиций к целостной картине планетарного развития. Синтез теософии, ведической хронологии, научных данных и духовного опыта для вскрытия истинных механизмов эволюции цивилизаций.</p>
   </div>
   <div class="civ-tree">
 
@@ -426,7 +427,7 @@ summary.civ-summary:hover{background:rgba(214,176,112,.05)}
   var toggle = document.getElementById('civToggle');
   var icon = document.getElementById('civToggleIcon');
   if (!toggle) return;
-  var allDetails = toggle.parentElement.querySelectorAll('details.civ-node');
+  var allDetails = document.querySelectorAll('.civ-node');
   var expanded = false;
 
   toggle.addEventListener('click', function(){
