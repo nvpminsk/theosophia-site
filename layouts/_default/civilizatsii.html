@@ -118,6 +118,8 @@ summary.civ-summary:hover{background:rgba(214,176,112,.05)}
 
 /* ========== CIV CARDS (PLASHKI) ========== */
 .civ-cards{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:14px auto 20px;max-width:900px}
+.civ-card-link{display:contents;text-decoration:none;color:inherit}
+.civ-card-link:hover .civ-card{transform:translateY(-2px);border-color:rgba(227,190,122,.5)}
 .civ-card{display:flex;gap:16px;background:rgba(28,23,17,.86);border:1px solid rgba(214,176,112,.18);border-radius:12px;padding:16px 20px;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);transition:all .25s}
 .civ-card:hover{border-color:rgba(227,190,122,.5);transform:translateY(-2px)}
 .civ-card-num{font-size:22px;font-weight:700;color:#e3be7a;font-variant-numeric:tabular-nums;line-height:1;flex-shrink:0;min-width:28px;padding-top:2px}
@@ -340,48 +342,30 @@ summary.civ-summary:hover{background:rgba(214,176,112,.05)}
 
 <!-- PLASHKI -->
 <div class="civ-cards">
+
+{{ range $i, $s := .Sections.ByWeight }}
+{{ if le $i 5 }}
+{{ $num := printf "%02d" (add $i 1) }}
+{{ $desc := "" }}
+{{ if eq $i 0 }}{{ $desc = "Метауровень — разговор о самой рамке, а не внутри неё: от синтеза Платона и Аристотеля к сети условий. Соединяем теософию, буддизм и социодинамику, чтобы увидеть внутренние алгоритмы истории." }}{{ end }}
+{{ if eq $i 1 }}{{ $desc = "Три языка описания одного космогонического процесса. Коренные расы Блаватской, циклы юг, научные гипотезы происхождения человека и Луна как сквозной узел. Проверяем резонанс между мифом, изотопами и эволюцией." }}{{ end }}
+{{ if eq $i 2 }}{{ $desc = "Линия преемственности от Примордиальной Традиции — через память и кармические узлы. Шумеры, архетип жертвы, звуковые параллели. Как фрагменты утраченного целого удерживаются в культуре." }}{{ end }}
+{{ if eq $i 3 }}{{ $desc = "География как многослойный палимпсест. Великая Китайская стена в оптике технического аудита, Шангри-Ла и элементалы — почему узлы силы не сводятся к координатам на карте." }}{{ end }}
+{{ if eq $i 4 }}{{ $desc = "Периферия как лаборатория мостов: от северной прародины и шаманов до готики, языков ВКЛ и Графа Сен-Жермена. Проверяем, где есть живая нить к ядру, а где — честный архив." }}{{ end }}
+{{ if eq $i 5 }}{{ $desc = "Не каталог артефактов, а попытка нащупать принцип: мегалиты, акустика, энергетические системы. Соединяем инженерный взгляд с «Энтропийной бритвой» и физикой кармы, отсекая фантастику без опоры." }}{{ end }}
+<a href="{{ $s.RelPermalink }}" class="civ-card-link">
   <div class="civ-card">
-    <div class="civ-card-num">01</div>
+    <div class="civ-card-num">{{ $num }}</div>
     <div class="civ-card-body">
-      <div class="civ-card-title">Философия древней истории</div>
-      <div class="civ-card-desc">Метауровень — разговор о самой рамке, а не внутри неё: от синтеза Платона и Аристотеля к сети условий. Соединяем теософию, буддизм и социодинамику, чтобы увидеть внутренние алгоритмы истории.</div>
+      <div class="civ-card-title">{{ $s.Title }}</div>
+      <div class="civ-card-desc">{{ $desc }}</div>
     </div>
   </div>
-  <div class="civ-card">
-    <div class="civ-card-num">02</div>
-    <div class="civ-card-body">
-      <div class="civ-card-title">Истоки. Теософия. Веды. Наука</div>
-      <div class="civ-card-desc">Три языка описания одного космогонического процесса. Коренные расы Блаватской, циклы юг, научные гипотезы происхождения человека и Луна как сквозной узел. Проверяем резонанс между мифом, изотопами и эволюцией.</div>
-    </div>
-  </div>
-  <div class="civ-card">
-    <div class="civ-card-num">03</div>
-    <div class="civ-card-body">
-      <div class="civ-card-title">Наследники Атлантиды</div>
-      <div class="civ-card-desc">Линия преемственности от Примордиальной Традиции — через память и кармические узлы. Шумеры, архетип жертвы, звуковые параллели. Как фрагменты утраченного целого удерживаются в культуре.</div>
-    </div>
-  </div>
-  <div class="civ-card">
-    <div class="civ-card-num">04</div>
-    <div class="civ-card-body">
-      <div class="civ-card-title">Сакральные центры. Тибет. Кайлас. Китай</div>
-      <div class="civ-card-desc">География как многослойный палимпсест. Великая Китайская стена в оптике технического аудита, Шангри-Ла и элементалы — почему узлы силы не сводятся к координатам на карте.</div>
-    </div>
-  </div>
-  <div class="civ-card">
-    <div class="civ-card-num">05</div>
-    <div class="civ-card-body">
-      <div class="civ-card-title">Разные регионы и личности</div>
-      <div class="civ-card-desc">Периферия как лаборатория мостов: от северной прародины и шаманов до готики, языков ВКЛ и Графа Сен-Жермена. Проверяем, где есть живая нить к ядру, а где — честный архив.</div>
-    </div>
-  </div>
-  <div class="civ-card">
-    <div class="civ-card-num">06</div>
-    <div class="civ-card-body">
-      <div class="civ-card-title">Механизмы. Технологии</div>
-      <div class="civ-card-desc">Не каталог артефактов, а попытка нащупать принцип: мегалиты, акустика, энергетические системы. Соединяем инженерный взгляд с «Энтропийной бритвой» и физикой кармы, отсекая фантастику без опоры.</div>
-    </div>
-  </div>
+</a>
+{{ end }}
+{{ end }}
+
+  <a href="/theosophia-site/posts/drevnie-tsivilizatsii/" class="civ-card-link">
   <div class="civ-card">
     <div class="civ-card-num">07</div>
     <div class="civ-card-body">
@@ -389,6 +373,7 @@ summary.civ-summary:hover{background:rgba(214,176,112,.05)}
       <div class="civ-card-desc">Геология эоцена, палеонтология и метафизика сходятся в одном узле. От легенд и климата до эволюционных загадок — живой формат превращения заметок в цельную книгу.</div>
     </div>
   </div>
+  </a>
 </div>
 
 <!-- BOTTOM TRIAD (ONE COPY) -->
