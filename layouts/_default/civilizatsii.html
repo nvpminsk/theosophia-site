@@ -289,7 +289,7 @@ summary.civ-summary:hover{background:rgba(214,176,112,.05)}
   </div>
   <div class="civ-tree">
 
-{{ range $i, $s := .Sections }}
+{{ range $i, $s := .Sections.ByWeight }}
 {{ if le $i 5 }}
 <div class="civ-branch">
   <details class="civ-node">

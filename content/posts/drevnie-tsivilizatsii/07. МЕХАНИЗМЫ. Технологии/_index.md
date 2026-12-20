@@ -2,5 +2,5 @@
 title: "МЕХАНИЗМЫ. Технологии"
 layout: "subpage"
 accent: "#B45309"
-weight: 1
+weight: 6
 ---
