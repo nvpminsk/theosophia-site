@@ -436,6 +436,8 @@ summary.civ-summary:hover { background: rgba(214, 176, 112, 0.05); }
 }
 
 
+.civ-bottom-text{font-size:13px;color:#b9aa8e;line-height:1.6;text-align:center;font-style:italic;max-width:800px;margin:0 auto}
+.civ-bottom-desc{margin:10px 0 8px 0;padding:14px 20px;background:rgba(180,83,9,.06);border:1px solid rgba(214,176,112,.12);border-radius:12px;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
   </style>
 
 
@@ -508,7 +510,9 @@ summary.civ-summary:hover { background: rgba(214, 176, 112, 0.05); }
 .civ-card-title{font-size:15px;font-weight:600;color:#f3ead8;line-height:1.25}
 .civ-card-desc{font-size:12px;color:#b9aa8e;line-height:1.45}
 @media(max-width:700px){.civ-cards{grid-template-columns:1fr}}
+</style>
 
+</div>
 </div>
 
 <style>
@@ -519,7 +523,6 @@ html,body{color:var(--text);transition:color .3s}
 .page{max-width:1280px;margin:0 auto;padding:0 20px 40px;overflow-x:hidden}
 .top-bar{position:sticky;top:0;z-index:10;background:rgba(245,235,215,.7);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid rgba(80,50,20,.12);padding:10px 20px;margin:0 -20px}
 .top-bar-inner{display:fle
-</div>
 
 
 </style>
@@ -779,7 +782,6 @@ x;justify-content:space-between;align-items:center;gap:14px}
 .civ-bottom-desc{margin:10px 0 8px 0;padding:14px 20px;background:rgba(180,83,9,.06);border:1px solid rgba(214,176,112,.12);border-radius:12px;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
 .civ-bottom-text{font-size:13px;color:#b9aa8e;line-height:1.6;text-align:center;font-style:italic;max-width:800px;margin:0 auto}
 
-</style>
 <script>
 (function(){var r=document.documentElement;var b=document.getElementById('themeToggle');var s=localStorage.getItem('gelios-theme');var t=s||'light';r.dataset.theme=t;b.textContent=t==='light'?'☀️':'🌙';b.addEventListener('click',function(){var n=r.dataset.theme==='light'?'dark':'light';r.dataset.theme=n;b.textContent=n==='light'?'☀️':'🌙';localStorage.setItem('gelios-theme',n)})})();
 </script>
