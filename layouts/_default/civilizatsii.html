@@ -93,11 +93,12 @@ html,body{color:var(--text);transition:color .3s}
 .civ-hero-desc{font-size:13px;color:#b9aa8e;line-height:1.5;margin:8px 0 0 0}
 .civ-title{font-size:18px;font-weight:700;letter-spacing:.02em}
 .civ-badge{font-size:11px;color:var(--civ-gold);border:1px solid rgba(214,176,112,.35);padding:3px 10px;border-radius:999px;white-space:nowrap}
-.civ-tree{position:relative;margin-top:14px;padding-left:28px}
-.civ-tree::before{content:"";position:absolute;left:8px;top:4px;bottom:10px;width:2px;background:linear-gradient(to bottom,var(--civ-gold),rgba(214,176,112,.1))}
-.civ-branch{position:relative;margin-bottom:12px}
-.civ-branch::before{content:"";position:absolute;left:-34px;top:18px;width:28px;height:2px;background:var(--civ-line)}
-.civ-branch::after{content:"";position:absolute;left:-22px;top:9px;width:10px;height:10px;border-right:2px solid var(--civ-gold);border-bottom:2px solid var(--civ-gold);transform:rotate(-45deg)}
+.civ-tree{position:relative;margin-top:14px;padding-left:52px}
+.civ-tree::before{content:"";position:absolute;left:16px;top:0;bottom:12px;width:3px;background:linear-gradient(to bottom,var(--civ-gold) 0%,var(--civ-gold) 60%,rgba(214,176,112,.08) 100%);border-radius:2px}
+.civ-tree::after{content:"";position:absolute;left:9px;top:-3px;width:17px;height:17px;background:var(--civ-gold);border-radius:50%;box-shadow:0 0 10px rgba(214,176,112,.4)}
+.civ-branch{position:relative;margin-bottom:14px}
+.civ-branch::before{content:"";position:absolute;left:-50px;top:0;width:46px;height:22px;border-left:2px solid var(--civ-gold);border-bottom:2px solid var(--civ-gold);border-radius:0 0 0 16px}
+.civ-branch::after{content:"";position:absolute;left:-6px;top:18px;width:8px;height:8px;border-right:2px solid var(--civ-gold);border-bottom:2px solid var(--civ-gold);transform:rotate(-45deg)}
 details.civ-node{background:var(--civ-card);border:1px solid rgba(214,176,112,.18);border-radius:10px;overflow:hidden;transition:border-color .2s ease}
 details.civ-node[open]{border-color:rgba(227,190,122,.5)}
 summary.civ-summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 14px;font-size:14px;font-weight:600}
