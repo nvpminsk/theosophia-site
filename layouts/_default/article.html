@@ -434,7 +434,7 @@ a:hover{color:var(--accent-gold-hover)}
 
       {{ if .Params.video }}
       <div class="video-embed">
-        <iframe src="{{ .Params.video }}" loading="lazy" allowfullscreen title="Видео к статье"></iframe>
+        <iframe src="{{ .Params.video }}" width="100%" height="auto" style="aspect-ratio:16/9;display:block" loading="lazy" allowfullscreen title="Видео к статье"></iframe>
       </div>
       {{ end }}
 
