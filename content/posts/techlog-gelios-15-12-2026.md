@@ -320,7 +320,7 @@ header.article-category,
 
 <div class="chart-wrap" style="margin:16px 0 22px;text-align:center;">
 <div style="display:inline-block;text-align:left;width:100%;max-width:700px;">
-<div style="margin-bottom:16px;font-size:1.4rem;font-weight:800;color:#111;text-align:center;">📊 Общий прогресс проекта: <span style="color:#7C3AED;">46%</span></div>
+<div style="margin-bottom:16px;font-size:1.4rem;font-weight:800;color:#111;text-align:center;">📊 Общий прогресс проекта: <span style="color:#7C3AED;">47%</span></div>
 <div style="margin-bottom:10px;"><span style="display:inline-block;width:14px;height:14px;border-radius:3px;background:#7C3AED;margin-right:8px;"></span>⚙️ Управление проектом <strong>95%</strong><div style="margin-top:4px;height:18px;background:#e5e7eb;border-radius:9px;overflow:hidden;"><div style="height:100%;width:95%;background:#7C3AED;border-radius:9px;"></div></div></div>
 <div style="margin-bottom:10px;"><span style="display:inline-block;width:14px;height:14px;border-radius:3px;background:#DC2626;margin-right:8px;"></span>🌐 Сайт <strong>90%</strong><div style="margin-top:4px;height:18px;background:#e5e7eb;border-radius:9px;overflow:hidden;"><div style="height:100%;width:90%;background:#DC2626;border-radius:9px;"></div></div></div>
 <div style="margin-bottom:10px;"><span style="display:inline-block;width:14px;height:14px;border-radius:3px;background:#059669;margin-right:8px;"></span>📄 Информация и структура <strong>30%</strong><div style="margin-top:4px;height:18px;background:#e5e7eb;border-radius:9px;overflow:hidden;"><div style="height:100%;width:30%;background:#059669;border-radius:9px;"></div></div></div>
@@ -385,9 +385,11 @@ header.article-category,
   <div class="banner-col">
     <h3>✅ Сделано за день</h3>
     <ul>
-      <li>🔥 Переработана страница «Древние цивилизации»: CSS-ошибки, дерево разделов, левая колонка статей</li>
-      <li>🔥 Создана МЕТОДИКА_ПОДДЕРЖАНИЯ_СТРУКТУРЫ.md, удалены 44 временных скрипта</li>
-      <li>Техническая уборка: iframe видео, плашки→ссылки, иконки→теги</li>
+      <li>🔥 Написан и установлен MCP-сервер context-reader (3 инструмента: дерево, контекст, поиск)</li>
+      <li>🔥 Обработана папка «Древние цивилизации»: индексы, оглавления, ответ DeepSeek</li>
+      <li>🔥 Переработана страница «Древние цивилизации»: CSS-ошибки, дерево, колонка статей</li>
+      <li>Утверждена трёхзвенная архитектура: Chatbox → DeepSeek → Человек</li>
+      <li>Создана МЕТОДИКА_ПОДДЕРЖАНИЯ_СТРУКТУРЫ.md, удалены 44 скрипта</li>
     </ul>
   </div>
   <div class="banner-col">
@@ -423,11 +425,21 @@ header.article-category,
   <div class="scroll-area">
     <div class="entry">
       <span class="date">20.12.2026 • </span>
+      <span class="what">🔥 Написан и установлен MCP-сервер context-reader (mcp_context_server.py): 3 инструмента — read_tree, read_context, find_related. Свой сервер вместо Jinni (несовместим с mcp 2.x)</span>
+      <div class="chat-ref">📁 чат MCP-сервер</div>
+    </div>
+    <div class="entry">
+      <span class="date">20.12.2026 • </span>
+      <span class="what">Создана рабочая папка для DeepSeek + файлы: Оптика НП, Вектор папок, Дерево, Запросы. Получен ответ. Утверждена трёхзвенная архитектура: Chatbox (техника) → DeepSeek (смысл) → Человек (решение)</span>
+      <div class="chat-ref">📁 чат MCP-сервер</div>
+    </div>
+    <div class="entry">
+      <span class="date">20.12.2026 • </span>
       <span class="what">Создан файл 06_МЕТОДИКА_ПОДДЕРЖАНИЯ_СТРУКТУРЫ.md — правила работы с шаблонами. Удалены 44 временных скрипта отладки. Полезные перенесены в 03_СКРИПТЫ и zz_Scripts_10</span>
       <div class="chat-ref">📁 чат 07-10-02 «Работа с сайтом»</div>
     </div>
     <div class="entry">
-      <span class="date">18.12.2026 • </span>
+      <span class="date">20.12.2026 • </span>
       <span class="what">Создан кастомный layout techlog.html — полный обход темы Stack. Страница на всю ширину</span>
       <div class="chat-ref">📁 чат 00 «Общий обзор»</div>
     </div>
@@ -499,6 +511,11 @@ header.article-category,
   </div>
   <div class="scroll-area">
     <div class="entry">
+      <span class="date">20.12.2026 • </span>
+      <span class="what">🔥 Созданы индексы и оглавления для папки «Древние цивилизации»: сводный индекс (39 файлов), 939 заголовков H1-H3, 8 индексов + 8 оглавлений по папкам. Создана рабочая папка для DeepSeek с файлами оптики и запросов</span>
+      <div class="chat-ref">📁 чат MCP-сервер</div>
+    </div>
+    <div class="entry">
       <span class="date">14.12.2026 • </span>
       <span class="what">Фабрика смыслов: метаданные, метки (=, !, #), сквозная нумерация</span>
       <div class="chat-ref">📁 чат 03-02-01 «Информация (структурирование)»</div>
@@ -514,7 +531,7 @@ header.article-category,
       <div class="chat-ref">📁 чат 04-10-01 «Создание сайта на GitHub»</div>
     </div>
   </div>
-  <div class="next">Доформатировать файлы, наладить трансфер без ручных правок</div>
+  <div class="next">Продолжить обработку папок: серия 01-05, граница с Физикой Кармы, мегалиты. Следующая — 02. ИСТОКИ</div>
 </div>
 
 <!-- 04. Аудио -->
