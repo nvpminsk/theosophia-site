@@ -94,8 +94,9 @@ html,body{color:var(--text);transition:color .3s}
 .civ-title{font-size:18px;font-weight:700;letter-spacing:.02em}
 .civ-badge{font-size:11px;color:var(--civ-gold);border:1px solid rgba(214,176,112,.35);padding:3px 10px;border-radius:999px;white-space:nowrap}
 .civ-tree{position:relative;margin-top:14px;padding-left:52px;min-height:100px}
-.civ-tree::before{content:"";position:absolute;left:16px;top:-4px;bottom:10px;width:5px;background:linear-gradient(to bottom,#e3be7a 0%,#c9953a 30%,#e3be7a 55%,rgba(195,149,58,.3) 80%,rgba(195,149,58,.05) 100%);border-radius:3px;box-shadow:0 0 12px rgba(227,190,122,.3),0 0 4px rgba(227,190,122,.15)}
-.civ-tree::after{content:"";position:absolute;left:10px;top:-6px;width:17px;height:17px;background:radial-gradient(circle at 40% 35%,#f0d48a,#c9953a);border-radius:50%;box-shadow:0 0 12px rgba(227,190,122,.5)}
+.civ-tree::before{content:"";position:absolute;left:14px;top:0;bottom:0;width:8px;background:linear-gradient(to bottom,#e3be7a,#d4a84f 15%,#e3be7a 50%,#d4a84f 85%,#e3be7a);border-radius:4px;box-shadow:0 0 16px rgba(227,190,122,.4),0 0 6px rgba(227,190,122,.2),inset 0 0 4px rgba(255,235,180,.3)}
+.civ-tree::after{content:"";position:absolute;left:10px;top:-8px;width:16px;height:16px;background:radial-gradient(circle at 40% 35%,#f4dc9a,#c9953a);border-radius:50%;box-shadow:0 0 16px rgba(227,190,122,.6),0 0 6px rgba(227,190,122,.3)}
+.civ-tree-glow{position:absolute;left:10px;bottom:-4px;width:16px;height:16px;background:radial-gradient(circle at 40% 35%,#f4dc9a,#c9953a);border-radius:50%;box-shadow:0 0 16px rgba(227,190,122,.6),0 0 6px rgba(227,190,122,.3)}
 .civ-branch{position:relative;margin-bottom:14px}
 .civ-branch::before{content:"";position:absolute;left:-34px;top:0;width:30px;height:22px;border-left:2px solid var(--civ-gold);border-bottom:2px solid var(--civ-gold);border-radius:0 0 0 16px}
 .civ-branch::after{content:"";position:absolute;left:-6px;top:18px;width:8px;height:8px;border-right:2px solid var(--civ-gold);border-bottom:2px solid var(--civ-gold);transform:rotate(-45deg)}
@@ -290,6 +291,7 @@ summary.civ-summary:hover{background:rgba(214,176,112,.05)}
     <div style="font-size:11px;color:var(--civ-muted);margin-top:4px;">Нажмите на заголовок, чтобы развернуть все разделы →</div>
     <p class="civ-hero-desc">Исследование скрытых механизмов истории, сакральной географии и утерянных знаний человечества. От палимпсеста древних традиций к целостной картине планетарного развития. Синтез теософии, ведической хронологии, научных данных и духовного опыта для вскрытия истинных механизмов эволюции цивилизаций.</p>
   </div>
+
   <div class="civ-tree">
 
 {{ range $i, $s := .Sections.ByWeight }}
@@ -316,6 +318,7 @@ summary.civ-summary:hover{background:rgba(214,176,112,.05)}
 {{ end }}
 
   </div>
+  <div class="civ-tree-glow"></div>
 
 <script>
 (function(){
