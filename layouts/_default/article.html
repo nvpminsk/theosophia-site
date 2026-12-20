@@ -379,20 +379,14 @@ a:hover{color:var(--accent-gold-hover)}
       </div>
     </details>
 
-    <!-- Теги — свёрнут, первые 5 + «ещё» -->
+    <!-- Теги — свёрнут -->
     {{ with .Params.tags }}
-    {{ $allTags := . }}
-    {{ $showTags := first 5 $allTags }}
-    {{ $rest := after 5 $allTags }}
     <details class="sidebar-collapse">
-      <summary>🏷 Теги ({{ len $allTags }})</summary>
+      <summary>🏷 Теги ({{ len . }})</summary>
       <div class="collapse-content">
         <div class="tag-list">
-          {{ range $showTags }}
+          {{ range . }}
           <a href="{{ $.Site.BaseURL }}tags/{{ . | urlize }}/" class="tag">{{ . }}</a>
-          {{ end }}
-          {{ if $rest }}
-          <span class="tag-more">+ {{ len $rest }} ещё</span>
           {{ end }}
         </div>
       </div>
