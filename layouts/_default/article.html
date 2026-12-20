@@ -110,6 +110,19 @@ a:hover{color:var(--accent-gold-hover)}
 .nav-back a:hover{color:var(--accent-gold)}
 .nav-back .nav-section{font-size:.78rem;color:var(--text-muted);padding-left:18px}
 
+/* Дерево раздела */
+.section-tree{display:flex;flex-direction:column;gap:3px;font-size:.8rem}
+.section-tree .st-parent{font-size:.75rem;color:var(--text-muted);padding:2px 0;font-weight:500}
+.section-tree .st-parent:hover{color:var(--accent-gold)}
+.section-tree .st-section{margin-top:4px}
+.section-tree .st-section-title{font-size:.82rem;color:var(--accent-base);font-weight:600;padding:2px 0;display:block;border-left:2px solid var(--accent-base);padding-left:8px;margin-bottom:2px}
+.section-tree .st-section-title:hover{color:var(--accent-gold)}
+.section-tree .st-page{font-size:.78rem;color:var(--text-muted);padding:2px 0 2px 16px;display:block;position:relative}
+.section-tree .st-page::before{content:"";position:absolute;left:6px;top:50%;width:5px;height:1px;background:var(--border)}
+.section-tree .st-page:hover{color:var(--accent-gold)}
+.section-tree .st-page.active{color:var(--accent-gold);font-weight:600}
+.section-tree .st-page.active::before{background:var(--accent-gold);width:7px}
+
 /* Карточка идеи */
 .idea-card{border:1px solid var(--border);background:var(--panel-subtle);border-radius:var(--radius-sm);padding:14px 16px;margin-bottom:4px}
 .idea-card .label{font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-base);margin-bottom:6px}
@@ -317,14 +330,27 @@ a:hover{color:var(--accent-gold-hover)}
     <button class="sidebar-toggle" id="sidebarToggle" type="button">📋 Меню статьи</button>
     <div class="sidebar-content" id="sidebarContent">
 
-    <!-- Навигация -->
+    <!-- Дерево подраздела (все статьи и подразделы) -->
+    {{ with .Parent }}
+    {{ $current := $.RelPermalink }}
     <div class="sidebar-block">
-      <div class="sidebar-block-title">🔙 Навигация</div>
-      <div class="nav-back">
-        <a href="{{ with .Parent }}{{ .RelPermalink }}{{ end }}">↑ {{ with .Parent }}{{ .Title }}{{ end }}</a>
-        <a href="{{ with .Parent.Parent }}{{ .RelPermalink }}{{ end }}" class="nav-section">{{ with .Parent.Parent }}{{ .Title }}{{ end }}</a>
+      <div class="sidebar-block-title">📂 {{ .Title }}</div>
+      <div class="section-tree">
+        <a href="{{ .RelPermalink }}" class="st-parent">↑ Все статьи раздела</a>
+        {{ range .Sections }}
+        <div class="st-section">
+          <a href="{{ .RelPermalink }}" class="st-section-title">{{ .Title }}</a>
+          {{ range .RegularPages }}
+          <a href="{{ .RelPermalink }}" class="st-page{{ if eq .RelPermalink $current }} active{{ end }}">{{ .Title }}</a>
+          {{ end }}
+        </div>
+        {{ end }}
+        {{ range .RegularPages }}
+        <a href="{{ .RelPermalink }}" class="st-page{{ if eq .RelPermalink $current }} active{{ end }}">{{ .Title }}</a>
+        {{ end }}
       </div>
     </div>
+    {{ end }}
 
     <!-- Карточка идеи -->
     <div class="idea-card">
