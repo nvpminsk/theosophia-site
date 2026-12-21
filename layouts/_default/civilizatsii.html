@@ -179,6 +179,15 @@ html[data-theme=light] .update-item{background:rgba(255,250,240,.6);color:#1A0F0
 .update-title{font-size:.84rem;font-weight:500;line-height:1.3;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .update-section{font-size:.72rem;color:var(--civ-muted,#b9aa8e);white-space:nowrap}
 @media(max-width:600px){.update-item{grid-template-columns:1fr;gap:4px}.update-date{font-size:.7rem}}
+
+/* ========== HERO QUOTE ========== */
+.hero-quote{max-width:680px;margin:12px auto 0;padding:14px 20px;background:rgba(255,255,255,.06);border:1px solid rgba(214,176,112,.12);border-left:3px solid var(--civ-gold,#e3be7a);border-radius:0 10px 10px 0;text-align:center;backdrop-filter:blur(6px)}
+.hero-quote .quote-text{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.1rem;font-style:italic;line-height:1.4;color:#f3ead8;margin-bottom:4px}
+.hero-quote .quote-author{font-size:.78rem;color:var(--civ-gold,#e3be7a);font-weight:500}
+html[data-theme=light] .hero-quote{background:rgba(255,245,230,.3);border-left-color:#B45309}
+html[data-theme=light] .hero-quote .quote-text{color:#1A0F08}
+html[data-theme=light] .hero-quote .quote-author{color:#B45309}
+
 .page-footer{text-align:center;padding:18px 0;color:var(--muted);font-size:.7rem;border-top:1px solid var(--line);margin-top:10px;background:rgba(0,0,0,.1)}
 
 /* ========== RESPONSIVE ========== */
@@ -289,6 +298,12 @@ html[data-theme=light] .update-item{background:rgba(255,250,240,.6);color:#1A0F0
 </div>
 </div>
 </div>
+</div>
+
+<!-- СЛУЧАЙНАЯ ЦИТАТА -->
+<div class="hero-quote" id="heroQuote">
+  <div class="quote-text" id="quoteText">Загрузка...</div>
+  <div class="quote-author" id="quoteAuthor"></div>
 </div>
 
 <!-- ATLAS DEREVO -->
@@ -487,7 +502,38 @@ html[data-theme=light] .update-item{background:rgba(255,250,240,.6);color:#1A0F0
 </div>
 
 <script>
-(function(){var r=document.documentElement;var b=document.getElementById('themeToggle');var s=localStorage.getItem('gelios-theme');var t=s||'light';r.dataset.theme=t;b.textContent=t==='light'?'☀️':'🌙';b.addEventListener('click',function(){var n=r.dataset.theme==='light'?'dark':'light';r.dataset.theme=n;b.textContent=n==='light'?'☀️':'🌙';localStorage.setItem('gelios-theme',n)})})();
+(function(){
+  // Random quote
+  fetch('/theosophia-site/data/quotes.json')
+    .then(function(r){ return r.json(); })
+    .then(function(q){
+      var idx = Math.floor(Math.random() * q.length);
+      var quote = q[idx];
+      document.getElementById('quoteText').textContent = '\u201C' + quote.text + '\u201D';
+      document.getElementById('quoteAuthor').textContent = '\u2014 ' + quote.author;
+    })
+    .catch(function(){ /* fallback: keep loading text */ });
+
+  // Theme toggle
+  var r=document.documentElement;var b=document.getElementById('themeToggle');var s=localStorage.getItem('gelios-theme');var t=s||'light';r.dataset.theme=t;b.textContent=t==='light'?'☀️':'🌙';b.addEventListener('click',function(){var n=r.dataset.theme==='light'?'dark':'light';r.dataset.theme=n;b.textContent=n==='light'?'☀️':'🌙';localStorage.setItem('gelios-theme',n)});
+
+  // Tree toggle
+  (function(){
+    var toggle = document.getElementById('civToggle');
+    var icon = document.getElementById('civToggleIcon');
+    if (!toggle) return;
+    var allDetails = document.querySelectorAll('.civ-node');
+    var expanded = false;
+    toggle.addEventListener('click', function(){
+      expanded = !expanded;
+      allDetails.forEach(function(d){
+        if (expanded) d.setAttribute('open', '');
+        else d.removeAttribute('open');
+      });
+      icon.style.transform = expanded ? 'rotate(90deg)' : 'rotate(0deg)';
+    });
+  })();
+})();
 </script>
 </body>
 </html>
