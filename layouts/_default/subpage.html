@@ -535,7 +535,6 @@ a:hover{filter:brightness(1.2)}
     filter();
   }));
   filter();
-  doSort('date');
 
   // Sort cards
   const sortChips = Array.from(document.querySelectorAll('.sort-chip'));
@@ -567,6 +566,9 @@ a:hover{filter:brightness(1.2)}
       doSort(this.dataset.sort);
     });
   });
+
+  // Initial sort: newest first
+  doSort('date');
 })();
 </script>
 </body>
