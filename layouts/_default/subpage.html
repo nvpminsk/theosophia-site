@@ -524,8 +524,15 @@ a:hover{filter:brightness(1.2)}
   chips.forEach(ch => ch.addEventListener('click', function(){
     var axis = this.dataset.axis;
     var val = this.dataset.value;
-    if (axis === 'style') activeStyle = val;
-    if (axis === 'format') activeFormat = val;
+    var alreadyActive = this.classList.contains('active');
+    if (alreadyActive) {
+      // toggle off — reset to 'all'
+      if (axis === 'style') activeStyle = 'all';
+      if (axis === 'format') activeFormat = 'all';
+    } else {
+      if (axis === 'style') activeStyle = val;
+      if (axis === 'format') activeFormat = val;
+    }
     filter();
   }));
   filter();
