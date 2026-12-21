@@ -69,28 +69,25 @@ a:hover{filter:brightness(1.2)}
 .topbar-actions{display:flex;align-items:center;gap:10px;flex-shrink:0}
 .theme-toggle{width:34px;height:34px;border-radius:var(--radius-sm);border:1px solid var(--glass-border);background:var(--chip-bg);color:var(--topbar-text);cursor:pointer;display:grid;place-items:center;font-size:.9rem}
 
-/* ===== COMPACT HERO ===== */
+/* ===== COMPACT HERO (FULL-WIDTH) ===== */
 .subpage-wrap{max-width:1240px;margin:0 auto;padding:1.5rem 1.25rem 3rem;font-family:var(--font-sans);color:var(--text-main)}
-.sub-hero{position:relative;border-radius:var(--radius-card);overflow:hidden;padding:2rem 2.5rem;margin-bottom:1.5rem;border:1px solid var(--glass-border);box-shadow:var(--shadow-card);background:var(--hero-scrim),{{ if .Params.bg_image }}url({{ .Params.bg_image | relURL }}){{ else }}url(/theosophia-site/images/bg-civilizatsii.jpg){{ end }} center/cover no-repeat;color:#FFFFFF}
-.sub-hero-row{display:flex;justify-content:space-between;align-items:flex-start;gap:1.5rem;flex-wrap:wrap}
-.sub-hero-info{flex:1}
+.sub-hero{position:relative;width:100vw;left:50%;right:50%;margin-left:-50vw;margin-right:-50vw;padding:2.5rem calc((100vw - 1240px)/2 + 1.25rem);margin-bottom:1.5rem;border:none;border-bottom:1px solid var(--glass-border);box-shadow:var(--shadow-card);background:var(--hero-scrim),{{ if .Params.bg_image }}url({{ .Params.bg_image | relURL }}){{ else }}url(/theosophia-site/images/bg-civilizatsii.jpg){{ end }} center/cover no-repeat;color:#FFFFFF}
+.sub-hero-inner{display:flex;justify-content:space-between;align-items:flex-start;gap:1.5rem;flex-wrap:wrap;max-width:1240px;margin:0 auto}
+.sub-hero-left{flex:1;min-width:200px}
 .sub-kicker{font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:color-mix(in srgb, var(--sub-accent) 60%, gold);margin-bottom:.4rem;font-weight:600}
 .sub-hero h1{margin:0 0 .5rem;font-family:var(--font-serif);font-size:clamp(1.8rem,3.6vw,2.8rem);font-weight:600;line-height:1.08;color:#FFFFFF}
-.sub-subtitle{max-width:660px;font-size:.95rem;line-height:1.5;color:rgba(255,250,240,.85);margin:0 0 1rem}
-.sub-stats{display:grid;grid-template-columns:repeat(4,auto);gap:.75rem 1.2rem;background:rgba(0,0,0,.35);backdrop-filter:blur(6px);padding:.7rem 1.2rem;border-radius:10px;border:1px solid rgba(255,255,255,.08)}
-.sub-stat{text-align:center}
-.sub-stat strong{display:block;font-size:1.25rem;color:#FFF;font-weight:600}
-.sub-stat span{font-size:.68rem;color:rgba(255,250,240,.7)}
+.sub-subtitle{max-width:660px;font-size:.95rem;line-height:1.5;color:rgba(255,250,240,.85);margin:0}
+.sub-hero-symbol{width:110px;height:110px;flex-shrink:0;opacity:.9}
+.sub-hero-symbol img{width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 0 12px rgba(255,250,240,.15))}
 
-/* ===== FILTER BAR ===== */
-.filter-bar{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem 1.2rem;padding:.8rem 1rem;margin-bottom:1.5rem;border-radius:10px;background:var(--glass-bg);backdrop-filter:blur(8px);border:1px solid var(--glass-border);box-shadow:var(--shadow-card)}
-.filter-group{display:flex;flex-wrap:wrap;align-items:center;gap:.35rem}
-.filter-label{font-size:.72rem;color:var(--text-muted);font-weight:500;margin-right:.15rem}
-.chip{cursor:pointer;font-size:.78rem;padding:.3rem .7rem;border-radius:999px;border:1px solid var(--chip-border);background:var(--chip-bg);color:var(--text-main);transition:var(--transition);font-family:var(--font-sans);white-space:nowrap}
-.chip:hover{border-color:color-mix(in srgb, var(--sub-accent) 60%, gold)}
-.chip.active{background:var(--chip-active-bg);border-color:color-mix(in srgb, var(--sub-accent) 60%, gold);color:var(--chip-active-text)}
-.chip-count{opacity:.6;margin-left:.2rem;font-variant-numeric:tabular-nums;font-size:.7rem}
-.filter-counter{font-size:.75rem;color:var(--text-muted);white-space:nowrap}
+/* ===== FORMAT STRIP (все видно сразу) ===== */
+.format-strip{display:flex;flex-wrap:wrap;gap:.5rem;padding:.7rem 0;margin-bottom:1.5rem;align-items:center}
+.format-strip-label{font-size:.72rem;color:var(--text-muted);font-weight:500;margin-right:.2rem}
+.format-chip{font-size:.78rem;padding:.35rem .65rem;border-radius:999px;border:1px solid var(--chip-border);background:var(--chip-bg);color:var(--text-main);cursor:pointer;transition:var(--transition);font-family:var(--font-sans);white-space:nowrap}
+.format-chip:hover{border-color:color-mix(in srgb, var(--sub-accent) 60%, gold)}
+.format-chip.active{background:var(--chip-active-bg);border-color:color-mix(in srgb, var(--sub-accent) 60%, gold);color:var(--chip-active-text)}
+.format-chip.inactive{opacity:.45}
+.filter-counter{font-size:.75rem;color:var(--text-muted);margin-left:auto;white-space:nowrap}
 
 /* ===== CARD GRID ===== */
 .articles-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem;margin-bottom:1.5rem}
@@ -172,54 +169,36 @@ a:hover{filter:brightness(1.2)}
 <!-- ===== MAIN CONTENT ===== -->
 <div class="subpage-wrap">
 
-  <!-- ===== COMPACT HERO ===== -->
+  <!-- ===== COMPACT HERO (FULL-WIDTH) ===== -->
   <header class="sub-hero">
-    <div class="sub-hero-row">
-      <div class="sub-hero-info">
+    <div class="sub-hero-inner">
+      <div class="sub-hero-left">
         <div class="sub-kicker">{{ .Parent.Title }} · Подраздел</div>
         <h1>{{ .Title }}</h1>
-        {{ with .Params.subtitle }}
-        <p class="sub-subtitle">{{ . }}</p>
-        {{ end }}
+        {{ with .Params.subtitle }}<p class="sub-subtitle">{{ . }}</p>{{ end }}
       </div>
-      {{ $articleCount := len .RegularPagesRecursive }}
-      {{ $videos := where .RegularPagesRecursive ".Params.video" "!=" nil }}
-      {{ $audios := where .RegularPagesRecursive ".Params.audio" "!=" nil }}
-      {{ $presentations := where .RegularPagesRecursive ".Params.presentation" "!=" nil }}
-      <div class="sub-stats">
-        <div class="sub-stat"><strong>{{ $articleCount }}</strong><span>статей</span></div>
-        <div class="sub-stat"><strong>{{ len $videos }}</strong><span>видео</span></div>
-        <div class="sub-stat"><strong>{{ len $audios }}</strong><span>аудио</span></div>
-        <div class="sub-stat"><strong>{{ len $presentations }}</strong><span>презент.</span></div>
+      <div class="sub-hero-symbol">
+        <img src="/theosophia-site/images/icons/01-simvolizm.png" alt="Символ раздела">
       </div>
     </div>
   </header>
 
-  <!-- ===== FILTER BAR ===== -->
+  <!-- ===== FORMAT STRIP (все форматы сразу видны) ===== -->
   {{ $allArticles := .RegularPagesRecursive }}
-  <div class="filter-bar" id="filterBar">
-    <div class="filter-group" id="styleFilters">
-      <span class="filter-label">Стиль:</span>
-      <button class="chip active" data-filter="style" data-value="all">Все <span class="chip-count">{{ len $allArticles }}</span></button>
-      {{ $science := where $allArticles ".Params.style" "scientific" }}
-      {{ if $science }}<button class="chip" data-filter="style" data-value="scientific">🔬 Научное <span class="chip-count">{{ len $science }}</span></button>{{ end }}
-      {{ $popular := where $allArticles ".Params.style" "popular" }}
-      {{ if $popular }}<button class="chip" data-filter="style" data-value="popular">🌐 Популярное <span class="chip-count">{{ len $popular }}</span></button>{{ end }}
-      {{ $fiction := where $allArticles ".Params.style" "fiction" }}
-      {{ if $fiction }}<button class="chip" data-filter="style" data-value="fiction">📖 Художественное <span class="chip-count">{{ len $fiction }}</span></button>{{ end }}
-      {{ $dialogue := where $allArticles ".Params.style" "dialogue" }}
-      {{ if $dialogue }}<button class="chip" data-filter="style" data-value="dialogue">🎙 Диалог <span class="chip-count">{{ len $dialogue }}</span></button>{{ end }}
-    </div>
-    <div class="filter-group" id="formatFilters">
-      <span class="filter-label">Формат:</span>
-      <button class="chip active" data-filter="format" data-value="all">Все</button>
-      {{ $author := where $allArticles ".Params.format" "native" }}
-      {{ if $author }}<button class="chip" data-filter="format" data-value="native">✦ Авторский</button>{{ end }}
-      {{ $dialogueFormat := where $allArticles ".Params.format" "dialogue" }}
-      {{ if $dialogueFormat }}<button class="chip" data-filter="format" data-value="dialogue">🎙 Диалог</button>{{ end }}
-      {{ $source := where $allArticles ".Params.format" "foreign" }}
-      {{ if $source }}<button class="chip" data-filter="format" data-value="foreign">📎 Источник</button>{{ end }}
-    </div>
+  {{ $science := where $allArticles ".Params.style" "scientific" }}
+  {{ $popular := where $allArticles ".Params.style" "popular" }}
+  {{ $fiction := where $allArticles ".Params.style" "fiction" }}
+  {{ $dialogue := where $allArticles ".Params.style" "dialogue" }}
+  {{ $author := where $allArticles ".Params.format" "native" }}
+  {{ $source := where $allArticles ".Params.format" "foreign" }}
+  <div class="format-strip" id="formatStrip">
+    <span class="format-chip active" data-filter="all">☰ Все</span>
+    {{ if $science }}<span class="format-chip" data-filter="scientific">🔬 Научное ({{ len $science }})</span>{{ end }}
+    {{ if $popular }}<span class="format-chip" data-filter="popular">🌐 Популярное ({{ len $popular }})</span>{{ end }}
+    {{ if $fiction }}<span class="format-chip" data-filter="fiction">📖 Художественное ({{ len $fiction }})</span>{{ end }}
+    {{ if $author }}<span class="format-chip" data-filter="native">✦ Авторское ({{ len $author }})</span>{{ end }}
+    {{ if $source }}<span class="format-chip" data-filter="foreign">📎 Источник ({{ len $source }})</span>{{ end }}
+    {{ if $dialogue }}<span class="format-chip" data-filter="dialogue">🎙 Диалог ({{ len $dialogue }})</span>{{ end }}
     <span class="filter-counter" id="filterCounter"></span>
   </div>
 
@@ -260,6 +239,10 @@ a:hover{filter:brightness(1.2)}
   </section>
 
   <!-- ===== MEDIA DRAWER ===== -->
+  {{ $allMedia := .RegularPagesRecursive }}
+  {{ $videos := where $allMedia ".Params.video" "!=" nil }}
+  {{ $audios := where $allMedia ".Params.audio" "!=" nil }}
+  {{ $presentations := where $allMedia ".Params.presentation" "!=" nil }}
   {{ if or $videos $audios $presentations }}
   <details class="media-drawer">
     <summary>
@@ -342,37 +325,26 @@ a:hover{filter:brightness(1.2)}
     applyTheme(c==='dark'?'light':'dark');
   });
 
-  // Article filter
+  // Article filter — format strip
   const cards = Array.from(document.querySelectorAll('.article-card'));
-  const styleChips = Array.from(document.querySelectorAll('#styleFilters .chip'));
-  const formatChips = Array.from(document.querySelectorAll('#formatFilters .chip'));
+  const chips = Array.from(document.querySelectorAll('.format-chip'));
   const counter = document.getElementById('filterCounter');
 
-  function filter(){
-    const activeStyle = (styleChips.find(b => b.classList.contains('active')) || {}).dataset?.value || 'all';
-    const activeFormat = (formatChips.find(b => b.classList.contains('active')) || {}).dataset?.value || 'all';
+  function filter(activeFilter){
     let shown = 0;
     cards.forEach(c => {
-      const ms = activeStyle === 'all' || c.dataset.style === activeStyle;
-      const mf = activeFormat === 'all' || c.dataset.format === activeFormat;
-      const show = ms && mf;
-      c.classList.toggle('hidden', !show);
-      if (show) shown++;
+      const match = activeFilter === 'all' || c.dataset.style === activeFilter || c.dataset.format === activeFilter || c.dataset.category === activeFilter;
+      c.classList.toggle('hidden', !match);
+      if (match) shown++;
     });
-    if (counter) counter.textContent = 'Показано ' + shown + ' из ' + cards.length;
+    chips.forEach(ch => ch.classList.toggle('active', ch.dataset.filter === activeFilter));
+    if (counter) counter.textContent = shown + ' из ' + cards.length;
   }
 
-  styleChips.forEach(b => b.addEventListener('click', function(){
-    styleChips.forEach(x => x.classList.remove('active'));
-    this.classList.add('active');
-    filter();
+  chips.forEach(ch => ch.addEventListener('click', function(){
+    filter(this.dataset.filter);
   }));
-  formatChips.forEach(b => b.addEventListener('click', function(){
-    formatChips.forEach(x => x.classList.remove('active'));
-    this.classList.add('active');
-    filter();
-  }));
-  filter();
+  filter('all');
 })();
 </script>
 </body>
