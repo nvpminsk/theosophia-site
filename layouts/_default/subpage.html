@@ -24,8 +24,8 @@
   --text-muted: #B8AA99;
   --chip-bg: rgba(255, 255, 255, 0.05);
   --chip-border: rgba(255, 255, 255, 0.15);
-  --chip-active-bg: color-mix(in srgb, var(--sub-accent) 45%, transparent);
-  --chip-active-text: #FFF8EC;
+  --chip-active-bg: color-mix(in srgb, var(--sub-accent) 30%, transparent);
+  --chip-active-text: #F5E6C8;
   --badge-bg: rgba(255, 255, 255, 0.06);
   --badge-text: #E8CFA0;
   --divider: rgba(255, 255, 255, 0.08);
@@ -43,8 +43,8 @@ html[data-theme="light"] {
   --text-muted: #5C4B3E;
   --chip-bg: rgba(26, 15, 8, 0.04);
   --chip-border: rgba(26, 15, 8, 0.16);
-  --chip-active-bg: var(--sub-accent);
-  --chip-active-text: #FFFFFF;
+  --chip-active-bg: color-mix(in srgb, var(--sub-accent) 22%, #FFF5E6);
+  --chip-active-text: #5A3A10;
   --badge-bg: color-mix(in srgb, var(--sub-accent) 12%, transparent);
   --badge-text: color-mix(in srgb, var(--sub-accent) 80%, black);
   --divider: rgba(26, 15, 8, 0.10);
@@ -125,7 +125,7 @@ a:hover{filter:brightness(1.2)}
 .sb-section-list{display:flex;flex-direction:column;gap:.25rem}
 .sb-section-link{font-size:.78rem;color:var(--text-muted);padding:.3rem .5rem;border-radius:4px;text-decoration:none;transition:var(--transition)}
 .sb-section-link:hover{color:var(--text-main);background:var(--chip-bg)}
-.sb-section-link.active{color:var(--chip-active-text);background:var(--chip-active-bg);font-weight:600}
+.sb-section-link.active{color:color-mix(in srgb, var(--sub-accent) 70%, gold);background:var(--chip-bg);font-weight:600}
 
 /* ===== FORMAT STRIP (одна строка) ===== */
 .format-strip{display:flex;flex-wrap:wrap;align-items:center;gap:.35rem .5rem;margin-bottom:1.2rem;padding:.5rem 0}
@@ -177,7 +177,7 @@ a:hover{filter:brightness(1.2)}
 @media(max-width:768px){.neighbors-grid{grid-template-columns:1fr}}
 .neighbor-link{display:flex;align-items:center;justify-content:space-between;padding:.7rem 1rem;border-radius:8px;text-decoration:none;color:var(--text-main);border:1px solid var(--glass-border);background:var(--glass-bg);font-size:.84rem;transition:var(--transition)}
 .neighbor-link:hover{border-color:color-mix(in srgb, var(--sub-accent) 60%, gold)}
-.neighbor-link.current{border-color:color-mix(in srgb, var(--sub-accent) 60%, gold);background:var(--chip-active-bg)}
+.neighbor-link.current{border-color:color-mix(in srgb, var(--sub-accent) 40%, gold);background:var(--chip-bg)}
 
 /* ===== FOOTER ===== */
 .site-footer{border-top:1px solid var(--divider);padding:24px 0;margin-top:24px;font-size:.82rem;color:var(--text-muted)}
