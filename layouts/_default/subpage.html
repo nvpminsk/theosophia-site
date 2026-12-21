@@ -90,7 +90,7 @@ a:hover{filter:brightness(1.2)}
 .sub-hero-symbol img{width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 0 12px rgba(255,250,240,.15))}
 
 /* ===== SORT BAR ===== */
-.sort-bar{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem;margin-bottom:1rem;padding:.4rem 0}
+.sort-bar{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem;margin-bottom:1rem;padding:.4rem 0;justify-content:flex-end}
 .sort-label{font-size:.72rem;color:var(--text-muted);font-weight:500}
 .sort-chip{cursor:pointer;font-size:.74rem;padding:.2rem .65rem;border-radius:999px;border:1px solid var(--chip-border);background:var(--chip-bg);color:var(--text-muted);transition:var(--transition);font-family:var(--font-sans)}
 .sort-chip:hover{border-color:color-mix(in srgb, var(--sub-accent) 60%, gold)}
@@ -284,9 +284,8 @@ a:hover{filter:brightness(1.2)}
   <!-- ===== SORT BAR ===== -->
   <div class="sort-bar">
     <span class="sort-label">📌 Сортировка:</span>
-    <span class="sort-chip active" data-sort="default">По умолчанию</span>
     <span class="sort-chip" data-sort="title">По алфавиту А→Я</span>
-    <span class="sort-chip" data-sort="date">Сначала новые</span>
+    <span class="sort-chip active" data-sort="date">Сначала новые</span>
   </div>
 
   <!-- ===== CONTENT WITH SIDEBAR ===== -->
@@ -536,6 +535,7 @@ a:hover{filter:brightness(1.2)}
     filter();
   }));
   filter();
+  doSort('date');
 
   // Sort cards
   const sortChips = Array.from(document.querySelectorAll('.sort-chip'));
@@ -555,16 +555,8 @@ a:hover{filter:brightness(1.2)}
       sorted.sort(function(a, b) {
         return (b.dataset.date || '').localeCompare(a.dataset.date || '');
       });
-    } else {
-      // default: restore original order
-      sorted = cards;
     }
-    if (mode !== 'default') {
-      sorted.forEach(function(c) { grid.appendChild(c); });
-    } else {
-      // restore by re-inserting original array order
-      cards.forEach(function(c) { grid.appendChild(c); });
-    }
+    sorted.forEach(function(c) { grid.appendChild(c); });
     sortChips.forEach(function(ch) {
       ch.classList.toggle('active', ch.dataset.sort === mode);
     });
