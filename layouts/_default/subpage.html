@@ -104,6 +104,11 @@ a:hover{filter:brightness(1.2)}
 .format-chip.active{background:var(--chip-active-bg);border-color:color-mix(in srgb, var(--sub-accent) 60%, gold);color:var(--chip-active-text)}
 .filter-counter{font-size:.75rem;color:var(--text-muted);margin-left:auto;white-space:nowrap}
 
+/* ===== DESCRIPTION CARD ===== */
+.subsection-card{background:var(--glass-bg);backdrop-filter:blur(6px);border:1px solid var(--glass-border);border-left:3px solid color-mix(in srgb, var(--sub-accent) 70%, gold);border-radius:8px;padding:1rem 1.2rem;margin-bottom:1rem}
+.subsection-card-title{font-size:.7rem;font-weight:600;text-transform:uppercase;letter-spacing:.06em;color:color-mix(in srgb, var(--sub-accent) 70%, gold);margin-bottom:.4rem}
+.subsection-card-text{font-family:var(--font-serif);font-size:.95rem;line-height:1.5;color:var(--text-main);opacity:.9}
+
 /* ===== CARD GRID ===== */
 .articles-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem;margin-bottom:1.5rem}
 @media(max-width:960px){.articles-grid{grid-template-columns:repeat(2,1fr)}}
@@ -198,6 +203,14 @@ a:hover{filter:brightness(1.2)}
     </div>
   </header>
 
+  <!-- ===== О ПОДРАЗДЕЛЕ ===== -->
+  {{ with .Params.subtitle }}
+  <div class="subsection-card">
+    <div class="subsection-card-title">📖 О подразделе</div>
+    <div class="subsection-card-text">{{ . }}</div>
+  </div>
+  {{ end }}
+
   <!-- ===== SOURCE CHIPS (одна строка) ===== -->
   {{ $allArticles := .RegularPagesRecursive }}
   {{ $native := where $allArticles ".Params.format" "native" | len }}
@@ -247,14 +260,6 @@ a:hover{filter:brightness(1.2)}
     </div>
     {{ end }}
 
-    <div class="sb-block">
-      <div class="sb-title">🎙 Источники</div>
-      <div class="sb-list">
-        <span class="sb-item"><span class="sb-icon">✦</span> Статьи проекта ГЕЛИОС</span>
-        <span class="sb-item"><span class="sb-icon">🎙</span> Диалоги с экспертом</span>
-        <span class="sb-item"><span class="sb-icon">📎</span> Внешние материалы</span>
-      </div>
-    </div>
   </aside>
 
   <!-- ===== ARTICLE GRID ===== -->
