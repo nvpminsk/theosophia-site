@@ -80,10 +80,22 @@ a:hover{filter:brightness(1.2)}
 .sub-hero-symbol{width:110px;height:110px;flex-shrink:0;opacity:.9}
 .sub-hero-symbol img{width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 0 12px rgba(255,250,240,.15))}
 
-/* ===== FORMAT STRIP (две строки с подписями) ===== */
-.format-strip{display:flex;flex-direction:column;gap:.3rem;margin-bottom:1.5rem;padding:.6rem 0}
-.format-row{display:flex;flex-wrap:wrap;align-items:center;gap:.3rem .5rem}
-.format-label{font-size:.7rem;color:var(--text-muted);font-weight:600;letter-spacing:.04em;text-transform:uppercase;min-width:105px;margin-right:.1rem}
+/* ===== SIDEBAR ===== */
+.content-with-sidebar{display:grid;grid-template-columns:200px 1fr;gap:1.2rem;align-items:start}
+@media(max-width:768px){.content-with-sidebar{grid-template-columns:1fr}}
+.subpage-sidebar{position:sticky;top:90px;display:flex;flex-direction:column;gap:.8rem;padding:.5rem 0}
+.sb-block{border-radius:8px;background:var(--glass-bg);backdrop-filter:blur(6px);border:1px solid var(--glass-border);padding:.8rem .9rem}
+.sb-title{font-size:.68rem;font-weight:600;text-transform:uppercase;letter-spacing:.06em;color:color-mix(in srgb, var(--sub-accent) 70%, gold);margin-bottom:.5rem}
+.sb-list{display:flex;flex-direction:column;gap:.35rem}
+.sb-item{font-size:.76rem;color:var(--text-muted);display:flex;align-items:center;gap:.4rem}
+.sb-icon{font-size:.85rem;width:20px;text-align:center}
+.sb-note{font-size:.7rem;color:var(--text-muted);opacity:.6;margin-top:.4rem;line-height:1.3}
+.sb-media-list{display:flex;flex-direction:column;gap:.3rem}
+.sb-media-item{font-size:.78rem;color:var(--text-main);padding:.35rem .5rem;border-radius:6px;background:var(--chip-bg);border:1px solid var(--chip-border);display:flex;align-items:center;gap:.4rem}
+.subpage-main{min-width:0}
+
+/* ===== FORMAT STRIP (одна строка) ===== */
+.format-strip{display:flex;flex-wrap:wrap;align-items:center;gap:.35rem .5rem;margin-bottom:1.2rem;padding:.5rem 0}
 .format-chip{font-size:.78rem;padding:.25rem .7rem;border-radius:999px;border:1px solid var(--chip-border);background:var(--chip-bg);color:var(--text-main);cursor:pointer;transition:var(--transition);font-family:var(--font-sans);white-space:nowrap}
 .format-chip:hover{border-color:color-mix(in srgb, var(--sub-accent) 60%, gold)}
 .format-chip.active{background:var(--chip-active-bg);border-color:color-mix(in srgb, var(--sub-accent) 60%, gold);color:var(--chip-active-text)}
@@ -183,35 +195,62 @@ a:hover{filter:brightness(1.2)}
     </div>
   </header>
 
-  <!-- ===== FORMAT STRIP (две строки: стиль + источник) ===== -->
+  <!-- ===== SOURCE CHIPS (одна строка) ===== -->
   {{ $allArticles := .RegularPagesRecursive }}
-  {{ $science := where $allArticles ".Params.style" "scientific" }}
-  {{ $popular := where $allArticles ".Params.style" "popular" }}
-  {{ $fiction := where $allArticles ".Params.style" "fiction" | len }}
-  {{ $esoteric := where $allArticles ".Params.style" "esoteric" | len }}
   {{ $native := where $allArticles ".Params.format" "native" | len }}
   {{ $foreign := where $allArticles ".Params.format" "foreign" | len }}
   {{ $dialogue := where $allArticles ".Params.format" "dialogue" | len }}
   <div class="format-strip" id="formatStrip">
-    <div class="format-row">
-      <span class="format-label">🎙 Источник:</span>
-      <span class="format-chip active" data-axis="format" data-value="all">☰ Все</span>
-      <span class="format-chip" data-axis="format" data-value="dialogue"{{ if not $dialogue }} style="opacity:.4"{{ end }}>🎙 Диалоги с экспертом{{ if $dialogue }} — {{ $dialogue }}{{ end }}</span>
-      <span class="format-chip" data-axis="format" data-value="native"{{ if not $native }} style="opacity:.4"{{ end }}>✦ Статьи проекта ГЕЛИОС{{ if $native }} — {{ $native }}{{ end }}</span>
-      <span class="format-chip" data-axis="format" data-value="foreign"{{ if not $foreign }} style="opacity:.4"{{ end }}>📎 Внешние статьи{{ if $foreign }} — {{ $foreign }}{{ end }}</span>
-    </div>
-    <div class="format-row">
-      <span class="format-label">📖 Стиль:</span>
-      <span class="format-chip active" data-axis="style" data-value="all">☰ Все</span>
-      <span class="format-chip" data-axis="style" data-value="popular"{{ if not $popular }} style="opacity:.4"{{ end }}>🌐 Научно-популярный{{ if $popular }} — {{ $popular }}{{ end }}</span>
-      <span class="format-chip" data-axis="style" data-value="esoteric"{{ if not $esoteric }} style="opacity:.4"{{ end }}>🔮 Эзотерический{{ if $esoteric }} — {{ $esoteric }}{{ end }}</span>
-      <span class="format-chip" data-axis="style" data-value="scientific"{{ if not $science }} style="opacity:.4"{{ end }}>🔬 Научный стиль{{ if $science }} — {{ $science }}{{ end }}</span>
-      <span class="format-chip" data-axis="style" data-value="fiction"{{ if not $fiction }} style="opacity:.4"{{ end }}>📖 Художественный{{ if $fiction }} — {{ $fiction }}{{ end }}</span>
-    </div>
+    <span class="format-chip active" data-axis="format" data-value="all">☰ Все источники</span>
+    <span class="format-chip" data-axis="format" data-value="dialogue"{{ if not $dialogue }} style="opacity:.4"{{ end }}>🎙 Диалоги с экспертом{{ if $dialogue }} — {{ $dialogue }}{{ end }}</span>
+    <span class="format-chip" data-axis="format" data-value="native"{{ if not $native }} style="opacity:.4"{{ end }}>✦ Статьи проекта ГЕЛИОС{{ if $native }} — {{ $native }}{{ end }}</span>
+    <span class="format-chip" data-axis="format" data-value="foreign"{{ if not $foreign }} style="opacity:.4"{{ end }}>📎 Внешние материалы{{ if $foreign }} — {{ $foreign }}{{ end }}</span>
     <span class="filter-counter" id="filterCounter"></span>
   </div>
 
+  <!-- ===== CONTENT WITH SIDEBAR ===== -->
+  <div class="content-with-sidebar">
+
+  <!-- ===== SIDEBAR ===== -->
+  <aside class="subpage-sidebar">
+    <div class="sb-block">
+      <div class="sb-title">📖 Стили изложения</div>
+      <div class="sb-list">
+        <span class="sb-item"><span class="sb-icon">🔬</span> Научный стиль</span>
+        <span class="sb-item"><span class="sb-icon">🌐</span> Научно-популярный</span>
+        <span class="sb-item"><span class="sb-icon">🔮</span> Эзотерический</span>
+        <span class="sb-item"><span class="sb-icon">📖</span> Художественный</span>
+      </div>
+      <div class="sb-note">Каждый материал отмечен бейджем стиля. Источник указан в верхней панели.</div>
+    </div>
+
+    {{ $allMedia := .RegularPagesRecursive }}
+    {{ $videos := where $allMedia ".Params.video" "!=" nil | len }}
+    {{ $audios := where $allMedia ".Params.audio" "!=" nil | len }}
+    {{ $presentations := where $allMedia ".Params.presentation" "!=" nil | len }}
+    {{ if or $videos $audios $presentations }}
+    <div class="sb-block">
+      <div class="sb-title">📹 Медиа подраздела</div>
+      <div class="sb-media-list">
+        {{ if $videos }}<span class="sb-media-item">🎬 Видео — {{ $videos }}</span>{{ end }}
+        {{ if $audios }}<span class="sb-media-item">🎧 Аудио — {{ $audios }}</span>{{ end }}
+        {{ if $presentations }}<span class="sb-media-item">📊 Презентации — {{ $presentations }}</span>{{ end }}
+      </div>
+    </div>
+    {{ end }}
+
+    <div class="sb-block">
+      <div class="sb-title">🎙 Источники</div>
+      <div class="sb-list">
+        <span class="sb-item"><span class="sb-icon">✦</span> Статьи проекта ГЕЛИОС</span>
+        <span class="sb-item"><span class="sb-icon">🎙</span> Диалоги с экспертом</span>
+        <span class="sb-item"><span class="sb-icon">📎</span> Внешние материалы</span>
+      </div>
+    </div>
+  </aside>
+
   <!-- ===== ARTICLE GRID ===== -->
+  <main class="subpage-main">
   <section class="articles-grid" id="articlesGrid">
     {{ range $allArticles }}
     {{ $style := .Params.style | default "popular" }}
@@ -220,16 +259,15 @@ a:hover{filter:brightness(1.2)}
       <div>
         <div class="card-badges">
           <span class="card-style-badge">
-            {{ if eq $style "scientific" }}🔬 Научное
-            {{ else if eq $style "fiction" }}📖 Художественное
-            {{ else if eq $style "dialogue" }}🎙 Диалог
-            {{ else }}🌐 Популярное{{ end }}
+            {{ if eq $style "scientific" }}🔬 Научный стиль
+            {{ else if eq $style "esoteric" }}🔮 Эзотерический
+            {{ else if eq $style "fiction" }}📖 Художественный
+            {{ else }}🌐 Научно-популярный{{ end }}
           </span>
           <span class="card-format-badge">
-            {{ if eq $format "native" }}✦ Авторский
-            {{ else if eq $format "dialogue" }}🎙 Беседа
-            {{ else if eq $format "foreign" }}📎 Источник
-            {{ else }}✦ Статья{{ end }}
+            {{ if eq $format "dialogue" }}🎙 Диалог с экспертом
+            {{ else if eq $format "foreign" }}📎 Внешний материал
+            {{ else }}✦ Статья ГЕЛИОС{{ end }}
           </span>
         </div>
         <h2>{{ .Title }}</h2>
@@ -246,6 +284,8 @@ a:hover{filter:brightness(1.2)}
     </a>
     {{ end }}
   </section>
+  </main>
+  </div>
 
   <!-- ===== MEDIA DRAWER ===== -->
   {{ $allMedia := .RegularPagesRecursive }}
@@ -334,73 +374,27 @@ a:hover{filter:brightness(1.2)}
     applyTheme(c==='dark'?'light':'dark');
   });
 
-  // Article filter — smart with compatibility
+  // Article filter — by source only
   const cards = Array.from(document.querySelectorAll('.article-card'));
   const chips = Array.from(document.querySelectorAll('.format-chip'));
   const counter = document.getElementById('filterCounter');
-  var activeStyle = 'all';
   var activeFormat = 'all';
 
-  // Compatibility: which styles are allowed for each format
-  const compat = {
-    'all': ['all', 'popular', 'esoteric', 'scientific', 'fiction'],
-    'dialogue': ['popular'],
-    'native': ['popular', 'esoteric', 'scientific', 'fiction'],
-    'foreign': ['popular', 'esoteric', 'scientific']
-  };
-  // Reverse: which formats are allowed for each style
-  const compatReverse = {
-    'all': ['all', 'dialogue', 'native', 'foreign'],
-    'popular': ['dialogue', 'native', 'foreign'],
-    'esoteric': ['native', 'foreign'],
-    'scientific': ['native', 'foreign'],
-    'fiction': ['native']
-  };
-
   function filter(){
-    var allowedStyles = compat[activeFormat] || ['all'];
-    var allowedFormats = compatReverse[activeStyle] || ['all'];
-
     let shown = 0;
     cards.forEach(c => {
-      var ms = activeStyle === 'all' || allowedStyles.includes('all') || allowedStyles.includes(c.dataset.style);
-      var mf = activeFormat === 'all' || allowedFormats.includes('all') || allowedFormats.includes(c.dataset.format);
-      var show = ms && mf;
-      // Also check exact match: style must match activeStyle or activeStyle=all
-      var exactStyle = activeStyle === 'all' || c.dataset.style === activeStyle;
-      var exactFormat = activeFormat === 'all' || c.dataset.format === activeFormat;
-      c.classList.toggle('hidden', !(exactStyle && exactFormat));
-      if (exactStyle && exactFormat) shown++;
+      var match = activeFormat === 'all' || c.dataset.format === activeFormat;
+      c.classList.toggle('hidden', !match);
+      if (match) shown++;
     });
-
-    // Update chip active states
     chips.forEach(ch => {
-      var axis = ch.dataset.axis;
-      var val = ch.dataset.value;
-      if (axis === 'style') ch.classList.toggle('active', val === activeStyle);
-      if (axis === 'format') ch.classList.toggle('active', val === activeFormat);
-    });
-    // Dim incompatible chips
-    chips.forEach(ch => {
-      var axis = ch.dataset.axis;
-      var val = ch.dataset.value;
-      if (axis === 'style' && val !== 'all') {
-        var isAllowed = (compat[activeFormat] || ['all']).includes(val);
-        ch.style.opacity = isAllowed ? '1' : '0.35';
-      }
-      if (axis === 'format' && val !== 'all') {
-        var isAllowed = (compatReverse[activeStyle] || ['all']).includes(val);
-        ch.style.opacity = isAllowed ? '1' : '0.35';
-      }
+      ch.classList.toggle('active', ch.dataset.value === activeFormat);
     });
     if (counter) counter.textContent = shown + ' из ' + cards.length;
   }
 
   chips.forEach(ch => ch.addEventListener('click', function(){
-    var axis = this.dataset.axis;
-    var val = this.dataset.value;
-    if (axis === 'style') activeStyle = val;
-    if (axis === 'format') activeFormat = val;
+    activeFormat = this.dataset.value;
     filter();
   }));
   filter();
