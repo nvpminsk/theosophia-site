@@ -99,7 +99,19 @@ a:hover{filter:brightness(1.2)}
 .sb-tag{font-size:.7rem;padding:.2rem .5rem;border-radius:4px;background:var(--chip-bg);color:var(--text-muted);border:1px solid var(--chip-border);text-decoration:none;transition:var(--transition)}
 .sb-tag:hover{color:var(--accent-base);border-color:color-mix(in srgb, var(--sub-accent) 60%, gold)}
 .sb-tag-more{font-size:.68rem;color:var(--text-muted);opacity:.6}
-.subpage-main{min-width:0}
+/* ===== COLLAPSIBLE ===== */
+.sb-collapse{border-radius:8px;background:var(--glass-bg);backdrop-filter:blur(6px);border:1px solid var(--glass-border);overflow:hidden}
+.sb-collapse-title{cursor:pointer;list-style:none;padding:.8rem .9rem;display:flex;align-items:center;justify-content:space-between;font-size:.68rem;font-weight:600;text-transform:uppercase;letter-spacing:.06em;color:color-mix(in srgb, var(--sub-accent) 70%, gold);margin:0}
+.sb-collapse-title::-webkit-details-marker{display:none}
+.sb-collapse-title::after{content:"▾";font-size:.55rem;color:var(--text-muted);transition:transform .25s}
+.sb-collapse[open] .sb-collapse-title::after{transform:rotate(180deg)}
+.sb-collapse-body{padding:0 .9rem .8rem}
+
+/* Section list */
+.sb-section-list{display:flex;flex-direction:column;gap:.25rem}
+.sb-section-link{font-size:.78rem;color:var(--text-muted);padding:.3rem .5rem;border-radius:4px;text-decoration:none;transition:var(--transition)}
+.sb-section-link:hover{color:var(--text-main);background:var(--chip-bg)}
+.sb-section-link.active{color:var(--chip-active-text);background:var(--chip-active-bg);font-weight:600}
 
 /* ===== FORMAT STRIP (одна строка) ===== */
 .format-strip{display:flex;flex-wrap:wrap;align-items:center;gap:.35rem .5rem;margin-bottom:1.2rem;padding:.5rem 0}
@@ -254,18 +266,39 @@ a:hover{filter:brightness(1.2)}
     {{ $videos := where $allMedia ".Params.video" "!=" nil | len }}
     {{ $audios := where $allMedia ".Params.audio" "!=" nil | len }}
     {{ $presentations := where $allMedia ".Params.presentation" "!=" nil | len }}
-    {{ if or $videos $audios $presentations }}
-    <div class="sb-block">
-      <div class="sb-title">📹 Медиа подраздела</div>
-      <div class="sb-media-list">
-        {{ if $videos }}<span class="sb-media-item">🎬 Видео — {{ $videos }}</span>{{ end }}
-        {{ if $audios }}<span class="sb-media-item">🎧 Аудио — {{ $audios }}</span>{{ end }}
-        {{ if $presentations }}<span class="sb-media-item">📊 Презентации — {{ $presentations }}</span>{{ end }}
+    <details class="sb-collapse"{{ if or $videos $audios $presentations }} open{{ end }}>
+      <summary class="sb-collapse-title">📹 Медиатека</summary>
+      <div class="sb-collapse-body">
+        {{ if or $videos $audios $presentations }}
+        <div class="sb-media-list">
+          {{ if $videos }}<span class="sb-media-item">🎬 Видео — {{ $videos }}</span>{{ end }}
+          {{ if $audios }}<span class="sb-media-item">🎧 Аудио — {{ $audios }}</span>{{ end }}
+          {{ if $presentations }}<span class="sb-media-item">📊 Презентации — {{ $presentations }}</span>{{ end }}
+        </div>
+        {{ else }}
+        <div class="sb-note">Медиаматериалы в разработке</div>
+        {{ end }}
       </div>
-    </div>
+    </details>
+
+    <!-- Другие разделы -->
+    {{ if .Parent.Sections }}
+    <details class="sb-collapse" open>
+      <summary class="sb-collapse-title">🔗 Другие разделы</summary>
+      <div class="sb-collapse-body">
+        <div class="sb-section-list">
+          {{ $current := .RelPermalink }}
+          {{ range .Parent.Sections }}
+          <a href="{{ .RelPermalink }}" class="sb-section-link{{ if eq .RelPermalink $current }} active{{ end }}">
+            <span>{{ .Title }}</span>
+          </a>
+          {{ end }}
+        </div>
+      </div>
+    </details>
     {{ end }}
 
-    <!-- Теги всех статей подраздела -->
+    <!-- Теги -->
     {{ $allTags := slice }}
     {{ range $allArticles }}
       {{ range .Params.tags }}
@@ -279,17 +312,16 @@ a:hover{filter:brightness(1.2)}
       {{ end }}
     {{ end }}
     {{ if $uniqueTags }}
-    <div class="sb-block">
-      <div class="sb-title">🏷 Теги</div>
-      <div class="sb-tag-list">
-        {{ range first 10 $uniqueTags }}
-        <a href="/theosophia-site/tags/{{ . | urlize }}/" class="sb-tag">{{ . }}</a>
-        {{ end }}
-        {{ if gt (len $uniqueTags) 10 }}
-        <span class="sb-tag sb-tag-more">+{{ sub (len $uniqueTags) 10 }} ещё</span>
-        {{ end }}
+    <details class="sb-collapse">
+      <summary class="sb-collapse-title">🏷 Теги ({{ len $uniqueTags }})</summary>
+      <div class="sb-collapse-body">
+        <div class="sb-tag-list">
+          {{ range $uniqueTags }}
+          <a href="/theosophia-site/tags/{{ . | urlize }}/" class="sb-tag">{{ . }}</a>
+          {{ end }}
+        </div>
       </div>
-    </div>
+    </details>
     {{ end }}
 
   </aside>
