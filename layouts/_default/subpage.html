@@ -193,16 +193,16 @@ a:hover{filter:brightness(1.2)}
   <div class="format-strip" id="formatStrip">
     <!-- Группа 1: По источнику -->
     <span class="format-chip active" data-axis="format" data-value="all">☰ Все</span>
-    {{ if $native }}<span class="format-chip" data-axis="format" data-value="native">✦ ГЕЛИОС — {{ len $native }}</span>{{ end }}
-    {{ if $foreign }}<span class="format-chip" data-axis="format" data-value="foreign">📎 Внешний — {{ len $foreign }}</span>{{ end }}
-    {{ if $dialogue }}<span class="format-chip" data-axis="format" data-value="dialogue">🎙 Беседа — {{ len $dialogue }}</span>{{ end }}
+    <span class="format-chip" data-axis="format" data-value="native"{{ if not $native }} style="opacity:.4"{{ end }}>✦ ГЕЛИОС{{ if $native }} — {{ len $native }}{{ end }}</span>
+    <span class="format-chip" data-axis="format" data-value="foreign"{{ if not $foreign }} style="opacity:.4"{{ end }}>📎 Внешний{{ if $foreign }} — {{ len $foreign }}{{ end }}</span>
+    <span class="format-chip" data-axis="format" data-value="dialogue"{{ if not $dialogue }} style="opacity:.4"{{ end }}>🎙 Беседа{{ if $dialogue }} — {{ len $dialogue }}{{ end }}</span>
 
     <span class="format-divider"></span>
 
     <!-- Группа 2: По стилю -->
-    {{ if $science }}<span class="format-chip" data-axis="style" data-value="scientific">🔬 Научное — {{ len $science }}</span>{{ end }}
-    {{ if $popular }}<span class="format-chip" data-axis="style" data-value="popular">🌐 Популярное — {{ len $popular }}</span>{{ end }}
-    {{ if $fiction }}<span class="format-chip" data-axis="style" data-value="fiction">📖 Художественное — {{ len $fiction }}</span>{{ end }}
+    <span class="format-chip" data-axis="style" data-value="scientific"{{ if not $science }} style="opacity:.4"{{ end }}>🔬 Научное{{ if $science }} — {{ len $science }}{{ end }}</span>
+    <span class="format-chip" data-axis="style" data-value="popular"{{ if not $popular }} style="opacity:.4"{{ end }}>🌐 Популярное{{ if $popular }} — {{ len $popular }}{{ end }}</span>
+    <span class="format-chip" data-axis="style" data-value="fiction"{{ if not $fiction }} style="opacity:.4"{{ end }}>📖 Художественное{{ if $fiction }} — {{ len $fiction }}{{ end }}</span>
 
     <span class="filter-counter" id="filterCounter"></span>
   </div>
