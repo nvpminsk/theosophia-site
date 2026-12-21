@@ -71,7 +71,7 @@ a:hover{filter:brightness(1.2)}
 
 /* ===== COMPACT HERO ===== */
 .subpage-wrap{max-width:1240px;margin:0 auto;padding:1.5rem 1.25rem 3rem;font-family:var(--font-sans);color:var(--text-main)}
-.sub-hero{position:relative;border-radius:var(--radius-card);overflow:hidden;padding:2rem 2.5rem;margin-bottom:1.5rem;border:1px solid var(--glass-border);box-shadow:var(--shadow-card);background:var(--hero-scrim),url(/theosophia-site/images/bg-civilizatsii.jpg) center/cover no-repeat;color:#FFFFFF}
+.sub-hero{position:relative;border-radius:var(--radius-card);overflow:hidden;padding:2rem 2.5rem;margin-bottom:1.5rem;border:1px solid var(--glass-border);box-shadow:var(--shadow-card);background:var(--hero-scrim),{{ if .Params.bg_image }}url({{ .Params.bg_image | relURL }}){{ else }}url(/theosophia-site/images/bg-civilizatsii.jpg){{ end }} center/cover no-repeat;color:#FFFFFF}
 .sub-hero-row{display:flex;justify-content:space-between;align-items:flex-start;gap:1.5rem;flex-wrap:wrap}
 .sub-hero-info{flex:1}
 .sub-kicker{font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:color-mix(in srgb, var(--sub-accent) 60%, gold);margin-bottom:.4rem;font-weight:600}
