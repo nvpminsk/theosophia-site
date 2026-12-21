@@ -298,7 +298,7 @@ header.article-category,
  &lt;div class="meta"&gt;
  &lt;span&gt;📅 20.12.2026&lt;/span&gt;
  &lt;span&gt;⏱ Обновлено: 20 декабря 2026, 23:06&lt;/span&gt;
- &lt;span&gt;📊 Прогресс: 47% 🔥&lt;/span&gt;
+ &lt;span&gt;📊 Прогресс: 31% 🔥&lt;/span&gt;
  &lt;/div&gt;
  &lt;div class="user"&gt;Журнал этапов и процесса работы над проектом ГЕЛИОС • Николай Панчишин&lt;/div&gt;
  &lt;/div&gt;
@@ -306,9 +306,9 @@ header.article-category,
 &lt;!---------------------- ДИАГРАММА ПРОГРЕССА (PROGRESS BAR) ----------------------&gt;
 &lt;div class="chart-wrap" style="margin:16px 0 22px;text-align:center;"&gt;
 &lt;div style="display:inline-block;text-align:left;width:100%;max-width:700px;"&gt;
-&lt;div style="margin-bottom:16px;font-size:1.4rem;font-weight:800;color:#111;text-align:center;"&gt;📊 Общий прогресс проекта: &lt;span style="color:#7C3AED;"&gt;47%&lt;/span&gt;&lt;/div&gt;
+&lt;div style="margin-bottom:16px;font-size:1.4rem;font-weight:800;color:#111;text-align:center;"&gt;📊 Общий прогресс проекта: &lt;span style="color:#7C3AED;"&gt;31%&lt;/span&gt;&lt;/div&gt;
 &lt;div style="margin-bottom:10px;"&gt;&lt;span style="display:inline-block;width:14px;height:14px;border-radius:3px;background:#7C3AED;margin-right:8px;"&gt;&lt;/span&gt;⚙️ Управление проектом &lt;strong&gt;95%&lt;/strong&gt;&lt;div style="margin-top:4px;height:18px;background:#e5e7eb;border-radius:9px;overflow:hidden;"&gt;&lt;div style="height:100%;width:95%;background:#7C3AED;border-radius:9px;"&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;
-&lt;div style="margin-bottom:10px;"&gt;&lt;span style="display:inline-block;width:14px;height:14px;border-radius:3px;background:#DC2626;margin-right:8px;"&gt;&lt;/span&gt;🌐 Сайт &lt;strong&gt;90%&lt;/strong&gt;&lt;div style="margin-top:4px;height:18px;background:#e5e7eb;border-radius:9px;overflow:hidden;"&gt;&lt;div style="height:100%;width:90%;background:#DC2626;border-radius:9px;"&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;
+&lt;div style="margin-bottom:10px;"&gt;&lt;span style="display:inline-block;width:14px;height:14px;border-radius:3px;background:#DC2626;margin-right:8px;"&gt;&lt;/span&gt;🌐 Сайт &lt;strong&gt;40%&lt;/strong&gt;&lt;div style="margin-top:4px;height:18px;background:#e5e7eb;border-radius:9px;overflow:hidden;"&gt;&lt;div style="height:100%;width:40%;background:#DC2626;border-radius:9px;"&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;
 &lt;div style="margin-bottom:10px;"&gt;&lt;span style="display:inline-block;width:14px;height:14px;border-radius:3px;background:#059669;margin-right:8px;"&gt;&lt;/span&gt;📄 Информация и структура &lt;strong&gt;30%&lt;/strong&gt;&lt;div style="margin-top:4px;height:18px;background:#e5e7eb;border-radius:9px;overflow:hidden;"&gt;&lt;div style="height:100%;width:30%;background:#059669;border-radius:9px;"&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;
 &lt;div style="margin-bottom:10px;"&gt;&lt;span style="display:inline-block;width:14px;height:14px;border-radius:3px;background:#7C3AED;margin-right:8px;"&gt;&lt;/span&gt;🎧 Аудио &lt;strong&gt;15%&lt;/strong&gt;&lt;div style="margin-top:4px;height:18px;background:#e5e7eb;border-radius:9px;overflow:hidden;"&gt;&lt;div style="height:100%;width:15%;background:#7C3AED;border-radius:9px;"&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;
 &lt;div style="margin-bottom:10px;"&gt;&lt;span style="display:inline-block;width:14px;height:14px;border-radius:3px;background:#D97706;margin-right:8px;"&gt;&lt;/span&gt;📻 Радио &lt;strong&gt;5%&lt;/strong&gt;&lt;div style="margin-top:4px;height:18px;background:#e5e7eb;border-radius:9px;overflow:hidden;"&gt;&lt;div style="height:100%;width:5%;background:#D97706;border-radius:9px;"&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;
