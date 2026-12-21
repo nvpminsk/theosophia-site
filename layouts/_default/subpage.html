@@ -68,6 +68,8 @@ a:hover{filter:brightness(1.2)}
 .topbar-brand-row a{color:var(--topbar-text)}.topbar-brand-row a:hover{color:color-mix(in srgb, var(--sub-accent) 80%, gold)}
 .topbar-actions{display:flex;align-items:center;gap:10px;flex-shrink:0}
 .theme-toggle{width:34px;height:34px;border-radius:var(--radius-sm);border:1px solid var(--glass-border);background:var(--chip-bg);color:var(--topbar-text);cursor:pointer;display:grid;place-items:center;font-size:.9rem}
+.nav-btn{font-size:.78rem;font-weight:500;color:var(--topbar-text);text-decoration:none;padding:.4rem .7rem;border-radius:var(--radius-sm);border:1px solid var(--glass-border);background:var(--chip-bg);transition:var(--transition);white-space:nowrap}
+.nav-btn:hover{background:var(--chip-active-bg);border-color:color-mix(in srgb, var(--sub-accent) 60%, gold)}
 
 /* ===== COMPACT HERO (FULL-WIDTH) ===== */
 .subpage-wrap{max-width:1240px;margin:0 auto;padding:1.5rem 1.25rem 3rem;font-family:var(--font-sans);color:var(--text-main)}
@@ -209,7 +211,7 @@ a:hover{filter:brightness(1.2)}
       </div>
     </div>
     <div class="topbar-actions">
-      <a class="theme-toggle" href="/theosophia-site/navigator/" style="font-size:.75rem;text-decoration:none;padding:0 10px;grid:unset">🗺 Навигатор</a>
+      <a class="nav-btn" href="/theosophia-site/navigator/">🗺 Навигатор</a>
       <button id="themeToggle" class="theme-toggle" type="button" aria-label="Переключить тему">
         <span id="themeIcon">☀️</span>
       </button>
