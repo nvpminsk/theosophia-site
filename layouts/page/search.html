@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ru-ru" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Поиск | ГЕЛИОС</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link href="/theosophia-site/pagefind/pagefind-ui.css" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Inter,system-ui,sans-serif;background:#F6F1E7;color:#1A0F08}
+.page{max-width:800px;margin:0 auto;padding:40px 24px}
+h1{font-family:'Cormorant Garamond',Georgia,serif;font-size:2.2rem;font-weight:700;color:#B45309;margin-bottom:24px;letter-spacing:.02em}
+.pagefind-ui{width:100%}
+.pagefind-ui__search-input{border-radius:8px!important;border:1px solid rgba(180,83,9,.2)!important;font-family:Inter,sans-serif!important}
+.pagefind-ui__result-title{font-family:'Cormorant Garamond',Georgia,serif!important}
+</style>
+</head>
+<body>
+<div class="page">
+  <a href="/theosophia-site/navigator/" style="color:#B45309;text-decoration:none;font-size:.85rem;font-weight:600;display:inline-block;margin-bottom:20px">← ГЕЛИОС</a>
+  <h1>🔍 Поиск по сайту</h1>
+  <div id="search"></div>
+</div>
+<script src="/theosophia-site/pagefind/pagefind-ui.js"></script>
+<script>
+window.addEventListener('DOMContentLoaded', function(){
+  new PagefindUI({ 
+    element: '#search',
+    showImages: false,
+    resetStyles: false,
+    baseUrl: '/theosophia-site/'
+  });
+});
+</script>
+</body>
+</html>

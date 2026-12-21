@@ -68,6 +68,8 @@ a:hover{filter:brightness(1.2)}
 .topbar-brand-row a{color:var(--topbar-text)}.topbar-brand-row a:hover{color:color-mix(in srgb, var(--sub-accent) 80%, gold)}
 .topbar-actions{display:flex;align-items:center;gap:10px;flex-shrink:0}
 .theme-toggle{width:34px;height:34px;border-radius:var(--radius-sm);border:1px solid var(--glass-border);background:var(--chip-bg);color:var(--topbar-text);cursor:pointer;display:grid;place-items:center;font-size:.9rem}
+.search-btn{width:34px;height:34px;display:grid;place-items:center;font-size:.85rem;color:var(--topbar-text);text-decoration:none;border-radius:var(--radius-sm);border:1px solid var(--glass-border);background:var(--chip-bg);transition:var(--transition)}
+.search-btn:hover{background:var(--chip-active-bg);border-color:color-mix(in srgb, var(--sub-accent) 60%, gold)}
 .nav-btn{width:34px;height:34px;display:grid;place-items:center;font-size:.9rem;color:var(--topbar-text);text-decoration:none;border-radius:var(--radius-sm);border:1px solid var(--glass-border);background:var(--chip-bg);transition:var(--transition)}
 .nav-btn:hover{background:var(--chip-active-bg);border-color:color-mix(in srgb, var(--sub-accent) 60%, gold)}
 
@@ -212,6 +214,7 @@ a:hover{filter:brightness(1.2)}
     </div>
     <div class="topbar-actions">
       <a class="nav-btn" href="/theosophia-site/navigator/" title="Навигатор">🗺</a>
+      <a href="/theosophia-site/search/" class="search-btn" title="Поиск">🔍</a>
       <button id="themeToggle" class="theme-toggle" type="button" aria-label="Переключить тему">
         <span id="themeIcon">☀️</span>
       </button>
