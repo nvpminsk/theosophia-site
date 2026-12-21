@@ -203,10 +203,10 @@ a:hover{filter:brightness(1.2)}
     <div class="format-row">
       <span class="format-label">📖 Стиль:</span>
       <span class="format-chip active" data-axis="style" data-value="all">☰ Все</span>
-      <span class="format-chip" data-axis="style" data-value="popular"{{ if not $popular }} style="opacity:.4"{{ end }}>🌐 Научно-популярные{{ if $popular }} — {{ $popular }}{{ end }}</span>
-      <span class="format-chip" data-axis="style" data-value="esoteric"{{ if not $esoteric }} style="opacity:.4"{{ end }}>🔮 Эзотерические{{ if $esoteric }} — {{ $esoteric }}{{ end }}</span>
-      <span class="format-chip" data-axis="style" data-value="scientific"{{ if not $science }} style="opacity:.4"{{ end }}>🔬 Научные{{ if $science }} — {{ $science }}{{ end }}</span>
-      <span class="format-chip" data-axis="style" data-value="fiction"{{ if not $fiction }} style="opacity:.4"{{ end }}>📖 Художественные{{ if $fiction }} — {{ $fiction }}{{ end }}</span>
+      <span class="format-chip" data-axis="style" data-value="popular"{{ if not $popular }} style="opacity:.4"{{ end }}>🌐 Научно-популярный{{ if $popular }} — {{ $popular }}{{ end }}</span>
+      <span class="format-chip" data-axis="style" data-value="esoteric"{{ if not $esoteric }} style="opacity:.4"{{ end }}>🔮 Эзотерический{{ if $esoteric }} — {{ $esoteric }}{{ end }}</span>
+      <span class="format-chip" data-axis="style" data-value="scientific"{{ if not $science }} style="opacity:.4"{{ end }}>🔬 Научный стиль{{ if $science }} — {{ $science }}{{ end }}</span>
+      <span class="format-chip" data-axis="style" data-value="fiction"{{ if not $fiction }} style="opacity:.4"{{ end }}>📖 Художественный{{ if $fiction }} — {{ $fiction }}{{ end }}</span>
     </div>
     <span class="filter-counter" id="filterCounter"></span>
   </div>
