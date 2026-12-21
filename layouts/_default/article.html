@@ -55,6 +55,10 @@ html[data-theme="light"] {
 
 *,*::before,*::after{box-sizing:border-box}
 html{scroll-behavior:smooth}
+
+/* ===== PROGRESS BAR ===== */
+.progress-bar{position:fixed;top:0;left:0;height:3px;background:linear-gradient(90deg,var(--accent-gold),var(--accent-base));z-index:9999;width:0%;transition:width .1s linear}
+
 body{margin:0;font-family:var(--font-sans);background-color:var(--bg);background-image:url(/theosophia-site/images/bg-test-labyrinth.jpg),url(/theosophia-site/images/bg-article-civilizatsii.jpg);background-size:auto,cover;background-attachment:scroll,fixed;background-position:center;color:var(--text);line-height:1.7;transition:background-color var(--transition),color var(--transition)}
 a{color:var(--accent-gold);text-decoration:none;transition:color var(--transition)}
 a:hover{color:var(--accent-gold-hover)}
@@ -306,6 +310,8 @@ a:hover{color:var(--accent-gold-hover)}
 </style>
 </head>
 <body>
+
+<div class="progress-bar" id="progressBar"></div>
 
 <!-- ===== ТОП-БАР ===== -->
 <header class="topbar">
@@ -650,6 +656,17 @@ a:hover{color:var(--accent-gold-hover)}
     if (window.innerWidth <= 960) {
       sidebar.classList.add('collapsed');
     }
+  }
+
+  // Progress bar
+  var pbar = document.getElementById('progressBar');
+  if (pbar) {
+    window.addEventListener('scroll', function(){
+      var scrollTop = window.scrollY;
+      var docHeight = document.body.scrollHeight - window.innerHeight;
+      var progress = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
+      pbar.style.width = progress + '%';
+    });
   }
 })();
 </script>
