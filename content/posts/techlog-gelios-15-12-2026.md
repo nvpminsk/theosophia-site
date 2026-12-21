@@ -309,8 +309,8 @@ header.article-category,
     <h1>ГЕЛИОС. Этапы и процесс работы</h1>
     <div class="meta">
       <span>📅 21.12.2026</span>
-      <span>⏱ Обновлено: 21 декабря 2026, 18:09</span>
-      <span>📊 Прогресс: 37% 🔥</span>
+      <span>⏱ Обновлено: 21 декабря 2026, 20:24</span>
+      <span>📊 Прогресс: 35% 🔥</span>
     </div>
     <div class="user">Журнал этапов и процесса работы над проектом ГЕЛИОС • Николай Панчишин</div>
   </div>
@@ -320,9 +320,9 @@ header.article-category,
 
 <div class="chart-wrap" style="margin:16px 0 22px;text-align:center;">
 <div style="display:inline-block;text-align:left;width:100%;max-width:700px;">
-<div style="margin-bottom:16px;font-size:1.4rem;font-weight:800;color:#111;text-align:center;">📊 Общий прогресс проекта: <span style="color:#7C3AED;">37%</span></div>
+<div style="margin-bottom:16px;font-size:1.4rem;font-weight:800;color:#111;text-align:center;">📊 Общий прогресс проекта: <span style="color:#7C3AED;">35%</span></div>
 <div style="margin-bottom:10px;"><span style="display:inline-block;width:14px;height:14px;border-radius:3px;background:#7C3AED;margin-right:8px;"></span>⚙️ Управление проектом <strong>95%</strong><div style="margin-top:4px;height:18px;background:#e5e7eb;border-radius:9px;overflow:hidden;"><div style="height:100%;width:95%;background:#7C3AED;border-radius:9px;"></div></div></div>
-<div style="margin-bottom:10px;"><span style="display:inline-block;width:14px;height:14px;border-radius:3px;background:#DC2626;margin-right:8px;"></span>🌐 Сайт <strong>55%</strong><div style="margin-top:4px;height:18px;background:#e5e7eb;border-radius:9px;overflow:hidden;"><div style="height:100%;width:55%;background:#DC2626;border-radius:9px;"></div></div></div>
+<div style="margin-bottom:10px;"><span style="display:inline-block;width:14px;height:14px;border-radius:3px;background:#DC2626;margin-right:8px;"></span>🌐 Сайт <strong>65%</strong><div style="margin-top:4px;height:18px;background:#e5e7eb;border-radius:9px;overflow:hidden;"><div style="height:100%;width:65%;background:#DC2626;border-radius:9px;"></div></div></div>
 <div style="margin-bottom:10px;"><span style="display:inline-block;width:14px;height:14px;border-radius:3px;background:#059669;margin-right:8px;"></span>📄 Информация и структура <strong>30%</strong><div style="margin-top:4px;height:18px;background:#e5e7eb;border-radius:9px;overflow:hidden;"><div style="height:100%;width:30%;background:#059669;border-radius:9px;"></div></div></div>
 <div style="margin-bottom:10px;"><span style="display:inline-block;width:14px;height:14px;border-radius:3px;background:#7C3AED;margin-right:8px;"></span>🎧 Аудио <strong>15%</strong><div style="margin-top:4px;height:18px;background:#e5e7eb;border-radius:9px;overflow:hidden;"><div style="height:100%;width:15%;background:#7C3AED;border-radius:9px;"></div></div></div>
 <div style="margin-bottom:10px;"><span style="display:inline-block;width:14px;height:14px;border-radius:3px;background:#D97706;margin-right:8px;"></span>📻 Радио <strong>5%</strong><div style="margin-top:4px;height:18px;background:#e5e7eb;border-radius:9px;overflow:hidden;"><div style="height:100%;width:5%;background:#D97706;border-radius:9px;"></div></div></div>
@@ -385,10 +385,11 @@ header.article-category,
   <div class="banner-col">
     <h3>✅ Сделано за день</h3>
     <ul>
-      <li>🔥 Полная переработка подстраницы (subpage.html): hero, фильтр, колонка, две темы</li>
-      <li>🔥 Прогресс-бар чтения, лента последних 5 обновлений, случайные цитаты (1195 шт)</li>
-      <li>Порядок в папках: удалены 44 скрипта, обновлены TODO и техотчёт</li>
-      <li>Исправлен civilizatsii.html, переработано дерево разделов</li>
+      <li>🔥 Параллакс на hero, глобальный поиск Pagefind 🔍, кнопка в топ-баре</li>
+      <li>🔥 Конвейер-скрипт pipeline_conveyor.py + 3 промта обработки статей</li>
+      <li>🔥 subpage.html + стать: Prev/Next, скачивание Markdown, тексты подразделов</li>
+      <li>🔥 1250 цитат, 507 авторов. Светлая тема — пергамент. Дизайн-правки</li>
+      <li>Обновлены TODO, техотчёт, методичка. Создана папка промтов</li>
     </ul>
   </div>
   <div class="banner-col">
@@ -458,6 +459,26 @@ header.article-category,
     <span class="badge work">В РАБОТЕ</span>
   </div>
   <div class="scroll-area">
+    <div class="entry">
+      <span class="date">21.12.2026 • </span>
+      <span class="what">🔥 Параллакс на hero всех разделов и подстраниц. Глобальный поиск Pagefind 🔍, кнопка в топ-баре. Настроен GitHub Actions для pagefind после Hugo</span>
+      <div class="chat-ref">📁 чат 07-10-02 «Работа с сайтом»</div>
+    </div>
+    <div class="entry">
+      <span class="date">21.12.2026 • </span>
+      <span class="what">🔥 Создан pipeline_conveyor.py — скрипт автодобавления format/style/date/summary. Создана папка 03_ПРОМТЫ_ОБРАБОТКИ (3 промта для нейросетей). Протестирована обработка статьи</span>
+      <div class="chat-ref">📁 чат 07-10-02 «Работа с сайтом»</div>
+    </div>
+    <div class="entry">
+      <span class="date">21.12.2026 • </span>
+      <span class="what">🔥 subpage.html доработан: блок «О подразделе», тексты-описания (6 шт). Статья: Prev/Next, скачивание Markdown (download), убран дубль «О чём эта статья?»</span>
+      <div class="chat-ref">📁 чат 07-10-02 «Работа с сайтом»</div>
+    </div>
+    <div class="entry">
+      <span class="date">21.12.2026 • </span>
+      <span class="what">🔥 1250 цитат, 507 авторов. Светлая тема — тёплый пергамент, Merriweather, тёмно-коричневый текст. Дизайн-правки: мягкие золотые, кнопки раздельно</span>
+      <div class="chat-ref">📁 чат 07-10-02 «Работа с сайтом»</div>
+    </div>
     <div class="entry">
       <span class="date">21.12.2026 • </span>
       <span class="what">🔥 Полная переработка подстраницы subpage.html: hero на всю ширину, эмблема, медиа-карточки, фильтр по источнику (ГЕЛИОС/Внешние), стили изложения (кликабельные, toggle), сортировка, две темы. Все 6 подразделов</span>
