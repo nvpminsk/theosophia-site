@@ -89,7 +89,12 @@ a:hover{filter:brightness(1.2)}
 .sub-hero-symbol{width:110px;height:110px;flex-shrink:0;opacity:.9}
 .sub-hero-symbol img{width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 0 12px rgba(255,250,240,.15))}
 
-/* ===== SIDEBAR ===== */
+/* ===== SORT BAR ===== */
+.sort-bar{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem;margin-bottom:1rem;padding:.4rem 0}
+.sort-label{font-size:.72rem;color:var(--text-muted);font-weight:500}
+.sort-chip{cursor:pointer;font-size:.74rem;padding:.2rem .65rem;border-radius:999px;border:1px solid var(--chip-border);background:var(--chip-bg);color:var(--text-muted);transition:var(--transition);font-family:var(--font-sans)}
+.sort-chip:hover{border-color:color-mix(in srgb, var(--sub-accent) 60%, gold)}
+.sort-chip.active{background:var(--chip-active-bg);border-color:color-mix(in srgb, var(--sub-accent) 60%, gold);color:var(--chip-active-text)}
 .content-with-sidebar{display:grid;grid-template-columns:260px 1fr;gap:1.2rem;align-items:start}
 @media(max-width:768px){.content-with-sidebar{grid-template-columns:1fr}}
 .subpage-sidebar{position:sticky;top:90px;display:flex;flex-direction:column;gap:.8rem;padding:.5rem 0}
@@ -276,6 +281,14 @@ a:hover{filter:brightness(1.2)}
     <span class="filter-counter" id="filterCounter"></span>
   </div>
 
+  <!-- ===== SORT BAR ===== -->
+  <div class="sort-bar">
+    <span class="sort-label">📌 Сортировка:</span>
+    <span class="sort-chip active" data-sort="default">По умолчанию</span>
+    <span class="sort-chip" data-sort="title">По алфавиту А→Я</span>
+    <span class="sort-chip" data-sort="date">Сначала новые</span>
+  </div>
+
   <!-- ===== CONTENT WITH SIDEBAR ===== -->
   <div class="content-with-sidebar">
 
@@ -364,7 +377,7 @@ a:hover{filter:brightness(1.2)}
     {{ range $allArticles }}
     {{ $style := .Params.style | default "popular" }}
     {{ $format := .Params.format | default "native" }}
-    <a href="{{ .RelPermalink }}" class="article-card" data-style="{{ $style }}" data-format="{{ $format }}">
+    <a href="{{ .RelPermalink }}" class="article-card" data-style="{{ $style }}" data-format="{{ $format }}" data-title="{{ .Title | lower }}" data-date="{{ .Date.Format "2006-01-02" }}">
       <div>
         <div class="card-badges">
           <span class="card-style-badge">
@@ -516,6 +529,45 @@ a:hover{filter:brightness(1.2)}
     filter();
   }));
   filter();
+
+  // Sort cards
+  const sortChips = Array.from(document.querySelectorAll('.sort-chip'));
+  const grid = document.getElementById('articlesGrid');
+
+  function doSort(mode) {
+    var sorted = Array.from(cards);
+    if (mode === 'title') {
+      sorted.sort(function(a, b) {
+        var ta = (a.dataset.title || '').toLowerCase();
+        var tb = (b.dataset.title || '').toLowerCase();
+        if (ta < tb) return -1;
+        if (ta > tb) return 1;
+        return 0;
+      });
+    } else if (mode === 'date') {
+      sorted.sort(function(a, b) {
+        return (b.dataset.date || '').localeCompare(a.dataset.date || '');
+      });
+    } else {
+      // default: restore original order
+      sorted = cards;
+    }
+    if (mode !== 'default') {
+      sorted.forEach(function(c) { grid.appendChild(c); });
+    } else {
+      // restore by re-inserting original array order
+      cards.forEach(function(c) { grid.appendChild(c); });
+    }
+    sortChips.forEach(function(ch) {
+      ch.classList.toggle('active', ch.dataset.sort === mode);
+    });
+  }
+
+  sortChips.forEach(function(ch) {
+    ch.addEventListener('click', function() {
+      doSort(this.dataset.sort);
+    });
+  });
 })();
 </script>
 </body>
