@@ -80,12 +80,13 @@ a:hover{filter:brightness(1.2)}
 .sub-hero-symbol{width:110px;height:110px;flex-shrink:0;opacity:.9}
 .sub-hero-symbol img{width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 0 12px rgba(255,250,240,.15))}
 
-/* ===== FORMAT STRIP (одна строка, две группы) ===== */
-.format-strip{display:flex;flex-wrap:wrap;align-items:center;gap:.35rem .5rem;margin-bottom:1.5rem;padding:.6rem 0}
+/* ===== FORMAT STRIP (две строки с подписями) ===== */
+.format-strip{display:flex;flex-direction:column;gap:.3rem;margin-bottom:1.5rem;padding:.6rem 0}
+.format-row{display:flex;flex-wrap:wrap;align-items:center;gap:.3rem .5rem}
+.format-label{font-size:.7rem;color:var(--text-muted);font-weight:600;letter-spacing:.04em;text-transform:uppercase;min-width:105px;margin-right:.1rem}
 .format-chip{font-size:.78rem;padding:.25rem .7rem;border-radius:999px;border:1px solid var(--chip-border);background:var(--chip-bg);color:var(--text-main);cursor:pointer;transition:var(--transition);font-family:var(--font-sans);white-space:nowrap}
 .format-chip:hover{border-color:color-mix(in srgb, var(--sub-accent) 60%, gold)}
 .format-chip.active{background:var(--chip-active-bg);border-color:color-mix(in srgb, var(--sub-accent) 60%, gold);color:var(--chip-active-text)}
-.format-divider{width:1px;height:20px;background:var(--glass-border);margin:0 .2rem}
 .filter-counter{font-size:.75rem;color:var(--text-muted);margin-left:auto;white-space:nowrap}
 
 /* ===== CARD GRID ===== */
@@ -191,19 +192,20 @@ a:hover{filter:brightness(1.2)}
   {{ $foreign := where $allArticles ".Params.format" "foreign" }}
   {{ $dialogue := where $allArticles ".Params.format" "dialogue" }}
   <div class="format-strip" id="formatStrip">
-    <!-- Группа 1: По источнику -->
-    <span class="format-chip active" data-axis="format" data-value="all">☰ Все</span>
-    <span class="format-chip" data-axis="format" data-value="native"{{ if not $native }} style="opacity:.4"{{ end }}>✦ ГЕЛИОС{{ if $native }} — {{ len $native }}{{ end }}</span>
-    <span class="format-chip" data-axis="format" data-value="foreign"{{ if not $foreign }} style="opacity:.4"{{ end }}>📎 Внешний{{ if $foreign }} — {{ len $foreign }}{{ end }}</span>
-    <span class="format-chip" data-axis="format" data-value="dialogue"{{ if not $dialogue }} style="opacity:.4"{{ end }}>🎙 Беседа{{ if $dialogue }} — {{ len $dialogue }}{{ end }}</span>
-
-    <span class="format-divider"></span>
-
-    <!-- Группа 2: По стилю -->
-    <span class="format-chip" data-axis="style" data-value="scientific"{{ if not $science }} style="opacity:.4"{{ end }}>🔬 Научное{{ if $science }} — {{ len $science }}{{ end }}</span>
-    <span class="format-chip" data-axis="style" data-value="popular"{{ if not $popular }} style="opacity:.4"{{ end }}>🌐 Популярное{{ if $popular }} — {{ len $popular }}{{ end }}</span>
-    <span class="format-chip" data-axis="style" data-value="fiction"{{ if not $fiction }} style="opacity:.4"{{ end }}>📖 Художественное{{ if $fiction }} — {{ len $fiction }}{{ end }}</span>
-
+    <div class="format-row">
+      <span class="format-label">✦ Источник:</span>
+      <span class="format-chip active" data-axis="format" data-value="all">☰ Все</span>
+      <span class="format-chip" data-axis="format" data-value="native"{{ if not $native }} style="opacity:.4"{{ end }}>✦ ГЕЛИОС{{ if $native }} — {{ len $native }}{{ end }}</span>
+      <span class="format-chip" data-axis="format" data-value="foreign"{{ if not $foreign }} style="opacity:.4"{{ end }}>📎 Внешний{{ if $foreign }} — {{ len $foreign }}{{ end }}</span>
+      <span class="format-chip" data-axis="format" data-value="dialogue"{{ if not $dialogue }} style="opacity:.4"{{ end }}>🎙 Беседа{{ if $dialogue }} — {{ len $dialogue }}{{ end }}</span>
+    </div>
+    <div class="format-row">
+      <span class="format-label">🔬 Стиль:</span>
+      <span class="format-chip active" data-axis="style" data-value="all">☰ Все</span>
+      <span class="format-chip" data-axis="style" data-value="scientific"{{ if not $science }} style="opacity:.4"{{ end }}>🔬 Научное{{ if $science }} — {{ len $science }}{{ end }}</span>
+      <span class="format-chip" data-axis="style" data-value="popular"{{ if not $popular }} style="opacity:.4"{{ end }}>🌐 Популярное{{ if $popular }} — {{ len $popular }}{{ end }}</span>
+      <span class="format-chip" data-axis="style" data-value="fiction"{{ if not $fiction }} style="opacity:.4"{{ end }}>📖 Художественное{{ if $fiction }} — {{ len $fiction }}{{ end }}</span>
+    </div>
     <span class="filter-counter" id="filterCounter"></span>
   </div>
 
