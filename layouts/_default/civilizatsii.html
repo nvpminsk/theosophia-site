@@ -58,6 +58,14 @@ html,body{color:var(--text);transition:color .3s}
 
 /* Hero media */
 .hero-media{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;max-width:680px;margin:0 auto}
+
+/* ========== HERO QUOTE ========== */
+.hero-quote{margin-top:10px;padding:10px 14px;background:rgba(255,255,255,.08);border:1px solid rgba(214,176,112,.1);border-radius:8px;text-align:center;backdrop-filter:blur(4px);grid-column:1/-1}
+.hero-quote .quote-text{font-family:'Cormorant Garamond',Georgia,serif;font-size:.88rem;font-style:italic;line-height:1.35;color:#f3ead8}
+.hero-quote .quote-author{font-size:.7rem;color:var(--civ-gold,#e3be7a);font-weight:500;margin-top:3px}
+html[data-theme=light] .hero-quote{background:rgba(255,245,230,.25)}
+html[data-theme=light] .hero-quote .quote-text{color:#1A0F08}
+html[data-theme=light] .hero-quote .quote-author{color:#B45309}
 .media-card{background:rgba(255,255,255,.3);border:1px solid rgba(80,50,20,.08);border-radius:10px;padding:16px 14px;display:flex;flex-direction:column;gap:8px;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);min-height:130px}
 .media-badge{font-size:.72rem;color:#1A0F08;font-weight:600}
 .media-label{font-size:.68rem;color:#3D2A1A;line-height:1.2}
@@ -180,14 +188,6 @@ html[data-theme=light] .update-item{background:rgba(255,250,240,.6);color:#1A0F0
 .update-section{font-size:.72rem;color:var(--civ-muted,#b9aa8e);white-space:nowrap}
 @media(max-width:600px){.update-item{grid-template-columns:1fr;gap:4px}.update-date{font-size:.7rem}}
 
-/* ========== HERO QUOTE ========== */
-.hero-quote{max-width:680px;margin:12px auto 0;padding:14px 20px;background:rgba(255,255,255,.06);border:1px solid rgba(214,176,112,.12);border-left:3px solid var(--civ-gold,#e3be7a);border-radius:0 10px 10px 0;text-align:center;backdrop-filter:blur(6px)}
-.hero-quote .quote-text{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.1rem;font-style:italic;line-height:1.4;color:#f3ead8;margin-bottom:4px}
-.hero-quote .quote-author{font-size:.78rem;color:var(--civ-gold,#e3be7a);font-weight:500}
-html[data-theme=light] .hero-quote{background:rgba(255,245,230,.3);border-left-color:#B45309}
-html[data-theme=light] .hero-quote .quote-text{color:#1A0F08}
-html[data-theme=light] .hero-quote .quote-author{color:#B45309}
-
 .page-footer{text-align:center;padding:18px 0;color:var(--muted);font-size:.7rem;border-top:1px solid var(--line);margin-top:10px;background:rgba(0,0,0,.1)}
 
 /* ========== RESPONSIVE ========== */
@@ -296,14 +296,13 @@ html[data-theme=light] .hero-quote .quote-author{color:#B45309}
 <div class="media-icon-big">▶</div>
 <a href="#" class="media-lib-link">Перейти →</a>
 </div>
-</div>
-</div>
-</div>
 
-<!-- СЛУЧАЙНАЯ ЦИТАТА -->
 <div class="hero-quote" id="heroQuote">
   <div class="quote-text" id="quoteText">Загрузка...</div>
   <div class="quote-author" id="quoteAuthor"></div>
+</div>
+</div>
+</div>
 </div>
 
 <!-- ATLAS DEREVO -->
