@@ -308,8 +308,8 @@ header.article-category,
   <div>
     <h1>ГЕЛИОС. Этапы и процесс работы</h1>
     <div class="meta">
-      <span>📅 21.12.2026</span>
-      <span>⏱ Обновлено: 21 декабря 2026, 20:24</span>
+      <span>📅 23.12.2026</span>
+      <span>⏱ Обновлено: 23 декабря 2026, 11:23</span>
       <span>📊 Прогресс: 35% 🔥</span>
     </div>
     <div class="user">Журнал этапов и процесса работы над проектом ГЕЛИОС • Николай Панчишин</div>
@@ -385,11 +385,9 @@ header.article-category,
   <div class="banner-col">
     <h3>✅ Сделано за день</h3>
     <ul>
-      <li>🔥 Параллакс на hero, глобальный поиск Pagefind 🔍, кнопка в топ-баре</li>
-      <li>🔥 Конвейер-скрипт pipeline_conveyor.py + 3 промта обработки статей</li>
-      <li>🔥 subpage.html + стать: Prev/Next, скачивание Markdown, тексты подразделов</li>
-      <li>🔥 1250 цитат, 507 авторов. Светлая тема — пергамент. Дизайн-правки</li>
-      <li>Обновлены TODO, техотчёт, методичка. Создана папка промтов</li>
+      <li>🔥 Очистка Obsidian и диска C: удалены Nexus, Copilot, кэш pip — освобождено ~2.2 ГБ</li>
+      <li>🔥 Установлен GitHub CLI (v2.108.0). Обновлены памятки и инструкции</li>
+      <li>Чистка корня Obsidian: 62 PNG → attachments, 9 скриптов, корзина</li>
     </ul>
   </div>
   <div class="banner-col">
@@ -423,6 +421,11 @@ header.article-category,
     <span class="badge work">В РАБОТЕ</span>
   </div>
   <div class="scroll-area">
+    <div class="entry">
+      <span class="date">23.12.2026 • </span>
+      <span class="what">🔥 Стратегическая чистка: удалены Nexus-LM (~686 МБ), Copilot (~721 МБ), кэш pip (~683 МБ), 696 превью, 148 файлов корзины, 9 скриптов. Освобождено ~2.2 ГБ. Установлен GitHub CLI (v2.108.0). Обновлены памятки</span>
+      <div class="chat-ref">📁 чат 00 «Общий обзор»</div>
+    </div>
     <div class="entry">
       <span class="date">20.12.2026 • </span>
       <span class="what">🔥 Написан и установлен MCP-сервер context-reader (mcp_context_server.py): 3 инструмента — read_tree, read_context, find_related. Свой сервер вместо Jinni (несовместим с mcp 2.x)</span>
