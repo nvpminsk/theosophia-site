@@ -12,6 +12,7 @@
 *{margin:0;padding:0;box-sizing:border-box}
 body{font-family:Inter,system-ui,sans-serif;background:url(/theosophia-site/images/bg-civilizatsii.jpg) center/cover fixed;color:#D4C5B0;overflow-x:hidden;--bg:transparent;--panel:rgba(0,0,0,.25);--muted:rgba(255,240,210,.6);--line:rgba(255,240,210,.12);--text:rgba(255,245,220,.92);--accent-base:#D4A574}
 html[data-theme=dark]{--panel:rgba(0,0,0,.35);--muted:rgba(210,195,175,.85);--line:rgba(255,240,210,.15);--text:rgba(245,235,215,.95);--accent-base:#C99860}
+html[data-theme=light]{--text:#1A0F08;--muted:#4A3520;--line:rgba(80,50,20,.12)}
 html,body{color:var(--text);transition:color .3s}
 .page{max-width:1280px;margin:0 auto;padding:0 20px 40px;overflow-x:hidden}
 
@@ -143,16 +144,21 @@ summary.civ-summary:hover{background:rgba(214,176,112,.05)}
 /* ========== BOTTOM TRIAD ========== */
 .bottom-triad{display:grid;grid-template-columns:1.15fr 1fr 1fr;gap:16px;padding:18px 0;align-items:start}
 .triad-heading{font-family:'Cormorant Garamond',Georgia,serif;font-size:1rem;font-weight:600;color:#FFFFFF;margin-bottom:12px;letter-spacing:.04em;display:inline-block;padding:5px 14px;background:rgba(50,20,5,.92);border-radius:6px;backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px)}
+html[data-theme=light] .triad-heading{color:#F5EFE6;background:rgba(60,30,5,.9)}
 .concept-cards{display:flex;flex-direction:column;gap:8px}
 .concept-item{background:rgba(0,0,0,.55);border:1px solid var(--line);border-left:3px solid;border-radius:6px;padding:10px 14px;display:flex;flex-direction:column;gap:4px;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
-html[data-theme=light] .concept-item{background:rgba(255,245,225,.85);border-color:rgba(80,50,20,.15)}
+html[data-theme=light] .concept-item{background:rgba(255,245,225,.85);border-color:rgba(80,50,20,.15);color:#1A0F08}
+html[data-theme=light] .concept-item .concept-title{color:#1A0F08}
+html[data-theme=light] .concept-item .concept-desc{color:#4A3520}
 .concept-body{display:flex;flex-direction:column;gap:2px}
 .concept-title{font-size:.95rem;font-weight:500}
 .concept-desc{font-size:.8rem;color:var(--muted);line-height:1.35}
 .concept-link{font-size:.85rem;color:var(--accent-base);text-decoration:none;align-self:flex-end}
 .research-blocks{display:flex;flex-direction:column;gap:10px}
 .research-item{background:rgba(0,0,0,.55);border:1px solid;border-left:3px solid;border-radius:8px;padding:12px;display:flex;flex-direction:column;gap:6px;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
-html[data-theme=light] .research-item{background:rgba(255,245,225,.85);border-color:rgba(80,50,20,.15)}
+html[data-theme=light] .research-item{background:rgba(255,245,225,.85);border-color:rgba(80,50,20,.15);color:#1A0F08}
+html[data-theme=light] .research-item .research-title{color:#1A0F08}
+html[data-theme=light] .research-item .research-desc{color:#4A3520}
 .research-star{font-size:.9rem;color:#B45309}
 .research-body{display:flex;flex-direction:column;gap:2px}
 .research-title{font-size:.95rem;font-weight:600;color:var(--text)}
@@ -161,11 +167,12 @@ html[data-theme=light] .research-item{background:rgba(255,245,225,.85);border-co
 .zones-list{display:flex;flex-wrap:wrap;align-items:center;gap:5px;margin-top:4px}
 .zones-label{font-size:.65rem;color:var(--muted);margin-right:2px}
 .zone-tag{font-size:.65rem;color:var(--muted);border:1px solid var(--line);border-radius:4px;padding:2px 6px;background:rgba(0,0,0,.4);backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px)}
-html[data-theme=light] .zone-tag{background:rgba(255,245,225,.7)}
+html[data-theme=light] .zone-tag{background:rgba(255,245,225,.7);color:#4A3520}
 .news-empty{font-size:.82rem;color:var(--muted);font-style:italic}
 .media-blocks{display:flex;flex-direction:column;gap:10px}
 .media-item{display:flex;align-items:center;gap:8px;padding:10px 12px;background:rgba(0,0,0,.55);border:1px solid var(--line);border-radius:8px;text-decoration:none;font-size:.78rem;transition:all .2s;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
-html[data-theme=light] .media-item{background:rgba(255,245,225,.85);border-color:rgba(80,50,20,.15)}
+html[data-theme=light] .media-item{background:rgba(255,245,225,.85);border-color:rgba(80,50,20,.15);color:#1A0F08}
+html[data-theme=light] .media-item .media-title{color:#1A0F08}
 .media-item:hover{transform:translateY(-2px)}
 .media-icon{font-size:1rem}
 .media-title{color:var(--text);flex:1;line-height:1.3}
@@ -183,6 +190,8 @@ html[data-theme=light] .media-item{background:rgba(255,245,225,.85);border-color
 .updates-title{font-family:'Cormorant Garamond',Georgia,serif;font-size:1rem;font-weight:600;color:#FFFFFF;margin-bottom:14px;letter-spacing:.04em}
 html[data-theme=light] .updates-section{background:rgba(255,248,235,.7);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);border:1px solid rgba(80,50,20,.1)}
 html[data-theme=light] .updates-title{color:#1A0F08}
+html[data-theme=light] .update-item{color:#1A0F08}
+html[data-theme=light] .update-title{color:#1A0F08}
 .updates-list{display:flex;flex-direction:column;gap:6px}
 .update-item{display:grid;grid-template-columns:85px 1fr auto;gap:12px;align-items:center;padding:8px 12px;border-radius:8px;background:rgba(0,0,0,.1);border:1px solid rgba(214,176,112,.12);text-decoration:none;transition:all .2s;color:#f3ead8}
 html[data-theme=light] .update-item{background:rgba(255,250,240,.6);color:#1A0F08}
