@@ -11,9 +11,10 @@
 <style>
 :root{--font-serif:'Cormorant Garamond',Georgia,serif;--font-sans:'Inter',sans-serif;--radius-card:14px;--radius-sm:8px;--transition:.22s ease}
 html[data-theme=dark]{--bg:#0D0A08;--panel:rgba(24,17,11,.72);--text:rgba(255,250,240,.95);--text-muted:rgba(255,244,224,.68);--border:rgba(212,154,61,.22)}
-html[data-theme=light]{--bg:#F6F1E7;--panel:rgba(255,252,246,.82);--text:#1A0F08;--text-muted:rgba(26,15,8,.72);--border:rgba(180,83,9,.24)}
+html[data-theme=light]{--bg:#F6F1E7;--panel:rgba(255,252,246,.82);--text:#1A0F08;--text-muted:#4A3520;--border:rgba(180,83,9,.24)}
 *,*::before,*::after{box-sizing:border-box}
 body{margin:0;font-family:var(--font-sans);background:var(--bg);color:var(--text);line-height:1.7}
+.theme-btn{position:fixed;top:16px;right:20px;z-index:100;width:36px;height:36px;border-radius:var(--radius-sm);border:1px solid var(--border);background:var(--panel);color:var(--text);cursor:pointer;display:grid;place-items:center;font-size:.95rem;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);transition:var(--transition)}
 a{color:#D49A3D;text-decoration:none}
 a:hover{color:#E5B85A}
 .container{max-width:1000px;margin:0 auto;padding:24px}
@@ -31,9 +32,10 @@ h1{font-family:var(--font-serif);font-size:2rem;color:#B45309;margin:0 0 8px}
 </style>
 </head>
 <body>
+<button class="theme-btn" id="themeToggle">☀️</button>
 <div class="container">
   <div class="breadcrumbs">
-    <a href="/">Главная</a> / <a href="/navigator/">Оглавление</a> / Все теги
+    <a href="/theosophia-site/">Главная</a> / <a href="/theosophia-site/navigator/">Оглавление</a> / Все теги
   </div>
   <h1>🏷 Все теги</h1>
   <div class="tag-count">{{ len .Site.Taxonomies.tags }} тегов</div>
@@ -48,6 +50,10 @@ h1{font-family:var(--font-serif);font-size:2rem;color:#B45309;margin:0 0 8px}
 </div>
 <script>
 (function(){const s='helios_theme';const e=document.documentElement;let v='light';try{v=localStorage.getItem(s)||'light'}catch(_){}e.setAttribute('data-theme',v)})();
+</script>
+
+<script>
+(function(){var r=document.documentElement;var b=document.getElementById('themeToggle');var s=localStorage.getItem('helios_theme');var t=s||'light';r.dataset.theme=t;b.textContent=t==='light'?'☀️':'🌙';b.addEventListener('click',function(){var n=r.dataset.theme==='light'?'dark':'light';r.dataset.theme=n;b.textContent=n==='light'?'☀️':'🌙';localStorage.setItem('helios_theme',n)})})();
 </script>
 </body>
 </html>
