@@ -189,16 +189,21 @@ html[data-theme=light] .zones-label{color:#4A3520}
 .zone-tag{font-size:.78rem;color:#f3ead8;border:1px solid rgba(214,176,112,.25);border-radius:6px;padding:6px 12px;background:rgba(0,0,0,.5);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);font-weight:500;letter-spacing:.01em}
 html[data-theme=light] .zone-tag{background:rgba(220,195,165,.5);color:#2A1A0C;border-color:rgba(80,50,20,.2)}
 .news-empty{font-size:.82rem;color:var(--muted);font-style:italic}
-.media-blocks{display:flex;flex-direction:column;gap:10px}
-.media-item{display:flex;align-items:center;gap:8px;padding:10px 12px;background:rgba(0,0,0,.55);border:1px solid var(--line);border-radius:8px;text-decoration:none;font-size:.78rem;transition:all .2s;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
-html[data-theme=light] .media-item{background:rgba(255,245,225,.85);border-color:rgba(80,50,20,.15);color:#1A0F08}
-html[data-theme=light] .media-item .media-title{color:#1A0F08}
-.media-item:hover{transform:translateY(-2px)}
-.media-icon{font-size:1rem}
-.media-title{color:var(--text);flex:1;line-height:1.3}
-.media-arrow{color:var(--accent-base);font-size:.9rem}
-.media-link-btn{color:var(--accent-base);font-size:.7rem;white-space:nowrap}
-.related-tags{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px;align-items:stretch}
+.media-blocks{display:flex;flex-direction:column;gap:14px}
+.media-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px}
+.media-card-link{display:contents;text-decoration:none;color:inherit}
+.media-card-link:hover .media-card-item{transform:translateY(-3px);border-color:rgba(227,190,122,.5)}
+.media-card-item{display:flex;flex-direction:column;align-items:center;gap:10px;padding:18px 12px;background:rgba(0,0,0,.5);border:1px solid var(--line);border-radius:10px;text-decoration:none;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);transition:all .25s;cursor:pointer}
+html[data-theme=light] .media-card-item{background:rgba(255,248,235,.85);border-color:rgba(80,50,20,.15)}
+.media-card-icon{font-size:2rem;line-height:1}
+.media-card-label{font-size:.82rem;font-weight:600;color:var(--text);letter-spacing:.02em}
+html[data-theme=light] .media-card-label{color:#1A0F08}
+.media-section-label{font-size:.72rem;color:var(--muted);font-weight:600;letter-spacing:.04em;text-transform:uppercase;margin:6px 0 2px}
+html[data-theme=light] .media-section-label{color:#4A3520}
+.media-tags{display:flex;flex-wrap:wrap;gap:6px;padding:8px 0}
+.tag-btn{font-size:.72rem;color:#C8B898;border:1px solid rgba(214,176,112,.2);border-radius:5px;padding:4px 10px;text-decoration:none;background:rgba(0,0,0,.35);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);transition:all .2s;font-weight:500}
+html[data-theme=light] .tag-btn{background:rgba(220,195,165,.4);color:#2A1A0C;border-color:rgba(80,50,20,.15)}
+.tag-btn:hover{transform:translateY(-2px);border-color:var(--accent-base)}.related-tags{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px;align-items:stretch}
 .rel-label{font-size:.72rem;color:var(--muted);grid-column:1/-1;margin-bottom:2px;font-weight:600;letter-spacing:.04em;text-transform:uppercase}
 .rel-tag{font-size:.82rem;color:var(--text);border:1px solid;border-radius:8px;padding:10px 14px;text-decoration:none;transition:all .25s;background:rgba(0,0,0,.35);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);display:flex;align-items:center;justify-content:center;gap:8px;font-weight:600;letter-spacing:.02em}
 html[data-theme=light] .rel-tag{background:rgba(255,250,240,.85);color:#1A0F08;border-color:rgba(80,50,20,.2)}
@@ -499,14 +504,50 @@ html[data-theme=light] .page-footer{color:#E8D5B0;background:#2A1A0E}
 </div>
 
 <div class="triad-col col-media" id="media">
-<h2 class="triad-heading">МЕДИА & СВЯЗАННЫЕ РАЗДЕЛЫ</h2>
+<h2 class="triad-heading">📺 Медиа и другие разделы сайта</h2>
 <div class="media-blocks">
-<a href="#" class="media-item"><span class="media-icon">📄</span><span class="media-title">Конференции & доклады по древним цивилизациям</span><span class="media-arrow">→</span></a>
-<a href="#" class="media-item"><span class="media-icon">🎙️</span><span class="media-title">Аудиолекции & Радио ГЕЛИОС</span><span class="media-link-btn">Слушать ▶</span></a>
+<div class="media-grid">
+<a href="#" class="media-card-link">
+  <div class="media-card-item">
+    <span class="media-card-icon">🎙️</span>
+    <span class="media-card-label">Аудио</span>
+  </div>
+</a>
+<a href="#" class="media-card-link">
+  <div class="media-card-item">
+    <span class="media-card-icon">🎬</span>
+    <span class="media-card-label">Видео</span>
+  </div>
+</a>
+<a href="#" class="media-card-link">
+  <div class="media-card-item">
+    <span class="media-card-icon">📄</span>
+    <span class="media-card-label">Презентации</span>
+  </div>
+</a>
+</div>
+
+<div class="media-section-label">🏷️ Теги раздела</div>
+<div class="media-tags">
+<a href="/theosophia-site/tags/%D1%84%D0%B8%D0%B7%D0%B8%D0%BA%D0%B0_%D0%BA%D0%B0%D1%80%D0%BC%D1%8B/" class="tag-btn">физика кармы</a>
+<a href="/theosophia-site/tags/%D1%8D%D0%B2%D0%BE%D0%BB%D1%8E%D1%86%D0%B8%D1%8F/" class="tag-btn">эволюция</a>
+<a href="/theosophia-site/tags/%D0%B8%D1%81%D1%82%D0%BE%D1%80%D0%B8%D1%8F/" class="tag-btn">история</a>
+<a href="/theosophia-site/tags/%D1%82%D0%B5%D0%BE%D1%81%D0%BE%D1%84%D0%B8%D1%8F/" class="tag-btn">теософия</a>
+<a href="/theosophia-site/tags/%D1%84%D0%B8%D0%BB%D0%BE%D1%81%D0%BE%D1%84%D0%B8%D1%8F/" class="tag-btn">философия</a>
+<a href="/theosophia-site/tags/%D1%8D%D0%B7%D0%BE%D1%82%D0%B5%D1%80%D0%B8%D0%BA%D0%B0/" class="tag-btn">эзотерика</a>
+<a href="/theosophia-site/tags/%D0%B0%D1%80%D1%85%D0%B8%D1%82%D0%B5%D0%BA%D1%82%D1%83%D1%80%D0%B0/" class="tag-btn">архитектура</a>
+<a href="/theosophia-site/tags/%D1%81%D0%B8%D0%BD%D1%82%D0%B5%D0%B7/" class="tag-btn">синтез</a>
+<a href="/theosophia-site/tags/%D1%81%D1%80%D0%B5%D0%B4%D0%BD%D0%B5%D0%B2%D0%B5%D0%BA%D0%BE%D0%B2%D1%8C%D0%B5/" class="tag-btn">средневековье</a>
+<a href="/theosophia-site/tags/%D0%B1%D0%BB%D0%B0%D0%B2%D0%B0%D1%82%D1%81%D0%BA%D0%B0%D1%8F/" class="tag-btn">Блаватская</a>
+</div>
+
+<div class="media-section-label">🔗 Другие разделы сайта</div>
 <div class="related-tags">
-<span class="rel-label">Связанные разделы:</span>
 <a href="/theosophia-site/posts/filosofiya/" class="rel-tag" style="border-color:#8B5CF6">Философия 🔮</a>
 <a href="/theosophia-site/posts/nauka/" class="rel-tag" style="border-color:#2563EB">Наука 🌐</a>
+<a href="/theosophia-site/posts/obrazovanie/" class="rel-tag" style="border-color:#EA580C">Образование 🎓</a>
+<a href="/theosophia-site/posts/politika-ideologiya/" class="rel-tag" style="border-color:#059669">Политика ⚖️</a>
+<a href="/theosophia-site/posts/ekonomika-mir/" class="rel-tag" style="border-color:#0D9488">Экономика 🌍</a>
 <a href="/theosophia-site/posts/chelovek-psikhologiya/" class="rel-tag" style="border-color:#DB2777">Психология 💗</a>
 </div>
 </div>
