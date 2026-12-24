@@ -274,11 +274,10 @@ html[data-theme=light] .page-footer{color:#E8D5B0;background:#2A1A0E}
 </div>
 <div class="top-right">
 <nav class="top-anchors">
-<a href="#methodology" class="anchor-link">Методология</a>
-<a href="#directions" class="anchor-link">Направления</a>
-<a href="#books" class="anchor-link">Книги</a>
-<a href="#research" class="anchor-link">Исследования</a>
-<a href="#media" class="anchor-link">Медиатека</a>
+<a href="#methodology" class="anchor-link">🗂 Подразделы</a>
+<a href="#books" class="anchor-link">📚 Труды</a>
+<a href="/theosophia-site/tags/" class="anchor-link">🏷 Теги</a>
+<a href="#updates" class="anchor-link">📰 Обновления</a>
 </nav>
 <div class="top-tools">
 <input type="search" class="top-search" placeholder="Поиск...">
@@ -362,7 +361,7 @@ html[data-theme=light] .page-footer{color:#E8D5B0;background:#2A1A0E}
     <p class="civ-hero-desc">Исследование скрытых механизмов истории, сакральной географии и утерянных знаний человечества. От палимпсеста древних традиций к целостной картине планетарного развития. Синтез теософии, ведической хронологии, научных данных и духовного опыта для вскрытия истинных механизмов эволюции цивилизаций.</p>
   </div>
 
-  <div class="civ-tree">
+  <div class="civ-tree" id="methodology">
 
 {{ range $i, $s := .Sections.ByWeight }}
 {{ if le $i 5 }}
@@ -558,7 +557,7 @@ html[data-theme=light] .page-footer{color:#E8D5B0;background:#2A1A0E}
 {{ $sorted := sort $allPages "Date" "desc" }}
 {{ $latest := first 5 $sorted }}
 {{ if $latest }}
-<div class="updates-section">
+<div class="updates-section" id="updates">
   <div class="updates-inner">
     <h2 class="updates-title">📰 Последние обновления</h2>
     <div class="updates-list">
