@@ -95,6 +95,20 @@ html[data-theme=dark] .hero-quote .quote-author{color:#D49A3D}
   padding:20px 24px;border-radius:18px;
   border:1px solid rgba(214,176,112,.2);margin:14px 0
 }
+/* Фиксированные цвета внутри civ-atlas — не зависят от темы */
+html[data-theme=light] .civ-atlas,
+html[data-theme=light] .civ-hero,
+html[data-theme=light] .civ-card,
+html[data-theme=light] .civ-hero-desc,
+html[data-theme=light] .civ-sub-title,
+html[data-theme=light] .civ-leaf,
+html[data-theme=light] .civ-card-title,
+html[data-theme=light] .civ-card-desc{color:var(--civ-text, #f3ead8) !important}
+html[data-theme=light] .civ-hero-desc{color:var(--civ-muted, #b9aa8e) !important}
+html[data-theme=light] .civ-card-desc{color:var(--civ-muted, #b9aa8e) !important}
+html[data-theme=light] .civ-leaf a{color:var(--civ-muted, #b9aa8e) !important}
+html[data-theme=light] .civ-leaf a:hover{color:var(--civ-gold, #e3be7a) !important}
+html[data-theme=light] summary.civ-summary{color:var(--civ-text, #f3ead8) !important}
 .civ-hero{background:rgba(28,23,17,.86);border:1px solid rgba(214,176,112,.18);border-radius:14px;padding:18px 20px;margin-bottom:10px;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
 .civ-hero-top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:8px}
 .civ-hero-title{font-size:20px;font-weight:700;letter-spacing:.02em;color:#f3ead8;display:flex;align-items:center;gap:10px}
