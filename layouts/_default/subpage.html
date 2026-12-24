@@ -77,6 +77,10 @@ a:hover{filter:brightness(1.2)}
 .subpage-wrap{max-width:1240px;margin:0 auto;padding:1.5rem 1.25rem 3rem;font-family:var(--font-sans);color:var(--text-main)}
 .sub-hero{position:relative;width:100vw;left:50%;right:50%;margin-left:-50vw;margin-right:-50vw;padding:2rem calc((100vw - 1240px)/2 + 1.25rem);margin-bottom:1.5rem;border:none;border-bottom:1px solid var(--glass-border);box-shadow:var(--shadow-card);background:var(--hero-scrim),url(/theosophia-site/images/bg-civilizatsii.jpg) center/cover fixed no-repeat;color:#FFFFFF}
 .sub-hero-inner{display:flex;justify-content:space-between;align-items:flex-start;gap:1.5rem;flex-wrap:wrap;max-width:1240px;margin:0 auto}
+/* Цитата внутри hero подстраницы */
+html[data-theme=dark] .sub-hero .hero-quote{background:rgba(16,11,7,.85);border-color:rgba(214,176,112,.15)}
+html[data-theme=dark] .sub-hero .hero-quote .quote-text{color:#F5F0E8}
+html[data-theme=dark] .sub-hero .hero-quote .quote-author{color:#e3be7a}
 /* ===== HERO ELEMENTS ===== */
 .sub-hero-left{display:flex;align-items:center;gap:1rem;flex:1;min-width:200px}
 .hero-emblem-link{flex-shrink:0;line-height:1}
@@ -258,10 +262,10 @@ a:hover{filter:brightness(1.2)}
           <div class="hmc-count">{{ $pres }} {{ if eq $pres 1 }}слайд{{ else }}слайдов{{ end }}</div>
         </div>
       </div>
-    </div>
-    <div class="hero-quote" id="heroQuote" style="margin:12px auto 0;max-width:900px;width:100%;padding:12px 18px;background:rgba(16,11,7,.75);border:1px solid rgba(214,176,112,.15);border-radius:8px;text-align:center;backdrop-filter:blur(6px);">
-      <div class="quote-text" id="quoteText" style="font-family:'Merriweather',Georgia,serif;font-size:.95rem;color:#F5F0E8;line-height:1.45;text-shadow:0 1px 2px rgba(0,0,0,.3);">Загрузка...</div>
-      <div class="quote-author" id="quoteAuthor" style="font-family:'Cormorant Garamond',Georgia,serif;font-size:.85rem;font-weight:700;color:#e3be7a;margin-top:6px;text-shadow:0 1px 2px rgba(0,0,0,.3);"></div>
+      <div class="hero-quote" id="heroQuote" style="grid-column:1/-1;margin-top:14px;padding:12px 18px;background:rgba(245,235,215,.8);backdrop-filter:blur(8px);border:1px solid rgba(80,50,20,.12);border-radius:8px;text-align:center;">
+        <div class="quote-text" id="quoteText" style="font-family:'Merriweather',Georgia,serif;font-size:.95rem;color:#2A1A0C;line-height:1.45;">Загрузка...</div>
+        <div class="quote-author" id="quoteAuthor" style="font-family:'Cormorant Garamond',Georgia,serif;font-size:.85rem;font-weight:700;color:#7A4A1A;margin-top:6px;"></div>
+      </div>
     </div>
   </header>
 
