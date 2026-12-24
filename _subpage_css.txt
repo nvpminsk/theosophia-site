@@ -1,0 +1,19 @@
+/* ===== COMPACT HERO (FULL-WIDTH) ===== */
+.subpage-wrap{max-width:1240px;margin:0 auto;padding:1.5rem 1.25rem 3rem;font-family:var(--font-sans);color:var(--text-main)}
+.sub-hero{position:relative;width:100vw;left:50%;right:50%;margin-left:-50vw;margin-right:-50vw;padding:2.5rem calc((100vw - 1240px)/2 + 1.25rem);margin-bottom:1.5rem;border:none;border-bottom:1px solid var(--glass-border);box-shadow:var(--shadow-card);background:var(--hero-scrim),{{ if .Params.bg_image }}url({{ .Params.bg_image | relURL }}){{ else }}url(/theosophia-site/images/bg-civilizatsii.jpg){{ end }} center/cover no-repeat;color:#FFFFFF}
+.sub-hero-inner{display:flex;justify-content:space-between;align-items:flex-start;gap:1.5rem;flex-wrap:wrap;max-width:1240px;margin:0 auto}
+.sub-hero-left{flex:1;min-width:200px}
+.sub-kicker{font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:color-mix(in srgb, var(--sub-accent) 60%, gold);margin-bottom:.4rem;font-weight:600}
+.sub-hero h1{margin:0 0 .5rem;font-family:var(--font-serif);font-size:clamp(1.8rem,3.6vw,2.8rem);font-weight:600;line-height:1.08;color:#FFFFFF}
+.sub-subtitle{max-width:660px;font-size:.95rem;line-height:1.5;color:rgba(255,250,240,.85);margin:0}
+.sub-hero-symbol{width:110px;height:110px;flex-shrink:0;opacity:.9}
+.sub-hero-symbol img{width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 0 12px rgba(255,250,240,.15))}
+
+/* ===== FORMAT STRIP (все видно сразу) ===== */
+.format-strip{display:flex;flex-wrap:wrap;gap:.5rem;padding:.7rem 0;margin-bottom:1.5rem;align-items:center}
+.format-strip-label{font-size:.72rem;color:var(--text-muted);font-weight:500;margin-right:.2rem}
+.format-chip{font-size:.78rem;padding:.35rem .65rem;border-radius:999px;border:1px solid var(--chip-border);background:var(--chip-bg);color:var(--text-main);cursor:pointer;transition:var(--transition);font-family:var(--font-sans);white-space:nowrap}
+.format-chip:hover{border-color:color-mix(in srgb, var(--sub-accent) 60%, gold)}
+.format-chip.active{background:var(--chip-active-bg);border-color:color-mix(in srgb, var(--sub-accent) 60%, gold);color:var(--chip-active-text)}
+.format-chip.inactive{opacity:.45}
+.filter-counter{font-size:.75rem;color:var(--text-muted);margin-left:auto;white-space:nowrap}

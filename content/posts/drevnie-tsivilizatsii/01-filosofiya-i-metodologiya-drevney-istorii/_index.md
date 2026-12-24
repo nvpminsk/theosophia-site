@@ -1,6 +1,7 @@
 ---
 title: "ФИЛОСОФИЯ И МЕТОДОЛОГИЯ ДРЕВНЕЙ ИСТОРИИ"
 layout: "subpage"
+slug: "01-filosofiya-i-metodologiya-drevney-istorii"
 accent: "#B45309"
 weight: 1
 bg_image: "/theosophia-site/images/subpages/filosofiya-hero.webp"

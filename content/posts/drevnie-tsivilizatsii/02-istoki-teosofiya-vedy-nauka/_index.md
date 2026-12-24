@@ -1,6 +1,7 @@
 ---
 title: "ИСТОКИ. Теософия. Веды. Наука (структурный синтез)"
 layout: "subpage"
+slug: "02-istoki-teosofiya-vedy-nauka"
 accent: "#2563EB"
 weight: 2
 bg_image: "/theosophia-site/images/subpages/istoki-hero.webp"
