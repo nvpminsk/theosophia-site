@@ -420,6 +420,7 @@ header.article-category,
     <span class="name">⚙️ 01. Управление проектом</span>
     <span class="badge work">В РАБОТЕ</span>
   </div>
+  <div style="margin-bottom:6px;font-size:0.85rem;color:#6b7280;flex-shrink:0;">📁 <a href="#" style="color:#2563eb;text-decoration:none;">01. Работа над проектом ГЕЛИОС</a> / <a href="#" style="color:#2563eb;text-decoration:none;">Архив чатов</a></div>
   <div class="scroll-area">
     <div class="entry">
       <span class="date">23.12.2026 • </span>
@@ -643,6 +644,54 @@ header.article-category,
   <div class="next"></div>
 </div>
 
+</div>
+
+<!---------------------- АРХИВ ЧАТОВ ---------------------->
+<div style="margin:16px 0 22px;background:#f9fafb;border:3px solid #d1d5db;border-radius:14px;padding:20px 28px;">
+<h2 style="font-size:1.6rem;font-weight:800;margin:0 0 16px;color:#111;">📁 Архив чатов (выжимки)</h2>
+<p style="font-size:1rem;color:#6b7280;margin:-8px 0 16px;">Законченные чаты → выжимка в архив. Новые чаты по той же теме — над старыми.</p>
+
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:10px 24px;font-size:1rem;">
+<div style="background:#fff;border:2px solid #e5e7eb;border-radius:10px;padding:12px 16px;">
+<div style="font-weight:700;color:#7C3AED;margin-bottom:4px;">⚙️ Управление проектом</div>
+<div style="font-size:0.9rem;color:#6b7280;">📄 <code>2026-12-18_19_MCP-сервер_и_обработка_Древних_цивилизаций.md</code></div>
+<div style="font-size:0.9rem;color:#6b7280;">📄 <code>2026-12-24_Обработка_файлов_выбор_модели.md</code></div>
+<div style="font-size:0.9rem;color:#6b7280;">📄 <code>2026-12-24_Ревизия_и_пакетное_форматирование.md</code></div>
+</div>
+
+<div style="background:#fff;border:2px solid #e5e7eb;border-radius:10px;padding:12px 16px;">
+<div style="font-weight:700;color:#DC2626;margin-bottom:4px;">🌐 Сайт</div>
+<div style="font-size:0.9rem;color:#6b7280;">📄 <code>2026-12-16_17_Сборка_сайта_8_разделов_навигатор.md</code></div>
+<div style="font-size:0.9rem;color:#6b7280;">📄 <code>2026-12-17_Шаблоны_subpage_single_дизайн_сайта.md</code></div>
+</div>
+
+<div style="background:#fff;border:2px solid #e5e7eb;border-radius:10px;padding:12px 16px;">
+<div style="font-weight:700;color:#059669;margin-bottom:4px;">📄 Информация и структура</div>
+<div style="font-size:0.9rem;color:#6b7280;">📄 <code>2026-12-24_Ревизия_и_пакетное_форматирование_древних_цивилизаций.md</code></div>
+</div>
+
+<div style="background:#fff;border:2px solid #e5e7eb;border-radius:10px;padding:12px 16px;">
+<div style="font-weight:700;color:#7C3AED;margin-bottom:4px;">🎧 Аудио</div>
+<div style="font-size:0.9rem;color:#6b7280;">📄 <code>2026-12-15-24_Session_Audio_IA_YouTube.md</code></div>
+</div>
+
+<div style="background:#fff;border:2px solid #e5e7eb;border-radius:10px;padding:12px 16px;">
+<div style="font-weight:700;color:#D97706;margin-bottom:4px;">📻 Радио</div>
+<div style="font-size:0.9rem;color:#6b7280;font-style:italic;">— (объединено с Аудио)</div>
+</div>
+
+<div style="background:#fff;border:2px solid #e5e7eb;border-radius:10px;padding:12px 16px;">
+<div style="font-weight:700;color:#2563EB;margin-bottom:4px;">🎬 Видео</div>
+<div style="font-size:0.9rem;color:#6b7280;">📄 <code>2026-12-12-24_Session_Video_Production.md</code></div>
+</div>
+
+<div style="background:#fff;border:2px solid #e5e7eb;border-radius:10px;padding:12px 16px;">
+<div style="font-weight:700;color:#6b7280;margin-bottom:4px;">📊 PDF и PowerPoint</div>
+<div style="font-size:0.9rem;color:#6b7280;font-style:italic;">— пока нет</div>
+</div>
+</div>
+
+<div style="margin-top:14px;font-size:0.85rem;color:#9ca3af;text-align:center;">📁 Все файлы: <code>01. Работа над проектом ГЕЛИОС/z_Архив_чатов/</code> • Дата: 24.12.2026</div>
 </div>
 
 <!---------------------- БЫСТРЫЙ ДОСТУП ---------------------->
