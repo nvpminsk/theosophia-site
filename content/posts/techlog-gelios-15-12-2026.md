@@ -308,9 +308,9 @@ header.article-category,
   <div>
     <h1>ГЕЛИОС. Этапы и процесс работы</h1>
     <div class="meta">
-      <span>📅 23.12.2026</span>
-      <span>⏱ Обновлено: 23 декабря 2026, 11:23</span>
-      <span>📊 Прогресс: 35% 🔥</span>
+      <span>📅 24.12.2026</span>
+      <span>⏱ Обновлено: 24 декабря 2026, 19:31</span>
+      <span>📊 Прогресс: 37% 🔥</span>
     </div>
     <div class="user">Журнал этапов и процесса работы над проектом ГЕЛИОС • Николай Панчишин</div>
   </div>
@@ -320,9 +320,9 @@ header.article-category,
 
 <div class="chart-wrap" style="margin:16px 0 22px;text-align:center;">
 <div style="display:inline-block;text-align:left;width:100%;max-width:700px;">
-<div style="margin-bottom:16px;font-size:1.4rem;font-weight:800;color:#111;text-align:center;">📊 Общий прогресс проекта: <span style="color:#7C3AED;">35%</span></div>
+<div style="margin-bottom:16px;font-size:1.4rem;font-weight:800;color:#111;text-align:center;">📊 Общий прогресс проекта: <span style="color:#7C3AED;">37%</span></div>
 <div style="margin-bottom:10px;"><span style="display:inline-block;width:14px;height:14px;border-radius:3px;background:#7C3AED;margin-right:8px;"></span>⚙️ Управление проектом <strong>95%</strong><div style="margin-top:4px;height:18px;background:#e5e7eb;border-radius:9px;overflow:hidden;"><div style="height:100%;width:95%;background:#7C3AED;border-radius:9px;"></div></div></div>
-<div style="margin-bottom:10px;"><span style="display:inline-block;width:14px;height:14px;border-radius:3px;background:#DC2626;margin-right:8px;"></span>🌐 Сайт <strong>65%</strong><div style="margin-top:4px;height:18px;background:#e5e7eb;border-radius:9px;overflow:hidden;"><div style="height:100%;width:65%;background:#DC2626;border-radius:9px;"></div></div></div>
+<div style="margin-bottom:10px;"><span style="display:inline-block;width:14px;height:14px;border-radius:3px;background:#DC2626;margin-right:8px;"></span>🌐 Сайт <strong>70%</strong><div style="margin-top:4px;height:18px;background:#e5e7eb;border-radius:9px;overflow:hidden;"><div style="height:100%;width:70%;background:#DC2626;border-radius:9px;"></div></div></div>
 <div style="margin-bottom:10px;"><span style="display:inline-block;width:14px;height:14px;border-radius:3px;background:#059669;margin-right:8px;"></span>📄 Информация и структура <strong>30%</strong><div style="margin-top:4px;height:18px;background:#e5e7eb;border-radius:9px;overflow:hidden;"><div style="height:100%;width:30%;background:#059669;border-radius:9px;"></div></div></div>
 <div style="margin-bottom:10px;"><span style="display:inline-block;width:14px;height:14px;border-radius:3px;background:#7C3AED;margin-right:8px;"></span>🎧 Аудио <strong>15%</strong><div style="margin-top:4px;height:18px;background:#e5e7eb;border-radius:9px;overflow:hidden;"><div style="height:100%;width:15%;background:#7C3AED;border-radius:9px;"></div></div></div>
 <div style="margin-bottom:10px;"><span style="display:inline-block;width:14px;height:14px;border-radius:3px;background:#D97706;margin-right:8px;"></span>📻 Радио <strong>5%</strong><div style="margin-top:4px;height:18px;background:#e5e7eb;border-radius:9px;overflow:hidden;"><div style="height:100%;width:5%;background:#D97706;border-radius:9px;"></div></div></div>
@@ -385,9 +385,10 @@ header.article-category,
   <div class="banner-col">
     <h3>✅ Сделано за день</h3>
     <ul>
-      <li>🔥 Очистка Obsidian и диска C: удалены Nexus, Copilot, кэш pip — освобождено ~2.2 ГБ</li>
-      <li>🔥 Установлен GitHub CLI (v2.108.0). Обновлены памятки и инструкции</li>
-      <li>Чистка корня Obsidian: 62 PNG → attachments, 9 скриптов, корзина</li>
+      <li>🔥 Древние цивилизации: фикс 404 (6 папок в латиницу), дизайн нижних блоков, подвал</li>
+      <li>🔥 Цитаты: 1250→1690, 4 docx-файла, 21 запись мусора удалена, 28 авторов исправлены</li>
+      <li>Страница тегов: хлебные крошки, кнопка темы. Светлая тема — кремовые плашки</li>
+      <li>Обновлены: 05_TODO, 99_ТЕХНИЧЕСКИЙ_ОТЧЁТ, создана выжимка чата</li>
     </ul>
   </div>
   <div class="banner-col">
@@ -464,18 +465,33 @@ header.article-category,
   </div>
   <div class="scroll-area">
     <div class="entry">
-      <span class="date">21.12.2026 • </span>
-      <span class="what">🔥 Параллакс на hero всех разделов и подстраниц. Глобальный поиск Pagefind 🔍, кнопка в топ-баре. Настроен GitHub Actions для pagefind после Hugo</span>
+      <span class="date">24.12.2026 • </span>
+      <span class="what">🔥 Фикс 404 на подразделах: 6 папок переименованы в латиницу, добавлен slug. Древние цивилизации — полностью оформлены (26 статей, дерево, плашки, нижние блоки, цитаты, теги)</span>
+      <div class="chat-ref">📁 чат 07-10-02 «Работа с сайтом» / <code>z_Архив_чатов/2026-12-24_Drevnie_civilizacii_dizain_citati.md</code></div>
+    </div>
+    <div class="entry">
+      <span class="date">24.12.2026 • </span>
+      <span class="what">Дизайн нижних блоков civilizatsii.html: «Ключевые труды», «Темы в разработке», «Медиа и другие разделы», подвал #2A1A0E, страница тегов (хлебные крошки, кнопка темы). Светлая тема — кремовые плашки</span>
+      <div class="chat-ref">📁 чат 07-10-02 «Работа с сайтом»</div>
+    </div>
+    <div class="entry">
+      <span class="date">24.12.2026 • </span>
+      <span class="what">Цитаты quotes.json: 1250→1690 (+440), добавлены из 4 docx-файлов, удалён мусор (21 запись), исправлены авторы (28)</span>
       <div class="chat-ref">📁 чат 07-10-02 «Работа с сайтом»</div>
     </div>
     <div class="entry">
       <span class="date">21.12.2026 • </span>
-      <span class="what">🔥 Создан pipeline_conveyor.py — скрипт автодобавления format/style/date/summary. Создана папка 03_ПРОМТЫ_ОБРАБОТКИ (3 промта для нейросетей). Протестирована обработка статьи</span>
+      <span class="what">🔥 Параллакс на hero, глобальный поиск Pagefind 🔍, кнопка в топ-баре</span>
       <div class="chat-ref">📁 чат 07-10-02 «Работа с сайтом»</div>
     </div>
     <div class="entry">
       <span class="date">21.12.2026 • </span>
-      <span class="what">🔥 subpage.html доработан: блок «О подразделе», тексты-описания (6 шт). Статья: Prev/Next, скачивание Markdown (download), убран дубль «О чём эта статья?»</span>
+      <span class="what">Создан pipeline_conveyor.py + 3 промта обработки статей. Протестировано</span>
+      <div class="chat-ref">📁 чат 07-10-02 «Работа с сайтом»</div>
+    </div>
+    <div class="entry">
+      <span class="date">21.12.2026 • </span>
+      <span class="what">subpage.html доработан: блок «О подразделе», тексты-описания (6 шт). Статья: Prev/Next, скачивание Markdown</span>
       <div class="chat-ref">📁 чат 07-10-02 «Работа с сайтом»</div>
     </div>
     <div class="entry">
@@ -663,6 +679,7 @@ header.article-category,
 <div style="font-weight:700;color:#DC2626;margin-bottom:4px;">🌐 Сайт</div>
 <div style="font-size:0.9rem;color:#6b7280;">📄 <code>2026-12-16_17_Сборка_сайта_8_разделов_навигатор.md</code></div>
 <div style="font-size:0.9rem;color:#6b7280;">📄 <code>2026-12-17_Шаблоны_subpage_single_дизайн_сайта.md</code></div>
+<div style="font-size:0.9rem;color:#6b7280;">📄 <code>2026-12-24_Drevnie_civilizacii_dizain_citati.md</code> 🔥</div>
 </div>
 
 <div style="background:#fff;border:2px solid #e5e7eb;border-radius:10px;padding:12px 16px;">
