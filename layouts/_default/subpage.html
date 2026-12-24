@@ -76,13 +76,19 @@ a:hover{filter:brightness(1.2)}
 /* ===== COMPACT HERO (FULL-WIDTH) ===== */
 .subpage-wrap{max-width:1240px;margin:0 auto;padding:1.5rem 1.25rem 3rem;font-family:var(--font-sans);color:var(--text-main)}
 .sub-hero{position:relative;width:100vw;left:50%;right:50%;margin-left:-50vw;margin-right:-50vw;padding:2rem calc((100vw - 1240px)/2 + 1.25rem);margin-bottom:1.5rem;border:none;border-bottom:1px solid var(--glass-border);box-shadow:var(--shadow-card);background:var(--hero-scrim),url(/theosophia-site/images/bg-civilizatsii.jpg) center/cover fixed no-repeat;color:#FFFFFF}
-.sub-hero-inner{display:flex;justify-content:space-between;align-items:flex-start;gap:1.5rem;flex-wrap:wrap;max-width:1240px;margin:0 auto}
+.sub-hero-inner{display:grid;grid-template-columns:1.3fr 1fr;gap:1.5rem;align-items:start;max-width:1240px;margin:0 auto}
 /* ===== HERO ELEMENTS ===== */
-.sub-hero-left{display:flex;align-items:center;gap:1rem;flex:1;min-width:200px;padding-top:8px}
+.sub-hero-left{display:flex;align-items:center;gap:1rem;padding-top:8px}
 .hero-emblem-link{flex-shrink:0;line-height:1}
 .hero-emblem{width:80px;height:80px;border-radius:50%;opacity:.92;transition:opacity .2s;box-shadow:0 0 18px rgba(180,83,9,.2);display:block}
 .hero-emblem:hover{opacity:1}
-.hero-media-cards{display:flex;gap:.8rem;flex-wrap:wrap}
+.hero-media-cards{display:flex;gap:.8rem;flex-wrap:wrap;justify-content:end}
+.hero-quote{grid-column:1/-1;margin-top:14px;padding:14px 18px;background:rgba(255,250,240,.92);border:1px solid rgba(80,50,20,.15);border-radius:8px;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+html[data-theme=dark] .hero-quote{background:rgba(255,250,240,.92);border-color:rgba(80,50,20,.15)}
+.hero-quote .quote-text{font-family:'Merriweather',Georgia,serif;font-size:.88rem;color:#1A0F08;line-height:1.5;text-align:justify}
+html[data-theme=dark] .hero-quote .quote-text{color:#1A0F08}
+.hero-quote .quote-author{font-family:'Cormorant Garamond',Georgia,serif;font-size:.95rem;font-weight:700;color:#6B3A10;margin-top:8px;text-align:right}
+html[data-theme=dark] .hero-quote .quote-author{color:#7A4A1A}
 .hero-media-card{background:rgba(255,255,255,.12);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.08);border-radius:10px;padding:.7rem .9rem;display:flex;flex-direction:column;gap:.15rem;min-width:95px;text-align:center}
 .hero-media-card .hmc-badge{font-size:.62rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:rgba(255,250,240,.9)}
 .hero-media-card .hmc-label{font-size:.68rem;color:rgba(255,250,240,.55)}
@@ -258,9 +264,9 @@ a:hover{filter:brightness(1.2)}
           <div class="hmc-count">{{ $pres }} {{ if eq $pres 1 }}слайд{{ else }}слайдов{{ end }}</div>
         </div>
       </div>
-      <div class="hero-quote" id="heroQuote" style="align-self:flex-end;margin-left:auto;margin-top:14px;padding:14px 18px;background:rgba(28,23,17,.88);border:1px solid rgba(214,176,112,.2);border-radius:8px;backdrop-filter:blur(6px);max-width:360px;">
-        <div class="quote-text" id="quoteText" style="font-family:'Merriweather',Georgia,serif;font-size:.88rem;color:#F5EFE6;line-height:1.5;text-align:justify;">Загрузка...</div>
-        <div class="quote-author" id="quoteAuthor" style="font-family:'Cormorant Garamond',Georgia,serif;font-size:.95rem;font-weight:700;color:#e3be7a;margin-top:8px;text-align:right;"></div>
+      <div class="hero-quote" id="heroQuote">
+        <div class="quote-text" id="quoteText">Загрузка...</div>
+        <div class="quote-author" id="quoteAuthor"></div>
       </div>
     </div>
   </header>
