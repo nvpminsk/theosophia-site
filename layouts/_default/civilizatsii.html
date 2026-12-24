@@ -198,12 +198,14 @@ html[data-theme=light] .media-card-item{background:rgba(255,248,235,.85);border-
 .media-card-icon{font-size:2rem;line-height:1}
 .media-card-label{font-size:.82rem;font-weight:600;color:var(--text);letter-spacing:.02em}
 html[data-theme=light] .media-card-label{color:#1A0F08}
-.media-section-label{font-size:.72rem;color:var(--muted);font-weight:600;letter-spacing:.04em;text-transform:uppercase;margin:6px 0 2px}
-html[data-theme=light] .media-section-label{color:#4A3520}
+.media-section-label{font-size:.78rem;color:#f3ead8;font-weight:700;letter-spacing:.04em;text-transform:uppercase;margin:10px 0 4px;padding:4px 0;border-bottom:1px solid rgba(214,176,112,.15)}
+html[data-theme=light] .media-section-label{color:#1A0F08;border-bottom-color:rgba(80,50,20,.12)}
 .media-tags{display:flex;flex-wrap:wrap;gap:6px;padding:8px 0}
 .tag-btn{font-size:.72rem;color:#C8B898;border:1px solid rgba(214,176,112,.2);border-radius:5px;padding:4px 10px;text-decoration:none;background:rgba(0,0,0,.35);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);transition:all .2s;font-weight:500}
 html[data-theme=light] .tag-btn{background:rgba(220,195,165,.4);color:#2A1A0C;border-color:rgba(80,50,20,.15)}
-.tag-btn:hover{transform:translateY(-2px);border-color:var(--accent-base)}.related-tags{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px;align-items:stretch}
+.tag-btn:hover{transform:translateY(-2px);border-color:var(--accent-base)}
+.tag-all-link{display:inline-block;margin-top:6px;padding:6px 14px;border-color:var(--accent-base);color:var(--accent-base);font-weight:600;font-size:.75rem}
+html[data-theme=light] .tag-all-link{color:#8B5A2B;border-color:#8B5A2B}.related-tags{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px;align-items:stretch}
 .rel-label{font-size:.72rem;color:var(--muted);grid-column:1/-1;margin-bottom:2px;font-weight:600;letter-spacing:.04em;text-transform:uppercase}
 .rel-tag{font-size:.82rem;color:var(--text);border:1px solid;border-radius:8px;padding:10px 14px;text-decoration:none;transition:all .25s;background:rgba(0,0,0,.35);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);display:flex;align-items:center;justify-content:center;gap:8px;font-weight:600;letter-spacing:.02em}
 html[data-theme=light] .rel-tag{background:rgba(255,250,240,.85);color:#1A0F08;border-color:rgba(80,50,20,.2)}
@@ -535,11 +537,8 @@ html[data-theme=light] .page-footer{color:#E8D5B0;background:#2A1A0E}
 <a href="/theosophia-site/tags/%D1%82%D0%B5%D0%BE%D1%81%D0%BE%D1%84%D0%B8%D1%8F/" class="tag-btn">теософия</a>
 <a href="/theosophia-site/tags/%D1%84%D0%B8%D0%BB%D0%BE%D1%81%D0%BE%D1%84%D0%B8%D1%8F/" class="tag-btn">философия</a>
 <a href="/theosophia-site/tags/%D1%8D%D0%B7%D0%BE%D1%82%D0%B5%D1%80%D0%B8%D0%BA%D0%B0/" class="tag-btn">эзотерика</a>
-<a href="/theosophia-site/tags/%D0%B0%D1%80%D1%85%D0%B8%D1%82%D0%B5%D0%BA%D1%82%D1%83%D1%80%D0%B0/" class="tag-btn">архитектура</a>
-<a href="/theosophia-site/tags/%D1%81%D0%B8%D0%BD%D1%82%D0%B5%D0%B7/" class="tag-btn">синтез</a>
-<a href="/theosophia-site/tags/%D1%81%D1%80%D0%B5%D0%B4%D0%BD%D0%B5%D0%B2%D0%B5%D0%BA%D0%BE%D0%B2%D1%8C%D0%B5/" class="tag-btn">средневековье</a>
-<a href="/theosophia-site/tags/%D0%B1%D0%BB%D0%B0%D0%B2%D0%B0%D1%82%D1%81%D0%BA%D0%B0%D1%8F/" class="tag-btn">Блаватская</a>
 </div>
+<a href="/theosophia-site/tags/" class="tag-btn tag-all-link">Все теги сайта →</a>
 
 <div class="media-section-label">🔗 Другие разделы сайта</div>
 <div class="related-tags">
