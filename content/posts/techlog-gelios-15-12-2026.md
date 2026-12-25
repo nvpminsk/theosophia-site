@@ -1,5 +1,6 @@
 ---
 title: "ГЕЛИОС. Этапы и процесс работы"
+slug: "gelios-e-tapy-i-proczess-raboty"
 date: 2026-12-15
 draft: false
 categories: ["Проект ГЕЛИОС"]
