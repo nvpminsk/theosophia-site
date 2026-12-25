@@ -280,10 +280,7 @@ html[data-theme=dark] .hero-quote .quote-author{color:#6B3A10}
   </div>
 </header>
 
-<!-- ===== MAIN CONTENT ===== -->
-<div class="subpage-wrap">
-
-  <!-- ===== COMPACT HERO (FULL-WIDTH) ===== -->
+<!-- ===== COMPACT HERO (FULL-WIDTH) ===== -->
   <header class="sub-hero">
     <div class="sub-hero-inner">
       <div class="sub-hero-left">
@@ -331,6 +328,8 @@ html[data-theme=dark] .hero-quote .quote-author{color:#6B3A10}
     </div>
   </header>
 
+  <div class="subpage-wrap">
+
   <!-- ===== О ПОДРАЗДЕЛЕ ===== -->
   {{ with .Params.subtitle }}
   <div class="subsection-card">
@@ -339,6 +338,8 @@ html[data-theme=dark] .hero-quote .quote-author{color:#6B3A10}
     <span class="subsection-card-link">📄 Подробнее — статья в разработке</span>
   </div>
   {{ end }}
+
+<div class="subpage-wrap">
 
   <!-- ===== SOURCE CHIPS (одна строка) ===== -->
   {{ $allArticles := .RegularPagesRecursive }}
