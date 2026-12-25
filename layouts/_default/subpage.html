@@ -121,12 +121,12 @@ html[data-theme=dark] .hero-quote .quote-author{color:#6B3A10}
 .sort-chip:hover{border-color:color-mix(in srgb, var(--sub-accent) 60%, gold)}
 .sort-chip.active{background:var(--chip-active-bg);border-color:color-mix(in srgb, var(--sub-accent) 60%, gold);color:var(--chip-active-text)}
 
-/* ===== STYLE STRIP ===== */
-.style-dropdown{position:relative;display:inline-block;margin-top:.3rem}
+/* ===== STYLE DROPDOWN ===== */
+.style-dropdown{position:relative;display:inline-block}
 .style-dropdown-trigger{cursor:pointer;font-size:.74rem;padding:.2rem .65rem;border-radius:999px;border:1px solid var(--chip-border);background:var(--chip-bg);color:var(--text-muted);transition:var(--transition);font-family:var(--font-sans);user-select:none}
 .style-dropdown-trigger:hover{border-color:color-mix(in srgb, var(--sub-accent) 60%, gold)}
-.style-dropdown-menu{display:none;position:absolute;top:100%;left:0;margin-top:4px;background:var(--glass-bg);backdrop-filter:blur(12px);border:1px solid var(--glass-border);border-radius:8px;padding:.4rem;z-index:100;min-width:180px;flex-direction:column;gap:.2rem}
-.style-dropdown-menu.show{display:flex}
+.style-dropdown-menu{display:none;position:absolute;bottom:100%;left:0;margin-bottom:6px;background:var(--glass-bg);backdrop-filter:blur(12px);border:1px solid var(--glass-border);border-radius:8px;padding:.4rem;z-index:100;min-width:180px;flex-direction:column;gap:.2rem}
+.style-dropdown:hover .style-dropdown-menu{display:flex}
 .style-dropdown .style-chip{cursor:pointer;font-size:.74rem;padding:.3rem .6rem;border-radius:6px;transition:var(--transition);font-family:var(--font-sans);color:var(--text-muted);display:block}
 .style-dropdown .style-chip:hover{background:var(--chip-bg);color:var(--text-main)}
 .style-dropdown .style-chip.active{background:var(--chip-active-bg);color:var(--chip-active-text)}
@@ -359,21 +359,19 @@ html[data-theme=dark] .hero-quote .quote-author{color:#6B3A10}
   <!-- ===== SORT BAR ===== -->
   <div class="sort-bar">
     <span class="sort-label">📌 Сортировка:</span>
+    <div class="style-dropdown" id="styleDropdown">
+      <span class="style-dropdown-trigger" id="styleDropdownTrigger">📋 Все стили ▾</span>
+      <div class="style-dropdown-menu" id="styleDropdownMenu">
+        <span class="style-chip active" data-style-filter="all">📋 Все стили</span>
+        <span class="style-chip" data-style-filter="popular"{{ if not $popCount }} style="opacity:.4"{{ end }}>🌐 Научно-поп.</span>
+        <span class="style-chip" data-style-filter="dialogue"{{ if not $allDialogue }} style="opacity:.4"{{ end }}>🎙 Диалоги</span>
+        <span class="style-chip" data-style-filter="scientific"{{ if not $sciCount }} style="opacity:.4"{{ end }}>🔬 Научные</span>
+        <span class="style-chip" data-style-filter="fiction"{{ if not $ficCount }} style="opacity:.4"{{ end }}>📖 Худож.</span>
+        <span class="style-chip" data-style-filter="esoteric"{{ if not $esoCount }} style="opacity:.4"{{ end }}>🔮 Эзотер.</span>
+      </div>
+    </div>
     <span class="sort-chip" data-sort="title">По алфавиту А→Я</span>
     <span class="sort-chip active" data-sort="date">Сначала новые</span>
-  </div>
-
-  <!-- ===== STYLE DROPDOWN ===== -->
-  <div class="style-dropdown" id="styleDropdown">
-    <span class="style-dropdown-trigger" id="styleDropdownTrigger">📋 Все стили ▾</span>
-    <div class="style-dropdown-menu" id="styleDropdownMenu">
-      <span class="style-chip active" data-style-filter="all">📋 Все стили</span>
-      <span class="style-chip" data-style-filter="popular"{{ if not $popCount }} style="opacity:.4"{{ end }}>🌐 Научно-поп.</span>
-      <span class="style-chip" data-style-filter="dialogue"{{ if not $allDialogue }} style="opacity:.4"{{ end }}>🎙 Диалоги</span>
-      <span class="style-chip" data-style-filter="scientific"{{ if not $sciCount }} style="opacity:.4"{{ end }}>🔬 Научные</span>
-      <span class="style-chip" data-style-filter="fiction"{{ if not $ficCount }} style="opacity:.4"{{ end }}>📖 Худож.</span>
-      <span class="style-chip" data-style-filter="esoteric"{{ if not $esoCount }} style="opacity:.4"{{ end }}>🔮 Эзотер.</span>
-    </div>
   </div>
 
   <!-- ===== CONTENT WITH SIDEBAR ===== -->
@@ -654,23 +652,14 @@ html[data-theme=dark] .hero-quote .quote-author{color:#6B3A10}
   }));
   filter();
 
-  // Style dropdown
+  // Style dropdown — update trigger text on selection
   const trigger = document.getElementById('styleDropdownTrigger');
   const menu = document.getElementById('styleDropdownMenu');
   if (trigger && menu) {
-    trigger.addEventListener('click', function(e) {
-      e.stopPropagation();
-      menu.classList.toggle('show');
-    });
-    document.addEventListener('click', function() {
-      menu.classList.remove('show');
-    });
     menu.addEventListener('click', function(e) {
-      // Update trigger text to match selected item
       var target = e.target;
       if (target.classList.contains('style-chip')) {
         trigger.innerHTML = target.textContent.trim() + ' ▾';
-        menu.classList.remove('show');
       }
     });
   }
