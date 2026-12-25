@@ -59,6 +59,11 @@ html[data-theme="light"] .card-badge[data-type=scientific]{background:rgba(20,18
 html[data-theme="light"] .card-badge[data-type=fiction]{background:rgba(217,70,239,.1);border-color:rgba(217,70,239,.25);color:#a21caf}
 html[data-theme="light"] .card-badge[data-type=esoteric]{background:rgba(147,51,234,.1);border-color:rgba(147,51,234,.25);color:#7c3aed}
 html[data-theme="light"] .card-badge[data-type=foreign]{background:rgba(156,163,175,.1);border-color:rgba(156,163,175,.25);color:#4b5563}
+html[data-theme="light"] .article-card[data-format=dialogue]{border-color:rgba(59,130,246,.15)}
+html[data-theme="light"] .article-card[data-style=scientific]{border-color:rgba(20,184,166,.15)}
+html[data-theme="light"] .article-card[data-style=fiction]{border-color:rgba(217,70,239,.15)}
+html[data-theme="light"] .article-card[data-style=esoteric]{border-color:rgba(147,51,234,.15)}
+html[data-theme="light"] .article-card[data-format=foreign]{border-color:rgba(156,163,175,.15)}
 html{scroll-behavior:smooth}
 body{margin:0;font-family:var(--font-sans);background-color:var(--sub-bg);color:var(--text-main);line-height:1.6;transition:background-color var(--transition),color var(--transition)}
 a{color:color-mix(in srgb, var(--sub-accent) 80%, gold);text-decoration:none;transition:color var(--transition)}
@@ -160,8 +165,20 @@ html[data-theme=dark] .hero-quote .quote-author{color:#6B3A10}
 @media(max-width:600px){.articles-grid{grid-template-columns:1fr}}
 
 .article-card{display:flex;flex-direction:column;justify-content:space-between;padding:1.2rem;border-radius:var(--radius-card);text-decoration:none;color:inherit;background:var(--glass-bg);backdrop-filter:blur(6px);border:1px solid var(--glass-border);transition:border-color var(--transition),transform var(--transition);box-shadow:var(--shadow-card)}
-.article-card:hover{border-color:color-mix(in srgb, var(--sub-accent) 60%, gold);transform:translateY(-2px)}
+.article-card:hover{transform:translateY(-2px)}
 .article-card.hidden{display:none}
+
+/* Card border tints by type */
+.article-card[data-format=dialogue]{border-color:rgba(59,130,246,.2)}
+.article-card[data-format=dialogue]:hover{border-color:rgba(59,130,246,.6)}
+.article-card[data-style=scientific]{border-color:rgba(20,184,166,.2)}
+.article-card[data-style=scientific]:hover{border-color:rgba(20,184,166,.6)}
+.article-card[data-style=fiction]{border-color:rgba(217,70,239,.2)}
+.article-card[data-style=fiction]:hover{border-color:rgba(217,70,239,.6)}
+.article-card[data-style=esoteric]{border-color:rgba(147,51,234,.2)}
+.article-card[data-style=esoteric]:hover{border-color:rgba(147,51,234,.6)}
+.article-card[data-format=foreign]{border-color:rgba(156,163,175,.2)}
+.article-card[data-format=foreign]:hover{border-color:rgba(156,163,175,.6)}
 
 .card-badges{display:flex;gap:.4rem;flex-wrap:wrap;margin-bottom:.6rem}
 .card-badge{font-size:.7rem;padding:.15rem .55rem;border-radius:999px;background:var(--badge-bg);border:1px solid color-mix(in srgb, var(--sub-accent) 25%, transparent);color:var(--badge-text);line-height:1.4}
