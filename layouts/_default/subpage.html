@@ -92,6 +92,7 @@ a:hover{filter:brightness(1.2)}
 .hero-emblem{width:80px;height:80px;border-radius:50%;opacity:.92;transition:opacity .2s;box-shadow:0 0 18px rgba(180,83,9,.2);display:block}
 .hero-emblem:hover{opacity:1}
 .hero-media-cards{display:flex;gap:.8rem;flex-wrap:wrap;justify-content:end}
+.hero-media-card{flex:1 1 0;min-width:120px;max-width:200px}
 .hero-quote{grid-column:2;margin-top:14px;padding:14px 18px;background:rgba(255,250,240,.92);border:1px solid rgba(80,50,20,.15);border-radius:8px;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);width:100%;max-width:510px;margin-left:auto}
 html[data-theme=dark] .hero-quote{background:rgba(255,250,240,.92);border-color:rgba(80,50,20,.15)}
 .hero-quote .quote-text{font-family:'Merriweather',Georgia,serif;font-size:.88rem;color:#1A0F08;line-height:1.5;text-align:justify}
@@ -114,6 +115,12 @@ html[data-theme=dark] .hero-quote .quote-author{color:#6B3A10}
 .sort-chip{cursor:pointer;font-size:.74rem;padding:.2rem .65rem;border-radius:999px;border:1px solid var(--chip-border);background:var(--chip-bg);color:var(--text-muted);transition:var(--transition);font-family:var(--font-sans)}
 .sort-chip:hover{border-color:color-mix(in srgb, var(--sub-accent) 60%, gold)}
 .sort-chip.active{background:var(--chip-active-bg);border-color:color-mix(in srgb, var(--sub-accent) 60%, gold);color:var(--chip-active-text)}
+
+/* ===== STYLE STRIP ===== */
+.style-strip{display:flex;flex-wrap:wrap;align-items:center;gap:.35rem;margin-bottom:.8rem;padding:.3rem 0 .5rem;justify-content:flex-end;border-bottom:1px solid var(--divider)}
+.style-chip{cursor:pointer;font-size:.7rem;padding:.15rem .5rem;border-radius:999px;border:1px solid var(--chip-border);background:var(--chip-bg);color:var(--text-muted);transition:var(--transition);font-family:var(--font-sans)}
+.style-chip:hover{border-color:color-mix(in srgb, var(--sub-accent) 60%, gold)}
+.style-chip.active{background:var(--chip-active-bg);border-color:color-mix(in srgb, var(--sub-accent) 60%, gold);color:var(--chip-active-text)}
 .content-with-sidebar{display:grid;grid-template-columns:260px 1fr;gap:1.2rem;align-items:start}
 @media(max-width:768px){.content-with-sidebar{grid-template-columns:1fr}}
 .subpage-sidebar{position:sticky;top:90px;display:flex;flex-direction:column;gap:.8rem;padding:.5rem 0}
@@ -339,6 +346,16 @@ html[data-theme=dark] .hero-quote .quote-author{color:#6B3A10}
     <span class="sort-chip active" data-sort="date">Сначала новые</span>
   </div>
 
+  <!-- ===== STYLE FILTER STRIP ===== -->
+  <div class="style-strip" id="styleStrip">
+    <span class="style-chip active" data-style-filter="all">📋 Все стили</span>
+    <span class="style-chip" data-style-filter="popular"{{ if not $popCount }} style="opacity:.4"{{ end }}>🌐 Научно-поп.</span>
+    <span class="style-chip" data-style-filter="dialogue"{{ if not $allDialogue }} style="opacity:.4"{{ end }}>🎙 Диалоги</span>
+    <span class="style-chip" data-style-filter="scientific"{{ if not $sciCount }} style="opacity:.4"{{ end }}>🔬 Научные</span>
+    <span class="style-chip" data-style-filter="fiction"{{ if not $ficCount }} style="opacity:.4"{{ end }}>📖 Худож.</span>
+    <span class="style-chip" data-style-filter="esoteric"{{ if not $esoCount }} style="opacity:.4"{{ end }}>🔮 Эзотер.</span>
+  </div>
+
   <!-- ===== CONTENT WITH SIDEBAR ===== -->
   <div class="content-with-sidebar">
 
@@ -551,7 +568,7 @@ html[data-theme=dark] .hero-quote .quote-author{color:#6B3A10}
 
   // Article filter — source + style
   const cards = Array.from(document.querySelectorAll('.article-card'));
-  const chips = Array.from(document.querySelectorAll('.format-chip, .sb-style-chip'));
+  const chips = Array.from(document.querySelectorAll('.format-chip, .sb-style-chip, .style-chip'));
   const counter = document.getElementById('filterCounter');
   var activeStyle = 'all';
   var activeFormat = 'all';
@@ -573,8 +590,10 @@ html[data-theme=dark] .hero-quote .quote-author{color:#6B3A10}
     chips.forEach(ch => {
       var axis = ch.dataset.axis;
       var val = ch.dataset.value;
+      var styleVal = ch.dataset.styleFilter;
       if (axis === 'style') ch.classList.toggle('active', val === activeStyle);
       if (axis === 'format') ch.classList.toggle('active', val === activeFormat);
+      if (styleVal) ch.classList.toggle('active', styleVal === activeStyle || (styleVal === 'all' && activeStyle === 'all'));
     });
     if (counter) counter.textContent = shown + ' из ' + cards.length;
   }
@@ -582,13 +601,18 @@ html[data-theme=dark] .hero-quote .quote-author{color:#6B3A10}
   chips.forEach(ch => ch.addEventListener('click', function(){
     var axis = this.dataset.axis;
     var val = this.dataset.value;
+    var styleFilter = this.dataset.styleFilter;
     // If clicking the already active chip — reset its axis to 'all'
     var wasActive = this.classList.contains('active');
     if (wasActive) {
       if (axis === 'style') activeStyle = 'all';
       if (axis === 'format') activeFormat = 'all';
+      if (styleFilter) activeStyle = 'all';
     } else {
-      if (axis === 'style') {
+      if (styleFilter) {
+        activeStyle = styleFilter;
+        activeFormat = 'all';
+      } else if (axis === 'style') {
         activeStyle = val;
         // When clicking a style chip in the sidebar — reset format filter
         activeFormat = 'all';
