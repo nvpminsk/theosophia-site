@@ -1,4 +1,6 @@
-﻿---
-title: "sinteticheskiy podkhod"
+---
+title: "Синтетический подход (научно-буддистско-теософский)"
 weight: 10
+layout: "subpage"
+accent: "#B45309"
 ---
