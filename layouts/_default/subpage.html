@@ -85,19 +85,19 @@ a:hover{filter:brightness(1.2)}
 /* ===== COMPACT HERO (FULL-WIDTH) ===== */
 .subpage-wrap{max-width:1240px;margin:0 auto;padding:1.5rem 1.25rem 3rem;font-family:var(--font-sans);color:var(--text-main)}
 .sub-hero{position:relative;width:100%;margin:0 auto 1.5rem;padding:2rem 1.25rem;border:none;border-bottom:1px solid var(--glass-border);box-shadow:var(--shadow-card);background:var(--hero-scrim),url(/theosophia-site/images/bg-civilizatsii.jpg) center/cover fixed no-repeat;color:#FFFFFF}
-.sub-hero-inner{display:grid;grid-template-columns:1.3fr 1fr;gap:1.5rem;align-items:start;max-width:1240px;margin:0 auto}
+.sub-hero-inner{display:grid;grid-template-columns:1.3fr 1fr;grid-template-rows:auto 1fr;gap:1.5rem .8rem;align-items:start;max-width:1240px;margin:0 auto}
 /* ===== HERO ELEMENTS ===== */
 .sub-hero-left{display:flex;align-items:center;gap:1rem;padding-top:8px}
 .hero-emblem-link{flex-shrink:0;line-height:1}
 .hero-emblem{width:60px;height:60px;border-radius:50%;opacity:.92;transition:opacity .2s;box-shadow:0 0 18px rgba(180,83,9,.2);display:block}
 .hero-emblem:hover{opacity:1}
-.sub-hero-icons{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:40px;align-self:start}
+.hero-icons-row{grid-column:1;grid-row:2;margin-top:8px}
 .sub-icon-item{display:flex;align-items:center;justify-content:center;cursor:pointer;transition:opacity .15s}
 .sub-icon-item:hover{opacity:.8}
 .sub-icon-item img{width:78px;height:78px;display:block;border-radius:6px}
 .hero-media-cards{display:flex;gap:.8rem;flex-wrap:nowrap;justify-content:stretch}
 .hero-media-card{flex:1;min-width:0}
-.hero-quote{grid-column:2;margin-top:14px;padding:14px 18px;background:rgba(255,250,240,.92);border:1px solid rgba(80,50,20,.15);border-radius:8px;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.hero-quote{grid-column:2;grid-row:2;margin-top:8px;padding:14px 18px;background:rgba(255,250,240,.92);border:1px solid rgba(80,50,20,.15);border-radius:8px;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
 html[data-theme=dark] .hero-quote{background:rgba(255,250,240,.92);border-color:rgba(80,50,20,.15)}
 .hero-quote .quote-text{font-family:'Merriweather',Georgia,serif;font-size:.88rem;color:#1A0F08;line-height:1.5;text-align:justify}
 html[data-theme=dark] .hero-quote .quote-text{color:#1A0F08}
@@ -288,12 +288,6 @@ html[data-theme=dark] .hero-quote .quote-author{color:#6B3A10}
         <div>
           <div class="sub-kicker">{{ .Parent.Title }} · Подраздел</div>
           <h1>{{ .Title }}</h1>
-          <div class="sub-hero-icons">
-            <div class="sub-icon-item"><img src="/theosophia-site/images/icons/01-simvolizm.png" alt="Символизм"></div>
-            <div class="sub-icon-item"><img src="/theosophia-site/images/icons/02-filosofiya.png" alt="Философия"></div>
-            <div class="sub-icon-item"><img src="/theosophia-site/images/icons/03-zagadki.png" alt="Загадки"></div>
-            <div class="sub-icon-item"><img src="/theosophia-site/images/icons/04-tekhnologii.png" alt="Технологии"></div>
-          </div>
         </div>
       </div>
       {{ $allMedia := .RegularPagesRecursive }}
@@ -315,6 +309,14 @@ html[data-theme=dark] .hero-quote .quote-author{color:#6B3A10}
           <div class="hmc-badge">📊 ПРЕЗЕНТАЦИИ</div>
           <div class="hmc-label">Презентации</div>
           <div class="hmc-count">{{ $pres }} {{ if eq $pres 1 }}слайд{{ else }}слайдов{{ end }}</div>
+        </div>
+      </div>
+      <div class="hero-icons-row">
+        <div class="sub-hero-icons">
+          <div class="sub-icon-item"><img src="/theosophia-site/images/icons/01-simvolizm.png" alt="Символизм"></div>
+          <div class="sub-icon-item"><img src="/theosophia-site/images/icons/02-filosofiya.png" alt="Философия"></div>
+          <div class="sub-icon-item"><img src="/theosophia-site/images/icons/03-zagadki.png" alt="Загадки"></div>
+          <div class="sub-icon-item"><img src="/theosophia-site/images/icons/04-tekhnologii.png" alt="Технологии"></div>
         </div>
       </div>
       <div class="hero-quote" id="heroQuote">
