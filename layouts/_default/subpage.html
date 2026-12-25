@@ -312,8 +312,8 @@ html[data-theme=dark] .hero-quote .quote-author{color:#6B3A10}
       <div class="sb-title">📖 Стили изложения</div>
       <div class="sb-list">
         <span class="sb-item sb-style-chip" data-axis="style" data-value="all">☰ Все статьи</span>
-        <span class="sb-item sb-style-chip" data-axis="format" data-value="dialogue"{{ if not $dialogue }} style="opacity:.4"{{ end }}><span class="sb-icon">🎙</span> Диалоги с экспертом{{ if $dialogue }} — {{ $dialogue }}{{ end }}</span>
         <span class="sb-item sb-style-chip" data-axis="style" data-value="popular"{{ if not $popCount }} style="opacity:.4"{{ end }}><span class="sb-icon">🌐</span> Научно-популярные статьи{{ if $popCount }} — {{ $popCount }}{{ end }}</span>
+        <span class="sb-item sb-style-chip" data-axis="style" data-value="dialogue"{{ if not $dialogue }} style="opacity:.4"{{ end }}><span class="sb-icon">🎙</span> Диалоги с экспертом{{ if $dialogue }} — {{ $dialogue }}{{ end }}</span>
         <span class="sb-item sb-style-chip" data-axis="style" data-value="scientific"{{ if not $sciCount }} style="opacity:.4"{{ end }}><span class="sb-icon">🔬</span> Научные статьи{{ if $sciCount }} — {{ $sciCount }}{{ end }}</span>
         <span class="sb-item sb-style-chip" data-axis="style" data-value="fiction"{{ if not $ficCount }} style="opacity:.4"{{ end }}><span class="sb-icon">📖</span> Художественные рассказы{{ if $ficCount }} — {{ $ficCount }}{{ end }}</span>
         <span class="sb-item sb-style-chip" data-axis="style" data-value="esoteric"{{ if not $esoCount }} style="opacity:.4"{{ end }}><span class="sb-icon">🔮</span> Эзотерические статьи{{ if $esoCount }} — {{ $esoCount }}{{ end }}</span>
@@ -390,7 +390,7 @@ html[data-theme=dark] .hero-quote .quote-author{color:#6B3A10}
   <section class="articles-grid" id="articlesGrid">
     {{ range $allArticles }}
     {{ $style := .Params.style | default "popular" }}
-    {{ $format := .Params.format | default "native" }}
+    {{ $format := .Params.format | default "helios" }}
     <a href="{{ .RelPermalink }}" class="article-card" data-style="{{ $style }}" data-format="{{ $format }}" data-title="{{ .Title | lower }}" data-date="{{ .Date.Format "2006-01-02" }}">
       <div>
         <div class="card-badges">
@@ -403,6 +403,7 @@ html[data-theme=dark] .hero-quote .quote-author{color:#6B3A10}
           <span class="card-format-badge">
             {{ if eq $format "dialogue" }}🎙 Диалог с экспертом
             {{ else if eq $format "foreign" }}📎 Внешний материал
+            {{ else if eq $format "article" }}✦ Статья ГЕЛИОС
             {{ else }}✦ Статья ГЕЛИОС{{ end }}
           </span>
         </div>
@@ -520,8 +521,13 @@ html[data-theme=dark] .hero-quote .quote-author{color:#6B3A10}
   function filter(){
     let shown = 0;
     cards.forEach(c => {
-      var ms = activeStyle === 'all' || c.dataset.style === activeStyle;
-      var mf = activeFormat === 'all' || c.dataset.format === activeFormat;
+      var fmt = c.dataset.format;
+      var stl = c.dataset.style;
+      var mf;
+      if (activeFormat === 'all') mf = true;
+      else if (activeFormat === 'helios') mf = (fmt !== 'foreign');
+      else mf = (fmt === activeFormat);
+      var ms = activeStyle === 'all' || stl === activeStyle;
       var show = ms && mf;
       c.classList.toggle('hidden', !show);
       if (show) shown++;
