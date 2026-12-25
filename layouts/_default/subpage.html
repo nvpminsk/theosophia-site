@@ -89,8 +89,10 @@ a:hover{filter:brightness(1.2)}
 /* ===== HERO ELEMENTS ===== */
 .sub-hero-left{display:flex;align-items:center;gap:1rem;padding-top:8px}
 .hero-emblem-link{flex-shrink:0;line-height:1}
-.hero-emblem{width:80px;height:80px;border-radius:50%;opacity:.92;transition:opacity .2s;box-shadow:0 0 18px rgba(180,83,9,.2);display:block}
+.hero-emblem{width:60px;height:60px;border-radius:50%;opacity:.92;transition:opacity .2s;box-shadow:0 0 18px rgba(180,83,9,.2);display:block}
 .hero-emblem:hover{opacity:1}
+.sub-hero-icons{display:flex;gap:.5rem;margin-top:10px;flex-wrap:nowrap}
+.sub-icon-item img{width:95px;height:95px;display:block;border-radius:8px}
 .hero-media-cards{display:flex;gap:.8rem;flex-wrap:nowrap;justify-content:stretch}
 .hero-media-card{flex:1;min-width:0}
 .hero-quote{grid-column:2;margin-top:14px;padding:14px 18px;background:rgba(255,250,240,.92);border:1px solid rgba(80,50,20,.15);border-radius:8px;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);width:100%;box-sizing:border-box}
@@ -284,6 +286,12 @@ html[data-theme=dark] .hero-quote .quote-author{color:#6B3A10}
         <div>
           <div class="sub-kicker">{{ .Parent.Title }} · Подраздел</div>
           <h1>{{ .Title }}</h1>
+          <div class="sub-hero-icons">
+            <div class="sub-icon-item"><img src="/theosophia-site/images/icons/01-simvolizm.png" alt="Символизм"></div>
+            <div class="sub-icon-item"><img src="/theosophia-site/images/icons/02-filosofiya.png" alt="Философия"></div>
+            <div class="sub-icon-item"><img src="/theosophia-site/images/icons/03-zagadki.png" alt="Загадки"></div>
+            <div class="sub-icon-item"><img src="/theosophia-site/images/icons/04-tekhnologii.png" alt="Технологии"></div>
+          </div>
         </div>
       </div>
       {{ $allMedia := .RegularPagesRecursive }}
