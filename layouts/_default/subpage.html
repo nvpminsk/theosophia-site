@@ -160,8 +160,7 @@ html[data-theme=dark] .hero-quote .quote-author{color:#6B3A10}
 .article-card.hidden{display:none}
 
 .card-badges{display:flex;gap:.4rem;flex-wrap:wrap;margin-bottom:.6rem}
-.card-style-badge{font-size:.7rem;padding:.15rem .55rem;border-radius:999px;background:var(--badge-bg);border:1px solid color-mix(in srgb, var(--sub-accent) 25%, transparent);color:var(--badge-text);line-height:1.4}
-.card-format-badge{font-size:.65rem;padding:.15rem .5rem;border-radius:999px;background:rgba(255,255,255,.04);color:var(--text-muted);line-height:1.4}
+.card-badge{font-size:.7rem;padding:.15rem .55rem;border-radius:999px;background:var(--badge-bg);border:1px solid color-mix(in srgb, var(--sub-accent) 25%, transparent);color:var(--badge-text);line-height:1.4}
 
 .article-card h2{margin:0 0 .5rem;font-family:var(--font-serif);font-size:1.25rem;line-height:1.22;color:var(--text-main)}
 .article-excerpt{font-size:.84rem;line-height:1.5;color:var(--text-muted);margin:0 0 .8rem;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
@@ -394,15 +393,12 @@ html[data-theme=dark] .hero-quote .quote-author{color:#6B3A10}
     <a href="{{ .RelPermalink }}" class="article-card" data-style="{{ $style }}" data-format="{{ $format }}" data-title="{{ .Title | lower }}" data-date="{{ .Date.Format "2006-01-02" }}">
       <div>
         <div class="card-badges">
-          <span class="card-style-badge">
-            {{ if eq $style "scientific" }}🔬 Научный стиль
-            {{ else if eq $style "esoteric" }}🔮 Эзотерический
-            {{ else if eq $style "fiction" }}📖 Художественный
-            {{ else }}🌐 Научно-популярный{{ end }}
-          </span>
-          <span class="card-format-badge">
-            {{ if eq $format "dialogue" }}🎙 Диалог с экспертом
-            {{ else if eq $format "foreign" }}📎 Внешний материал
+          <span class="card-badge">
+            {{ if eq $format "foreign" }}📎 Внешний материал
+            {{ else if eq $format "dialogue" }}🎙 Диалог с экспертом
+            {{ else if eq $style "scientific" }}🔬 Научная статья
+            {{ else if eq $style "fiction" }}📖 Художественный рассказ
+            {{ else if eq $style "esoteric" }}🔮 Эзотерическая статья
             {{ else }}✦ Статья ГЕЛИОС{{ end }}
           </span>
         </div>
