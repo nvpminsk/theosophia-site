@@ -309,9 +309,9 @@ header.article-category,
   <div>
     <h1>ГЕЛИОС. Этапы и процесс работы</h1>
     <div class="meta">
-      <span>📅 24.12.2026</span>
-      <span>⏱ Обновлено: 24 декабря 2026, 19:31</span>
-      <span>📊 Прогресс: 37% 🔥</span>
+      <span>📅 25.12.2026</span>
+      <span>⏱ Обновлено: 25 декабря 2026, 18:00</span>
+      <span>📊 Прогресс: 40% 🔥</span>
     </div>
     <div class="user">Журнал этапов и процесса работы над проектом ГЕЛИОС • Николай Панчишин</div>
   </div>
@@ -321,9 +321,9 @@ header.article-category,
 
 <div class="chart-wrap" style="margin:16px 0 22px;text-align:center;">
 <div style="display:inline-block;text-align:left;width:100%;max-width:700px;">
-<div style="margin-bottom:16px;font-size:1.4rem;font-weight:800;color:#111;text-align:center;">📊 Общий прогресс проекта: <span style="color:#7C3AED;">37%</span></div>
+<div style="margin-bottom:16px;font-size:1.4rem;font-weight:800;color:#111;text-align:center;">📊 Общий прогресс проекта: <span style="color:#7C3AED;">40%</span></div>
 <div style="margin-bottom:10px;"><span style="display:inline-block;width:14px;height:14px;border-radius:3px;background:#7C3AED;margin-right:8px;"></span>⚙️ Управление проектом <strong>95%</strong><div style="margin-top:4px;height:18px;background:#e5e7eb;border-radius:9px;overflow:hidden;"><div style="height:100%;width:95%;background:#7C3AED;border-radius:9px;"></div></div></div>
-<div style="margin-bottom:10px;"><span style="display:inline-block;width:14px;height:14px;border-radius:3px;background:#DC2626;margin-right:8px;"></span>🌐 Сайт <strong>70%</strong><div style="margin-top:4px;height:18px;background:#e5e7eb;border-radius:9px;overflow:hidden;"><div style="height:100%;width:70%;background:#DC2626;border-radius:9px;"></div></div></div>
+<div style="margin-bottom:10px;"><span style="display:inline-block;width:14px;height:14px;border-radius:3px;background:#DC2626;margin-right:8px;"></span>🌐 Сайт <strong>73%</strong><div style="margin-top:4px;height:18px;background:#e5e7eb;border-radius:9px;overflow:hidden;"><div style="height:100%;width:70%;background:#DC2626;border-radius:9px;"></div></div></div>
 <div style="margin-bottom:10px;"><span style="display:inline-block;width:14px;height:14px;border-radius:3px;background:#059669;margin-right:8px;"></span>📄 Информация и структура <strong>30%</strong><div style="margin-top:4px;height:18px;background:#e5e7eb;border-radius:9px;overflow:hidden;"><div style="height:100%;width:30%;background:#059669;border-radius:9px;"></div></div></div>
 <div style="margin-bottom:10px;"><span style="display:inline-block;width:14px;height:14px;border-radius:3px;background:#7C3AED;margin-right:8px;"></span>🎧 Аудио <strong>15%</strong><div style="margin-top:4px;height:18px;background:#e5e7eb;border-radius:9px;overflow:hidden;"><div style="height:100%;width:15%;background:#7C3AED;border-radius:9px;"></div></div></div>
 <div style="margin-bottom:10px;"><span style="display:inline-block;width:14px;height:14px;border-radius:3px;background:#D97706;margin-right:8px;"></span>📻 Радио <strong>5%</strong><div style="margin-top:4px;height:18px;background:#e5e7eb;border-radius:9px;overflow:hidden;"><div style="height:100%;width:5%;background:#D97706;border-radius:9px;"></div></div></div>
@@ -386,10 +386,9 @@ header.article-category,
   <div class="banner-col">
     <h3>✅ Сделано за день</h3>
     <ul>
-      <li>🔥 Древние цивилизации: фикс 404 (6 папок в латиницу), дизайн нижних блоков, подвал</li>
-      <li>🔥 Цитаты: 1250→1690, 4 docx-файла, 21 запись мусора удалена, 28 авторов исправлены</li>
-      <li>Страница тегов: хлебные крошки, кнопка темы. Светлая тема — кремовые плашки</li>
-      <li>Обновлены: 05_TODO, 99_ТЕХНИЧЕСКИЙ_ОТЧЁТ, создана выжимка чата</li>
+      <li>🔥 Полная переработка subpage.html: двухуровневая таксономия (format+style), бейджи, подсветка, сортировка</li>
+      <li>🔥 Чистка frontmatter 41 статьи: format/style/summary везде, латинские slug для 44 статей</li>
+      <li>4 иконки на подстраницы, чипсы click, диалоги по формату. Выжимка сохранена</li>
     </ul>
   </div>
   <div class="banner-col">
@@ -465,6 +464,16 @@ header.article-category,
     <span class="badge work">В РАБОТЕ</span>
   </div>
   <div class="scroll-area">
+    <div class="entry">
+      <span class="date">25.12.2026 • </span>
+      <span class="what">🔥 Полная переработка subpage.html: двухуровневая таксономия format (article/dialogue/foreign) + style (popular/scientific/fiction/esoteric), бейджи, цветная подсветка карточек, hero full-width, 4 иконки 78x78px, сортировка с выпадающим списком, радио-логика чипсов</span>
+      <div class="chat-ref">📁 чат 07-10-02 «Работа с сайтом»</div>
+    </div>
+    <div class="entry">
+      <span class="date">25.12.2026 • </span>
+      <span class="what">Чистка 41 статьи: format/style/summary/description — везде, латинские slug для 44 статей (короткие читаемые URL), блоки «От автора» → summary для 2 файлов</span>
+      <div class="chat-ref">📁 чат 07-10-02 «Работа с сайтом»</div>
+    </div>
     <div class="entry">
       <span class="date">24.12.2026 • </span>
       <span class="what">🔥 Фикс 404 на подразделах: 6 папок переименованы в латиницу, добавлен slug. Древние цивилизации — полностью оформлены (26 статей, дерево, плашки, нижние блоки, цитаты, теги)</span>
@@ -681,6 +690,7 @@ header.article-category,
 <div style="font-size:0.9rem;color:#6b7280;">📄 <code>2026-12-16_17_Сборка_сайта_8_разделов_навигатор.md</code></div>
 <div style="font-size:0.9rem;color:#6b7280;">📄 <code>2026-12-17_Шаблоны_subpage_single_дизайн_сайта.md</code></div>
 <div style="font-size:0.9rem;color:#6b7280;">📄 <code>2026-12-24_Drevnie_civilizacii_dizain_citati.md</code> 🔥</div>
+<div style="font-size:0.9rem;color:#6b7280;">📄 <code>2026-12-25_subpage_taksonomiya_slugi.md</code> 🔥</div>
 </div>
 
 <div style="background:#fff;border:2px solid #e5e7eb;border-radius:10px;padding:12px 16px;">
