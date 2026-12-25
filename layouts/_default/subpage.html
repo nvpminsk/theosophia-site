@@ -543,14 +543,29 @@ html[data-theme=dark] .hero-quote .quote-author{color:#6B3A10}
   chips.forEach(ch => ch.addEventListener('click', function(){
     var axis = this.dataset.axis;
     var val = this.dataset.value;
-    var alreadyActive = this.classList.contains('active');
-    if (alreadyActive) {
-      // toggle off — reset to 'all'
+    // If clicking the already active chip — reset its axis to 'all'
+    var wasActive = this.classList.contains('active');
+    if (wasActive) {
       if (axis === 'style') activeStyle = 'all';
       if (axis === 'format') activeFormat = 'all';
     } else {
-      if (axis === 'style') activeStyle = val;
-      if (axis === 'format') activeFormat = val;
+      if (axis === 'style') {
+        activeStyle = val;
+        // When clicking a style chip in the sidebar — reset format filter
+        activeFormat = 'all';
+      }
+      if (axis === 'format') {
+        // When clicking a format chip in the top row — reset style filter
+        if (this.closest('#formatStrip')) {
+          activeStyle = 'all';
+        }
+        // When clicking a format chip in the sidebar (dialogues),
+        // also reset style filter
+        if (this.closest('.subpage-sidebar')) {
+          activeStyle = 'all';
+        }
+        activeFormat = val;
+      }
     }
     filter();
   }));
