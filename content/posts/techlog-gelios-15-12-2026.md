@@ -310,8 +310,8 @@ header.article-category,
     <h1>ГЕЛИОС. Этапы и процесс работы</h1>
     <div class="meta">
       <span>📅 25.12.2026</span>
-      <span>⏱ Обновлено: 25 декабря 2026, 18:00</span>
-      <span>📊 Прогресс: 40% 🔥</span>
+      <span>⏱ Обновлено: 25 декабря 2026, 22:30</span>
+      <span>📊 Прогресс: 41% 🔥</span>
     </div>
     <div class="user">Журнал этапов и процесса работы над проектом ГЕЛИОС • Николай Панчишин</div>
   </div>
@@ -321,7 +321,7 @@ header.article-category,
 
 <div class="chart-wrap" style="margin:16px 0 22px;text-align:center;">
 <div style="display:inline-block;text-align:left;width:100%;max-width:700px;">
-<div style="margin-bottom:16px;font-size:1.4rem;font-weight:800;color:#111;text-align:center;">📊 Общий прогресс проекта: <span style="color:#7C3AED;">40%</span></div>
+<div style="margin-bottom:16px;font-size:1.4rem;font-weight:800;color:#111;text-align:center;">📊 Общий прогресс проекта: <span style="color:#7C3AED;">41%</span></div>
 <div style="margin-bottom:10px;"><span style="display:inline-block;width:14px;height:14px;border-radius:3px;background:#7C3AED;margin-right:8px;"></span>⚙️ Управление проектом <strong>95%</strong><div style="margin-top:4px;height:18px;background:#e5e7eb;border-radius:9px;overflow:hidden;"><div style="height:100%;width:95%;background:#7C3AED;border-radius:9px;"></div></div></div>
 <div style="margin-bottom:10px;"><span style="display:inline-block;width:14px;height:14px;border-radius:3px;background:#DC2626;margin-right:8px;"></span>🌐 Сайт <strong>73%</strong><div style="margin-top:4px;height:18px;background:#e5e7eb;border-radius:9px;overflow:hidden;"><div style="height:100%;width:70%;background:#DC2626;border-radius:9px;"></div></div></div>
 <div style="margin-bottom:10px;"><span style="display:inline-block;width:14px;height:14px;border-radius:3px;background:#059669;margin-right:8px;"></span>📄 Информация и структура <strong>30%</strong><div style="margin-top:4px;height:18px;background:#e5e7eb;border-radius:9px;overflow:hidden;"><div style="height:100%;width:30%;background:#059669;border-radius:9px;"></div></div></div>
@@ -386,9 +386,9 @@ header.article-category,
   <div class="banner-col">
     <h3>✅ Сделано за день</h3>
     <ul>
-      <li>🔥 Полная переработка subpage.html: двухуровневая таксономия (format+style), бейджи, подсветка, сортировка</li>
-      <li>🔥 Чистка frontmatter 41 статьи: format/style/summary везде, латинские slug для 44 статей</li>
-      <li>4 иконки на подстраницы, чипсы click, диалоги по формату. Выжимка сохранена</li>
+      <li>🔥 На сайт загружены 5 статей цикла «Синтетический подход» из Obsidian на латинице</li>
+      <li>🔥 Создан полный комплект шаблонов (6 файлов) для трансфера статей из Obsidian</li>
+      <li>Отработан процесс трансфера: Obsidian → !_Site → Hugo → сайт. Собраны 10 граблей</li>
     </ul>
   </div>
   <div class="banner-col">
@@ -466,17 +466,27 @@ header.article-category,
   <div class="scroll-area">
     <div class="entry">
       <span class="date">25.12.2026 • </span>
-      <span class="what">🔥 Полная переработка subpage.html: двухуровневая таксономия format (article/dialogue/foreign) + style (popular/scientific/fiction/esoteric), бейджи, цветная подсветка карточек, hero full-width, 4 иконки 78x78px, сортировка с выпадающим списком, радио-логика чипсов</span>
+      <span class="what">🔥 На сайт загружены 5 статей цикла «Синтетический подход»: Покрывало и Статуя, Сеть условий, Материализация архетипов, Человек как узел сети, Теософская основа эволюции. Все на латинице</span>
+      <div class="chat-ref">📁 чат 07-10-02 «Работа с сайтом» / <code>01_Текущая_работа/ИТОГ_25_12_2026.md</code></div>
+    </div>
+    <div class="entry">
+      <span class="date">25.12.2026 • </span>
+      <span class="what">🔥 Создан комплект из 6 шаблонов для трансфера: ШАБЛОН_01_Статья, 02_Диалог, 03_Чужой_материал, 04_Литературная_обработка, w_МЕТОДИЧКА, ДЕРЕВО_ЧИСТОЕ.md. Отработан процесс: Obsidian → !_Site → Hugo → сайт. Собраны 10 граблей</span>
       <div class="chat-ref">📁 чат 07-10-02 «Работа с сайтом»</div>
     </div>
     <div class="entry">
       <span class="date">25.12.2026 • </span>
-      <span class="what">Чистка 41 статьи: format/style/summary/description — везде, латинские slug для 44 статей (короткие читаемые URL), блоки «От автора» → summary для 2 файлов</span>
+      <span class="what">Полная переработка subpage.html: двухуровневая таксономия format (article/dialogue/foreign) + style (popular/scientific/fiction/esoteric), бейджи, подсветка карточек, hero full-width, 4 иконки 78x78px</span>
+      <div class="chat-ref">📁 чат 07-10-02 «Работа с сайтом»</div>
+    </div>
+    <div class="entry">
+      <span class="date">25.12.2026 • </span>
+      <span class="what">Чистка 41 статьи: format/style/summary/description — везде, латинские slug для 44 статей, «От автора» → summary</span>
       <div class="chat-ref">📁 чат 07-10-02 «Работа с сайтом»</div>
     </div>
     <div class="entry">
       <span class="date">24.12.2026 • </span>
-      <span class="what">🔥 Фикс 404 на подразделах: 6 папок переименованы в латиницу, добавлен slug. Древние цивилизации — полностью оформлены (26 статей, дерево, плашки, нижние блоки, цитаты, теги)</span>
+      <span class="what">🔥 Фикс 404 на подразделах: 6 папок переименованы в латиницу, добавлен slug. Hero подстраниц переведён с flex на grid. Топ-бар: ссылки на Подразделы, Труды, Теги, Обновления</span>
       <div class="chat-ref">📁 чат 07-10-02 «Работа с сайтом» / <code>z_Архив_чатов/2026-12-24_Drevnie_civilizacii_dizain_citati.md</code></div>
     </div>
     <div class="entry">
@@ -486,7 +496,7 @@ header.article-category,
     </div>
     <div class="entry">
       <span class="date">24.12.2026 • </span>
-      <span class="what">Цитаты quotes.json: 1250→1690 (+440), добавлены из 4 docx-файлов, удалён мусор (21 запись), исправлены авторы (28)</span>
+      <span class="what">Цитаты quotes.json: 1250→1459 (+209). Три цикла чистки: дубли, авторы, мусор. Извлечение из 5 docx-файлов (4-колоночные таблицы). CSV сохранён</span>
       <div class="chat-ref">📁 чат 07-10-02 «Работа с сайтом»</div>
     </div>
     <div class="entry">
