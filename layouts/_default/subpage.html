@@ -626,11 +626,19 @@ html[data-theme=dark] .hero-quote .quote-author{color:#6B3A10}
     if (wasActive) {
       if (axis === 'style') activeStyle = 'all';
       if (axis === 'format') activeFormat = 'all';
-      if (styleFilter) activeStyle = 'all';
+      if (styleFilter) {
+        if (styleFilter === 'dialogue') activeFormat = 'all';
+        else activeStyle = 'all';
+      }
     } else {
       if (styleFilter) {
-        activeStyle = styleFilter;
-        activeFormat = 'all';
+        if (styleFilter === 'dialogue') {
+          activeFormat = 'dialogue';
+          activeStyle = 'all';
+        } else {
+          activeStyle = styleFilter;
+          activeFormat = 'all';
+        }
       } else if (axis === 'style') {
         activeStyle = val;
         // When clicking a style chip in the sidebar — reset format filter
