@@ -284,11 +284,11 @@ html[data-theme=dark] .hero-quote .quote-author{color:#6B3A10}
   {{ $allArticles := .RegularPagesRecursive }}
   {{ $native := where $allArticles ".Params.format" "native" | len }}
   {{ $foreign := where $allArticles ".Params.format" "foreign" | len }}
-  {{ $dialogueStyle := where $allArticles ".Params.format" "dialogue" | len }}
+  {{ $allDialogue := where $allArticles ".Params.format" "dialogue" | len }}
   {{ $sciCount := where $allArticles ".Params.style" "scientific" | len }}
   {{ $ficCount := where $allArticles ".Params.style" "fiction" | len }}
   {{ $esoCount := where $allArticles ".Params.style" "esoteric" | len }}
-  {{ $popCount := sub (sub (sub (len $allArticles) $sciCount) $ficCount) $esoCount }}
+  {{ $popCount := sub (sub (sub (sub (len $allArticles) $sciCount) $ficCount) $esoCount) $allDialogue }}
   <div class="format-strip" id="formatStrip">
     <span class="format-chip active" data-axis="format" data-value="all">☰ Все источники</span>
     <span class="format-chip" data-axis="format" data-value="native"{{ if not $native }} style="opacity:.4"{{ end }}>✦ Статьи проекта ГЕЛИОС</span>
@@ -313,7 +313,7 @@ html[data-theme=dark] .hero-quote .quote-author{color:#6B3A10}
       <div class="sb-list">
         <span class="sb-item sb-style-chip" data-axis="style" data-value="all">☰ Все статьи</span>
         <span class="sb-item sb-style-chip" data-axis="style" data-value="popular"{{ if not $popCount }} style="opacity:.4"{{ end }}><span class="sb-icon">🌐</span> Научно-популярные статьи{{ if $popCount }} — {{ $popCount }}{{ end }}</span>
-        <span class="sb-item sb-style-chip" data-axis="format" data-value="dialogue"{{ if not $dialogueStyle }} style="opacity:.4"{{ end }}><span class="sb-icon">🎙</span> Диалоги с экспертом{{ if $dialogueStyle }} — {{ $dialogueStyle }}{{ end }}</span>
+        <span class="sb-item sb-style-chip" data-axis="format" data-value="dialogue"{{ if not $allDialogue }} style="opacity:.4"{{ end }}><span class="sb-icon">🎙</span> Диалоги с экспертом{{ if $allDialogue }} — {{ $allDialogue }}{{ end }}</span>
         <span class="sb-item sb-style-chip" data-axis="style" data-value="scientific"{{ if not $sciCount }} style="opacity:.4"{{ end }}><span class="sb-icon">🔬</span> Научные статьи{{ if $sciCount }} — {{ $sciCount }}{{ end }}</span>
         <span class="sb-item sb-style-chip" data-axis="style" data-value="fiction"{{ if not $ficCount }} style="opacity:.4"{{ end }}><span class="sb-icon">📖</span> Художественные рассказы{{ if $ficCount }} — {{ $ficCount }}{{ end }}</span>
         <span class="sb-item sb-style-chip" data-axis="style" data-value="esoteric"{{ if not $esoCount }} style="opacity:.4"{{ end }}><span class="sb-icon">🔮</span> Эзотерические статьи{{ if $esoCount }} — {{ $esoCount }}{{ end }}</span>
@@ -526,7 +526,7 @@ html[data-theme=dark] .hero-quote .quote-author{color:#6B3A10}
       if (activeFormat === 'all') mf = true;
       else if (activeFormat === 'helios') mf = (fmt !== 'foreign');
       else mf = (fmt === activeFormat);
-      var ms = activeStyle === 'all' || stl === activeStyle;
+      var ms = activeStyle === 'all' || (stl === activeStyle && (activeStyle !== 'popular' || fmt !== 'dialogue'));
       var show = ms && mf;
       c.classList.toggle('hidden', !show);
       if (show) shown++;
