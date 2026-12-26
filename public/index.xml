@@ -2471,7 +2471,20 @@
 
  &lt;/blockquote&gt;
 &lt;p&gt;Или формулой:&lt;/p&gt;
-&lt;p&gt;$$\text{Внешняя агрессия} \sim \frac{K \times C}{D \times Div \times T}$$&lt;/p&gt;
+&lt;div style="text-align:center;font-size:1.8rem;padding:1.5rem;margin:1rem 0;background:var(--panel);border-radius:12px;border:1px solid var(--border);font-family:'Times New Roman',serif;font-style:italic;"&gt;
+ Внешняя агрессия &amp;sim; 
+ &lt;span style="font-size:2.2rem;"&gt;
+ &lt;span style="border-bottom:3px solid var(--accent-gold);padding:0 0.5rem;"&gt;
+ K &amp;times; C
+ &lt;/span&gt;
+ &lt;/span&gt;
+ &lt;span style="font-size:2.2rem;"&gt;
+ / 
+ &lt;span style="border-bottom:3px solid var(--accent-gold);padding:0 0.5rem;"&gt;
+ D &amp;times; Div &amp;times; T
+ &lt;/span&gt;
+ &lt;/span&gt;
+&lt;/div&gt;
 &lt;p&gt;Где:&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;K&lt;/strong&gt; — внутренний перекос&lt;/li&gt;
