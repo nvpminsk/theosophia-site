@@ -2471,18 +2471,18 @@
 
  &lt;/blockquote&gt;
 &lt;p&gt;Или формулой:&lt;/p&gt;
-&lt;div style="text-align:center;font-size:1.5rem;padding:2rem;margin:1.5rem 0;background:var(--panel);border-radius:14px;border:1px solid var(--border);font-family:'Times New Roman',serif;"&gt;
- &lt;div style="margin-bottom:0.5rem;font-style:italic;font-size:1.3rem;"&gt;
+&lt;div style="text-align:center;padding:1.5rem;margin:1.5rem 0;background:var(--panel);border-radius:14px;border:1px solid var(--border);font-family:'Times New Roman',serif;"&gt;
+ &lt;span style="font-size:1.4rem;font-style:italic;"&gt;
  Внешняя агрессия &amp;sim;
- &lt;/div&gt;
- &lt;div style="display:inline-block;text-align:center;font-size:2rem;"&gt;
- &lt;div style="border-bottom:3px solid var(--accent-gold);padding:0 1.5rem 0.4rem 1.5rem;font-weight:700;"&gt;
+ &lt;/span&gt;
+ &lt;span style="display:inline-block;text-align:center;vertical-align:middle;margin-left:1rem;font-size:1.8rem;"&gt;
+ &lt;span style="display:block;border-bottom:2px solid var(--accent-gold);padding:0 1.2rem 0.3rem 1.2rem;"&gt;
  K &amp;times; C
- &lt;/div&gt;
- &lt;div style="padding:0.4rem 1.5rem 0 1.5rem;font-weight:700;"&gt;
+ &lt;/span&gt;
+ &lt;span style="display:block;padding:0.3rem 1.2rem 0 1.2rem;"&gt;
  D &amp;times; Div &amp;times; T
- &lt;/div&gt;
- &lt;/div&gt;
+ &lt;/span&gt;
+ &lt;/span&gt;
 &lt;/div&gt;
 &lt;p&gt;Где:&lt;/p&gt;
 &lt;ul&gt;
