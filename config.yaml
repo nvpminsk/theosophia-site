@@ -32,6 +32,11 @@ params:
     muzyka-analiz: "#CA8A04"
     chelovek-psikhologiya: "#DB2777"
 
+  # KaTeX для формул
+  math:
+    enable: true
+    provider: "katex"
+
 menu:
   main:
     - identifier: "filosofiya"
