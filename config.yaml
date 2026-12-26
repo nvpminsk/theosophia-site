@@ -33,9 +33,7 @@ params:
     chelovek-psikhologiya: "#DB2777"
 
   # KaTeX для формул
-  math:
-    enable: true
-    provider: "katex"
+  math: true
 
 menu:
   main:
