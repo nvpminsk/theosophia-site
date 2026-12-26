@@ -376,14 +376,14 @@ accent: "#B45309"
 
 *Статьи цикла «Синтетический подход» (по порядку):*
 
-1. [Покрывало и Статуя — почему вопрос «от кого» заводит в тупик](slug: pokryvalo-i-statya-pochemu-vopros-ot-kogo-zavodit-v-tupik)
-2. [Сеть условий: как наука и древние учения описывают одно и то же](slug: set-usloviy-kak-nauka-i-drevnie-ucheniya-opisyvayut-odno-i-to-zhe)
-3. [Материализация архетипов — от LUCA до человека](slug: materializaciya-arhetipov-ot-luca-do-cheloveka)
-4. [Человек как узел сети — трёхрегистровая сборка и осознанность](slug: chelovek-kak-uzel-seti-trehregistrovaya-sborka-i-osoznannost)
-5. [Теософская основа эволюции — Монада, циклы и проверяемые следствия](slug: teosofskaya-osnova-evolyucii-monada-cikly-i-proveryaemye-sledstviya)
+1. [Покрывало и Статуя — почему вопрос «от кого» заводит в тупик](/posts/drevnie-tsivilizatsii/01-filosofiya-i-metodologiya-drevney-istorii/01-teoriya-evolyutsii-i-sintez/01-sinteticheskiy-podkhod/pokryvalo-i-statuya-pochemu-vopros-ot-kogo-zavodit-v-tupik/)
+2. [Сеть условий: как наука и древние учения описывают одно и то же](/posts/drevnie-tsivilizatsii/01-filosofiya-i-metodologiya-drevney-istorii/01-teoriya-evolyutsii-i-sintez/01-sinteticheskiy-podkhod/set-usloviy-kak-nauka-i-drevnie-ucheniya-opisyvayut-odno-i-to-zhe/)
+3. [Материализация архетипов — от LUCA до человека](/posts/drevnie-tsivilizatsii/01-filosofiya-i-metodologiya-drevney-istorii/01-teoriya-evolyutsii-i-sintez/01-sinteticheskiy-podkhod/materializaciya-arhetipov-ot-luca-do-cheloveka/)
+4. [Человек как узел сети — трёхрегистровая сборка и осознанность](/posts/drevnie-tsivilizatsii/01-filosofiya-i-metodologiya-drevney-istorii/01-teoriya-evolyutsii-i-sintez/01-sinteticheskiy-podkhod/chelovek-kak-uzel-seti-trehregistrovaya-sborka-i-osoznannost/)
+5. [Теософская основа эволюции — Монада, циклы и проверяемые следствия](/posts/drevnie-tsivilizatsii/01-filosofiya-i-metodologiya-drevney-istorii/01-teoriya-evolyutsii-i-sintez/01-sinteticheskiy-podkhod/teosofskaya-osnova-evolyucii-monada-cikly-i-proveryaemye-sledstviya/)
 
 *Другие статьи по теме:*
 
-- [Синтез Платона и Аристотеля — от палеонтологии к метафизике](slug: d-sintez-platona-i-aristotelya-ot-paleontologii-k-metafizike)
-- [Е.П. Блаватская о будущих расах — циклы материи и духа](slug: blavatskaya-o-buduschih-rasah-cikly-materii-i-duha)
-- [Философия истории и социальная динамика (образ пакета)](slug: d-filosofiya-istorii-i-socialnaya-dinamika-obraz-paketa)
+- [Синтез Платона и Аристотеля — от палеонтологии к метафизике](/posts/drevnie-tsivilizatsii/01-filosofiya-i-metodologiya-drevney-istorii/01-teoriya-evolyutsii-i-sintez/01-sinteticheskiy-podkhod/d-sintez-platona-i-aristotelya-ot-paleontologii-k-metafizike/)
+- [Е.П. Блаватская о будущих расах — циклы материи и духа]([Е.П. Блаватская о будущих расах — циклы материи и духа](slug: blavatskaya-o-buduschih-rasah-cikly-materii-i-duha))
+- [Философия истории и социальная динамика (образ пакета)](/posts/drevnie-tsivilizatsii/01-filosofiya-i-metodologiya-drevney-istorii/01-teoriya-evolyutsii-i-sintez/02-filosofiya-istorii/filosofiya-istorii-i-sotsialnaya-dinamika-obraz-paketa/)
