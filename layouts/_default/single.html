@@ -256,7 +256,7 @@ a:hover{color:var(--accent-gold-hover)}
       <div class="sidebar-block-title">🏷 Теги</div>
       <div class="tag-list">
         {{ range . }}
-        <span class="tag">{{ . }}</span>
+        <a class="tag" href="/theosophia-site/tags/{{ . | urlize }}/">{{ . }}</a>
         {{ end }}
       </div>
     </div>
