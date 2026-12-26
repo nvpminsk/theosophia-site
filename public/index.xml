@@ -2471,7 +2471,7 @@
 
  &lt;/blockquote&gt;
 &lt;p&gt;Или формулой:&lt;/p&gt;
-&lt;div style="text-align:center;padding:1.5rem;margin:1.5rem 0;background:var(--panel);border-radius:14px;border:1px solid var(--border);font-family:'Times New Roman',serif;"&gt;
+&lt;div style="padding:1.5rem;margin:1.5rem 0;background:var(--panel);border-radius:14px;border:1px solid var(--border);font-family:'Times New Roman',serif;"&gt;
  &lt;span style="font-size:1.4rem;font-style:italic;"&gt;
  Внешняя агрессия &amp;sim;
  &lt;/span&gt;
